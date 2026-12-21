@@ -64,10 +64,9 @@
     "date": "2014-01-26",
     "type": "대국",
     "title": "베이징, 열 판의 첫 수",
-    "description": "37국 · 이세돌 승　10번기 1국 · 베이징. 국후 공개해설.",
+    "description": "37국 · 이세돌 승 (구리 17승 · 이세돌 19승 · 1무)　10번기 1국 · 베이징. 국후 공개해설.",
     "priority": 85,
     "links": [
-      "https://gulee100.github.io/post/rfT1F-1aY/",
       "https://gulee100.github.io/post/rfT1F-1aY/",
       "https://leesedol-vs-guli.com/"
     ],
@@ -75,7 +74,18 @@
     "original": "小李更胜我一筹",
     "translation": "샤오리가 나보다 한 수 위였다",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "match": {
+      "number": 37,
+      "score": [
+        17,
+        19,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 251,
+      "url": "https://kifubara.app/games/bf317ab9-fdaa-44d7-845e-34970bf5b1cc"
+    }
   },
   {
     "date": "2014-01-27",
@@ -186,11 +196,22 @@
     "date": "2009-02-19",
     "type": "대국",
     "title": "농심신라면배 13국",
-    "description": "15국 · 이세돌 승　농심신라면배 13국",
+    "description": "15국 · 이세돌 승 (구리 7승 · 이세돌 8승 · 0무)　농심신라면배 13국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 15,
+      "score": [
+        7,
+        8,
+        0
+      ],
+      "black": "구리",
+      "moves": 294,
+      "url": "https://kifubara.app/games/6d0e5c83-83ed-49ea-bb84-cb433f0b149c"
+    }
   },
   {
     "date": "2009-02-20",
@@ -206,21 +227,43 @@
     "date": "2009-02-23",
     "type": "대국",
     "title": "백담사 LG배 결승 1국",
-    "description": "16국 · 구리 승　백담사 LG배 결승 1국. 이세돌은 대국 당일 새벽에 도착했다. 대국실 파리 일화.",
+    "description": "16국 · 구리 승 (구리 8승 · 이세돌 8승 · 0무)　백담사 LG배 결승 1국. 이세돌은 대국 당일 새벽에 도착했다. 대국실 파리 일화.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 16,
+      "score": [
+        8,
+        8,
+        0
+      ],
+      "black": "구리",
+      "moves": 163,
+      "url": "https://kifubara.app/games/dc04dd69-997e-4a88-99f2-e9f1256c5bd3"
+    }
   },
   {
     "date": "2014-02-23",
     "type": "대국",
     "title": "10번기 2국 · 핑후",
-    "description": "38국 · 이세돌 승　10번기 2국 · 핑후. 이세돌 2–0.",
+    "description": "38국 · 이세돌 승 (구리 17승 · 이세돌 20승 · 1무)　10번기 2국 · 핑후. 이세돌 2–0.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 38,
+      "score": [
+        17,
+        20,
+        1
+      ],
+      "black": "구리",
+      "moves": 287,
+      "url": "https://kifubara.app/games/38517833-c3d6-4b10-9884-e7aca316b124"
+    }
   },
   {
     "date": "2014-02-24",
@@ -251,12 +294,23 @@
     "date": "2009-02-25",
     "type": "대국",
     "title": "백담사, 짧은 복기 끝의 침묵",
-    "description": "17국 · 구리 승　백담사 LG배 결승 2국. 구리 2–0 우승. 짧은 복기 후 두 사람은 별 대화 없이 헤어졌다.",
+    "description": "17국 · 구리 승 (구리 9승 · 이세돌 8승 · 0무)　백담사 LG배 결승 2국. 구리 2–0 우승. 짧은 복기 후 두 사람은 별 대화 없이 헤어졌다.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
     ],
-    "line": "짧은 복기, 말없이 떠난 자리"
+    "line": "짧은 복기, 말없이 떠난 자리",
+    "match": {
+      "number": 17,
+      "score": [
+        9,
+        8,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 172,
+      "url": "https://kifubara.app/games/69247f7d-d94d-43be-978d-35904d1e4b62"
+    }
   },
   {
     "date": "2009-02-25",
@@ -404,11 +458,22 @@
     "date": "2013-03-20",
     "type": "대국",
     "title": "천신약업배 정상대결",
-    "description": "35국 · 이세돌 승　천신약업배 정상대결",
+    "description": "35국 · 이세돌 승 (구리 17승 · 이세돌 17승 · 1무)　천신약업배 정상대결",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 35,
+      "score": [
+        17,
+        17,
+        1
+      ],
+      "black": "구리",
+      "moves": 236,
+      "url": "https://kifubara.app/games/9772a31b-551e-49fe-ae24-ee65ebe787fb"
+    }
   },
   {
     "date": "2014-03-20",
@@ -428,11 +493,22 @@
     "date": "2014-03-23",
     "type": "대국",
     "title": "초상부동산배 한중대항전 2라운드",
-    "description": "39국 · 구리 승　초상부동산배 한중대항전 2라운드",
+    "description": "39국 · 구리 승 (구리 18승 · 이세돌 20승 · 1무)　초상부동산배 한중대항전 2라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 39,
+      "score": [
+        18,
+        20,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 162,
+      "url": "https://kifubara.app/games/7f300f54-9a00-43b9-810d-969dcf6a75c7"
+    }
   },
   {
     "date": "2014-03-24",
@@ -500,21 +576,43 @@
     "date": "2014-03-28",
     "type": "대국",
     "title": "춘란배 16강",
-    "description": "40국 · 구리 승　춘란배 16강",
+    "description": "40국 · 구리 승 (구리 19승 · 이세돌 20승 · 1무)　춘란배 16강",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 40,
+      "score": [
+        19,
+        20,
+        1
+      ],
+      "black": "구리",
+      "moves": 297,
+      "url": "https://kifubara.app/games/5401d716-f71e-4b55-9556-6ee1f60692c6"
+    }
   },
   {
     "date": "2014-03-30",
     "type": "대국",
     "title": "10번기 3국 · 청두",
-    "description": "41국 · 구리 승　10번기 3국 · 청두. 이세돌 기준 2–1.",
+    "description": "41국 · 구리 승 (구리 20승 · 이세돌 20승 · 1무)　10번기 3국 · 청두. 이세돌 기준 2–1.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 41,
+      "score": [
+        20,
+        20,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 222,
+      "url": "https://kifubara.app/games/90db32c5-7c59-478d-8ffc-0ea038de6ca1"
+    }
   },
   {
     "date": "2006-03-30",
@@ -564,11 +662,22 @@
     "date": "2010-04-14",
     "type": "대국",
     "title": "후지쯔배 8강",
-    "description": "20국 · 이세돌 승　후지쯔배 8강",
+    "description": "20국 · 이세돌 승 (구리 9승 · 이세돌 11승 · 0무)　후지쯔배 8강",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 20,
+      "score": [
+        9,
+        11,
+        0
+      ],
+      "black": "구리",
+      "moves": 264,
+      "url": "https://kifubara.app/games/45c5fabc-6b21-4dfc-b64a-c93d0f683295"
+    }
   },
   {
     "date": "2013-04-18",
@@ -598,31 +707,64 @@
     "date": "2011-04-23",
     "type": "대국",
     "title": "BC카드배 결승 1국",
-    "description": "23국 · 구리 승　BC카드배 결승 1국",
+    "description": "23국 · 구리 승 (구리 12승 · 이세돌 11승 · 0무)　BC카드배 결승 1국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 23,
+      "score": [
+        12,
+        11,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 170,
+      "url": "https://kifubara.app/games/bf2e7017-7ac2-4c62-b406-a733f0ab4955"
+    }
   },
   {
     "date": "2011-04-24",
     "type": "대국",
     "title": "BC카드배 결승 2국",
-    "description": "24국 · 이세돌 승　BC카드배 결승 2국",
+    "description": "24국 · 이세돌 승 (구리 12승 · 이세돌 12승 · 0무)　BC카드배 결승 2국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 24,
+      "score": [
+        12,
+        12,
+        0
+      ],
+      "black": "구리",
+      "moves": 184,
+      "url": "https://kifubara.app/games/bdf7838b-b119-4e32-9e77-6c8a06308ec2"
+    }
   },
   {
     "date": "2011-04-26",
     "type": "대국",
     "title": "BC카드배 결승 3국",
-    "description": "25국 · 이세돌 승　BC카드배 결승 3국",
+    "description": "25국 · 이세돌 승 (구리 12승 · 이세돌 13승 · 0무)　BC카드배 결승 3국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 25,
+      "score": [
+        12,
+        13,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 261,
+      "url": "https://kifubara.app/games/244147ca-c0d8-4784-808c-4cfe97ac0026"
+    }
   },
   {
     "date": "2014-04-27",
@@ -639,21 +781,43 @@
     "date": "2011-04-27",
     "type": "대국",
     "title": "BC카드배 결승 4국",
-    "description": "26국 · 구리 승　BC카드배 결승 4국",
+    "description": "26국 · 구리 승 (구리 13승 · 이세돌 13승 · 0무)　BC카드배 결승 4국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 26,
+      "score": [
+        13,
+        13,
+        0
+      ],
+      "black": "구리",
+      "moves": 273,
+      "url": "https://kifubara.app/games/bf0aaba4-cb33-4a62-9278-2de31ec290cd"
+    }
   },
   {
     "date": "2014-04-27",
     "type": "대국",
     "title": "10번기 4국 · 신안 증도",
-    "description": "42국 · 구리 승　10번기 4국 · 신안 증도. 2–2 동점.",
+    "description": "42국 · 구리 승 (구리 21승 · 이세돌 20승 · 1무)　10번기 4국 · 신안 증도. 2–2 동점.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 42,
+      "score": [
+        21,
+        20,
+        1
+      ],
+      "black": "구리",
+      "moves": 179,
+      "url": "https://kifubara.app/games/a8e53be5-c06d-41ee-9585-6431ed69535d"
+    }
   },
   {
     "date": "2016-04-27",
@@ -675,11 +839,22 @@
     "date": "2011-04-28",
     "type": "대국",
     "title": "BC카드배 결승 5국",
-    "description": "27국 · 이세돌 승　BC카드배 결승 5국. 이세돌 3–2 우승.",
+    "description": "27국 · 이세돌 승 (구리 13승 · 이세돌 14승 · 0무)　BC카드배 결승 5국. 이세돌 3–2 우승.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 27,
+      "score": [
+        13,
+        14,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 207,
+      "url": "https://kifubara.app/games/7fafec69-a867-4014-b859-02e584e21653"
+    }
   },
   {
     "date": "2011-04-29",
@@ -722,21 +897,43 @@
     "date": "2005-05-03",
     "type": "대국",
     "title": "CSK배 3라운드",
-    "description": "5국 · 이세돌 승　CSK배 3라운드",
+    "description": "5국 · 이세돌 승 (구리 2승 · 이세돌 3승 · 0무)　CSK배 3라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 5,
+      "score": [
+        2,
+        3,
+        0
+      ],
+      "black": "구리",
+      "moves": 246,
+      "url": "https://kifubara.app/games/a2070709-1708-4248-8f22-18fe763a1210"
+    }
   },
   {
     "date": "2006-05-03",
     "type": "대국",
     "title": "CSK배 3라운드",
-    "description": "9국 · 구리 승　CSK배 3라운드",
+    "description": "9국 · 구리 승 (구리 5승 · 이세돌 4승 · 0무)　CSK배 3라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 9,
+      "score": [
+        5,
+        4,
+        0
+      ],
+      "black": "구리",
+      "moves": 153,
+      "url": "https://kifubara.app/games/9225f1dd-2794-44f9-b7a9-6791d85961a6"
+    }
   },
   {
     "date": "2026-05-06",
@@ -782,11 +979,22 @@
     "date": "2011-05-17",
     "type": "대국",
     "title": "보사이컵 초청전 2국",
-    "description": "28국 · 구리 승　보사이컵 초청전 2국",
+    "description": "28국 · 구리 승 (구리 14승 · 이세돌 14승 · 0무)　보사이컵 초청전 2국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 28,
+      "score": [
+        14,
+        14,
+        0
+      ],
+      "black": "구리",
+      "moves": 241,
+      "url": "https://kifubara.app/games/195c99c9-6069-4503-849b-1f8fa7be6ff6"
+    }
   },
   {
     "date": "2016-05-18",
@@ -805,11 +1013,22 @@
     "date": "2014-05-25",
     "type": "대국",
     "title": "10번기 5국 · 샹그리라",
-    "description": "43국 · 이세돌 승　10번기 5국 · 샹그리라. 3–2.",
+    "description": "43국 · 이세돌 승 (구리 21승 · 이세돌 21승 · 1무)　10번기 5국 · 샹그리라. 3–2.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 43,
+      "score": [
+        21,
+        21,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 223,
+      "url": "https://kifubara.app/games/8a2377d1-b7ee-4110-98b2-0c45f0f3b715"
+    }
   },
   {
     "date": "2009-05-26",
@@ -859,7 +1078,7 @@
     "date": "2016-05-30",
     "type": "대국",
     "title": "이세돌의 연승을 멈춘 구리",
-    "description": "49국 · 구리 승　청주 LG배 32강. 구리가 알파고전 이후 이세돌의 연승을 끊었다. 구리의 대진 관련 웨이보도 같은 날.",
+    "description": "49국 · 구리 승 (구리 24승 · 이세돌 24승 · 1무)　청주 LG배 32강. 구리가 알파고전 이후 이세돌의 연승을 끊었다. 구리의 대진 관련 웨이보도 같은 날.",
     "priority": 85,
     "links": [
       "https://gulee100.github.io/post/HVC-3tKpa/",
@@ -868,7 +1087,18 @@
     "original": "人机大战后一直期待与李九段对局，今天终于实现。",
     "translation": "알파고전 이후 줄곧 기다렸던 이 9단과의 대국이 오늘 드디어 이뤄졌다",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "match": {
+      "number": 49,
+      "score": [
+        24,
+        24,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 158,
+      "url": "https://kifubara.app/games/73c41cf4-3b18-4da0-ba0f-bf118be9a41c"
+    }
   },
   {
     "date": "2012-06-01",
@@ -937,21 +1167,43 @@
     "date": "2008-06-07",
     "type": "대국",
     "title": "후지쯔배 8강",
-    "description": "13국 · 구리 승　후지쯔배 8강",
+    "description": "13국 · 구리 승 (구리 7승 · 이세돌 6승 · 0무)　후지쯔배 8강",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 13,
+      "score": [
+        7,
+        6,
+        0
+      ],
+      "black": "구리",
+      "moves": 165,
+      "url": "https://kifubara.app/games/7a57e4e6-2b62-4087-a319-c0d4763adff8"
+    }
   },
   {
     "date": "2010-06-07",
     "type": "대국",
     "title": "LG배 32강",
-    "description": "21국 · 구리 승　LG배 32강",
+    "description": "21국 · 구리 승 (구리 10승 · 이세돌 11승 · 0무)　LG배 32강",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 21,
+      "score": [
+        10,
+        11,
+        0
+      ],
+      "black": "구리",
+      "moves": 291,
+      "url": "https://kifubara.app/games/0c3910a8-f84e-42f1-8c1f-eb05edc5b4d5"
+    }
   },
   {
     "date": "2009-06-08",
@@ -981,11 +1233,22 @@
     "date": "2006-06-10",
     "type": "대국",
     "title": "중국 갑조리그 5라운드",
-    "description": "10국 · 구리 승　중국 갑조리그 5라운드",
+    "description": "10국 · 구리 승 (구리 6승 · 이세돌 4승 · 0무)　중국 갑조리그 5라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 10,
+      "score": [
+        6,
+        4,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 226,
+      "url": "https://kifubara.app/games/400df3ce-6a72-431e-99f6-0d75a0ca7b8b"
+    }
   },
   {
     "date": "2004-06-11",
@@ -1001,11 +1264,22 @@
     "date": "2015-06-13",
     "type": "대국",
     "title": "중국 갑조리그 7라운드",
-    "description": "47국 · 구리 승　중국 갑조리그 7라운드",
+    "description": "47국 · 구리 승 (구리 22승 · 이세돌 24승 · 1무)　중국 갑조리그 7라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 47,
+      "score": [
+        22,
+        24,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 280,
+      "url": "https://kifubara.app/games/65d9972d-682d-4192-8e6c-3135e9f24a92"
+    }
   },
   {
     "date": "2009-06-15",
@@ -1021,12 +1295,23 @@
     "date": "2004-06-17",
     "type": "대국",
     "title": "안순에서 처음 마주 앉은 두 사람",
-    "description": "1국 · 구리 승　중국 갑조리그 안순 첫 공식 대결. 구리 5집 반 승. 이세돌은 패한 뒤에도 복기를 거듭했다.",
+    "description": "1국 · 구리 승 (구리 1승 · 이세돌 0승 · 0무)　중국 갑조리그 안순 첫 공식 대결. 구리 5집 반 승. 이세돌은 패한 뒤에도 복기를 거듭했다.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
     ],
-    "line": "처음 마주 앉은 여름"
+    "line": "처음 마주 앉은 여름",
+    "match": {
+      "number": 1,
+      "score": [
+        1,
+        0,
+        0
+      ],
+      "black": "구리",
+      "moves": 223,
+      "url": "https://kifubara.app/games/78b2b5aa-13ba-4623-860e-f9ed09a302d4"
+    }
   },
   {
     "date": "2016-06-17",
@@ -1071,21 +1356,43 @@
     "date": "2008-06-21",
     "type": "대국",
     "title": "중국 갑조리그 11라운드",
-    "description": "14국 · 이세돌 승　중국 갑조리그 11라운드",
+    "description": "14국 · 이세돌 승 (구리 7승 · 이세돌 7승 · 0무)　중국 갑조리그 11라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 14,
+      "score": [
+        7,
+        7,
+        0
+      ],
+      "black": "구리",
+      "moves": 146,
+      "url": "https://kifubara.app/games/246a6440-a7cf-48fb-af39-bc160a15d77e"
+    }
   },
   {
     "date": "2009-06-27",
     "type": "대국",
     "title": "중국 갑조리그 8라운드",
-    "description": "18국 · 이세돌 승　중국 갑조리그 8라운드. 오후 2시 50분 중국기원 왕이가 이세돌에게 도움을 제안했다.",
+    "description": "18국 · 이세돌 승 (구리 9승 · 이세돌 9승 · 0무)　중국 갑조리그 8라운드. 오후 2시 50분 중국기원 왕이가 이세돌에게 도움을 제안했다.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 18,
+      "score": [
+        9,
+        9,
+        0
+      ],
+      "black": "구리",
+      "moves": 148,
+      "url": "https://kifubara.app/games/793d1535-705a-40d4-97e2-de5b986fda7d"
+    }
   },
   {
     "date": "2009-06-28",
@@ -1160,7 +1467,7 @@
     "date": "2018-07-16",
     "type": "대국",
     "title": "쉰 번째 대국과 기념 케이크",
-    "description": "50국 · 이세돌 승　중국 갑조리그 10라운드. 50국 기념 케이크와 구리의 웨이보 글.",
+    "description": "50국 · 이세돌 승 (구리 24승 · 이세돌 25승 · 1무)　중국 갑조리그 10라운드. 50국 기념 케이크와 구리의 웨이보 글.",
     "priority": 85,
     "links": [
       "https://gulee100.github.io/post/ZgznJGXsn/",
@@ -1170,17 +1477,39 @@
     "original": "且下且珍惜",
     "translation": "한 판 한 판, 두면서 소중히 여기자",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "match": {
+      "number": 50,
+      "score": [
+        24,
+        25,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 278,
+      "url": "https://kifubara.app/games/66a494b6-d70a-4332-8489-7bd906b22c55"
+    }
   },
   {
     "date": "2014-07-27",
     "type": "대국",
     "title": "10번기 6국 · 루안",
-    "description": "44국 · 이세돌 승　10번기 6국 · 루안. 4–2.",
+    "description": "44국 · 이세돌 승 (구리 21승 · 이세돌 22승 · 1무)　10번기 6국 · 루안. 4–2.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 44,
+      "score": [
+        21,
+        22,
+        1
+      ],
+      "black": "구리",
+      "moves": 178,
+      "url": "https://kifubara.app/games/959770cd-1ab0-4448-afe3-75fa45a4843a"
+    }
   },
   {
     "date": "2018-07-31",
@@ -1213,11 +1542,22 @@
     "date": "2005-08-06",
     "type": "대국",
     "title": "중국 갑조리그 류판수이",
-    "description": "6국 · 이세돌 승　중국 갑조리그 류판수이. 청화 꽃병 일화가 나온 원정과 장소·연도가 같다. 술자리 날짜는 미상.",
+    "description": "6국 · 이세돌 승 (구리 2승 · 이세돌 4승 · 0무)　중국 갑조리그 류판수이. 청화 꽃병 일화가 나온 원정과 장소·연도가 같다. 술자리 날짜는 미상.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 6,
+      "score": [
+        2,
+        4,
+        0
+      ],
+      "black": "구리",
+      "moves": 284,
+      "url": "https://kifubara.app/games/e9dd2c5c-e969-44b0-a9c8-83757caf32ca"
+    }
   },
   {
     "date": "2025-08-18",
@@ -1281,11 +1621,22 @@
     "date": "2009-08-29",
     "type": "대국",
     "title": "구리가 아니었다면 오지 않았을 대국",
-    "description": "19국 · 이세돌 승　봉황고성배 세계바둑 정상대결. 이세돌은 구리가 상대라 휴직 중에도 참석했다고 밝혔다. 시상식 상금 상자 일화.",
+    "description": "19국 · 이세돌 승 (구리 9승 · 이세돌 10승 · 0무)　봉황고성배 세계바둑 정상대결. 이세돌은 구리가 상대라 휴직 중에도 참석했다고 밝혔다. 시상식 상금 상자 일화.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 19,
+      "score": [
+        9,
+        10,
+        0
+      ],
+      "black": "구리",
+      "moves": 303,
+      "url": "https://kifubara.app/games/6f90bdfa-c8d7-453b-9000-f40e49678660"
+    }
   },
   {
     "date": "2009-08-29",
@@ -1304,11 +1655,22 @@
     "date": "2014-08-31",
     "type": "대국",
     "title": "10번기 7국 · 라싸",
-    "description": "45국 · 이세돌 승　10번기 7국 · 라싸. 5–2.",
+    "description": "45국 · 이세돌 승 (구리 21승 · 이세돌 23승 · 1무)　10번기 7국 · 라싸. 5–2.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 45,
+      "score": [
+        21,
+        23,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 237,
+      "url": "https://kifubara.app/games/2e739b9e-2ac5-4f10-a11a-db89e6f673aa"
+    }
   },
   {
     "date": "2009-08-31",
@@ -1353,22 +1715,44 @@
     "date": "2012-09-05",
     "type": "대국",
     "title": "끝나지 않는 네 개의 패",
-    "description": "29국 · 무승부　삼성화재배 32강 승자조 사패빅. 인용 기사에 9월 4일 표기가 있으나 연표 제목과 전적표는 모두 5일이다.",
+    "description": "29국 · 무승부 (구리 14승 · 이세돌 14승 · 1무)　삼성화재배 32강 승자조 사패빅. 인용 기사에 9월 4일 표기가 있으나 연표 제목과 전적표는 모두 5일이다.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
     ],
-    "line": "누구도 양보하지 않은 한 판"
+    "line": "누구도 양보하지 않은 한 판",
+    "match": {
+      "number": 29,
+      "score": [
+        14,
+        14,
+        1
+      ],
+      "black": "구리",
+      "moves": 163,
+      "url": "https://kifubara.app/games/224c1633-11ba-41e2-9b12-55b3351daf3c"
+    }
   },
   {
     "date": "2012-09-05",
     "type": "대국",
     "title": "사패빅 뒤 다시 마주 앉다",
-    "description": "30국 · 구리 승　삼성화재배 당일 재대국",
+    "description": "30국 · 구리 승 (구리 15승 · 이세돌 14승 · 1무)　삼성화재배 당일 재대국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 30,
+      "score": [
+        15,
+        14,
+        1
+      ],
+      "black": "구리",
+      "moves": 291,
+      "url": "https://kifubara.app/games/b010032f-fbe2-4299-ac82-b2eec40b333e"
+    }
   },
   {
     "date": "2012-09-05",
@@ -1437,11 +1821,22 @@
     "date": "2012-09-16",
     "type": "대국",
     "title": "계림배 세계챔피언 쟁패전 결승",
-    "description": "31국 · 구리 승　계림배 세계챔피언 쟁패전 결승",
+    "description": "31국 · 구리 승 (구리 16승 · 이세돌 14승 · 1무)　계림배 세계챔피언 쟁패전 결승",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 31,
+      "score": [
+        16,
+        14,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 214,
+      "url": "https://kifubara.app/games/8517f562-f876-4952-8d54-b6b97eaae563"
+    }
   },
   {
     "date": "2014-09-25",
@@ -1470,12 +1865,23 @@
     "date": "2014-09-28",
     "type": "대국",
     "title": "충칭에서 여덟 판으로 끝난 10번기",
-    "description": "46국 · 이세돌 승　10번기 8국 · 구리의 고향 충칭. 가족들이 지켜보는 가운데 이세돌 6–2로 시리즈 종료.",
+    "description": "46국 · 이세돌 승 (구리 21승 · 이세돌 24승 · 1무)　10번기 8국 · 구리의 고향 충칭. 가족들이 지켜보는 가운데 이세돌 6–2로 시리즈 종료.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
     ],
-    "line": "열 판의 약속은 여덟 판으로"
+    "line": "열 판의 약속은 여덟 판으로",
+    "match": {
+      "number": 46,
+      "score": [
+        21,
+        24,
+        1
+      ],
+      "black": "구리",
+      "moves": 350,
+      "url": "https://kifubara.app/games/cd47133f-bbd8-436b-a568-2a73613d6774"
+    }
   },
   {
     "date": "2014-09-29",
@@ -1538,31 +1944,64 @@
     "date": "2007-10-13",
     "type": "대국",
     "title": "중국 갑조리그 13라운드",
-    "description": "12국 · 이세돌 승　중국 갑조리그 13라운드",
+    "description": "12국 · 이세돌 승 (구리 6승 · 이세돌 6승 · 0무)　중국 갑조리그 13라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 12,
+      "score": [
+        6,
+        6,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 215,
+      "url": "https://kifubara.app/games/2ddc1149-54b8-4275-b6b1-71c664c0e516"
+    }
   },
   {
     "date": "2010-10-14",
     "type": "대국",
     "title": "삼성화재배 8강",
-    "description": "22국 · 구리 승　삼성화재배 8강",
+    "description": "22국 · 구리 승 (구리 11승 · 이세돌 11승 · 0무)　삼성화재배 8강",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 22,
+      "score": [
+        11,
+        11,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 246,
+      "url": "https://kifubara.app/games/a3b72a15-66a6-45c1-9a13-e2eeefccf94f"
+    }
   },
   {
     "date": "2005-10-19",
     "type": "대국",
     "title": "LG배 준결승",
-    "description": "7국 · 구리 승　LG배 준결승. 이듬해 보도된 점심시간 훈수 의혹과 관련된 판. 구리는 의혹을 반박했다.",
+    "description": "7국 · 구리 승 (구리 3승 · 이세돌 4승 · 0무)　LG배 준결승. 이듬해 보도된 점심시간 훈수 의혹과 관련된 판. 구리는 의혹을 반박했다.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 7,
+      "score": [
+        3,
+        4,
+        0
+      ],
+      "black": "구리",
+      "moves": null,
+      "url": "https://kifubara.app/games/345b1555-0179-4c95-9108-ce5d84fb77ca"
+    }
   },
   {
     "date": "2013-10-19",
@@ -1582,21 +2021,44 @@
     "date": "2013-10-20",
     "type": "대국",
     "title": "중국 갑조리그 17라운드",
-    "description": "36국 · 이세돌 승　중국 갑조리그 17라운드",
+    "description": "36국 · 이세돌 승 (구리 17승 · 이세돌 18승 · 1무)　중국 갑조리그 17라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 36,
+      "score": [
+        17,
+        18,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 163,
+      "url": "https://kifubara.app/games/939d4c2c-0174-49ac-98f0-f03f5b7cd8f0"
+    }
   },
   {
     "date": "2015-10-28",
     "type": "대국",
     "title": "중국 갑조리그 18라운드",
-    "description": "48국 · 구리 승　중국 갑조리그 18라운드",
+    "description": "48국 · 구리 승 (구리 23승 · 이세돌 24승 · 1무)　중국 갑조리그 18라운드",
     "priority": 50,
     "links": [
-      "https://leesedol-vs-guli.com/"
-    ]
+      "https://leesedol-vs-guli.com/",
+      "https://sports.sina.cn/others/qipai/2015-10-28/detail-ifxizwsm2466580.d.html"
+    ],
+    "match": {
+      "number": 48,
+      "score": [
+        23,
+        24,
+        1
+      ],
+      "black": "구리",
+      "moves": 197,
+      "url": "https://kifubara.app/games/50b63e8d-8174-43d7-bbc8-72e9bfdd8685"
+    }
   },
   {
     "date": "2014-10-30",
@@ -1612,22 +2074,44 @@
     "date": "2018-11-09",
     "type": "대국",
     "title": "꽃 브로치와 마지막 대국, 25승씩",
-    "description": "51국 · 구리 승　중국 갑조리그 23라운드. 마지막 맞대결. 이세돌은 꽃 브로치를 달았다.",
+    "description": "51국 · 구리 승 (구리 25승 · 이세돌 25승 · 1무)　중국 갑조리그 23라운드. 마지막 맞대결. 이세돌은 꽃 브로치를 달았다.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
     ],
-    "line": "스물다섯 번씩 이기고, 한 번은 비기고"
+    "line": "스물다섯 번씩 이기고, 한 번은 비기고",
+    "match": {
+      "number": 51,
+      "score": [
+        25,
+        25,
+        1
+      ],
+      "black": "구리",
+      "moves": 187,
+      "url": "https://kifubara.app/games/435f239b-ccf4-4a96-b239-bf4bd8f2d55f"
+    }
   },
   {
     "date": "2006-11-11",
     "type": "대국",
     "title": "중국 갑조리그 16라운드",
-    "description": "11국 · 이세돌 승　중국 갑조리그 16라운드",
+    "description": "11국 · 이세돌 승 (구리 6승 · 이세돌 5승 · 0무)　중국 갑조리그 16라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 11,
+      "score": [
+        6,
+        5,
+        0
+      ],
+      "black": "구리",
+      "moves": 218,
+      "url": "https://kifubara.app/games/3db0be46-0f50-426b-9a24-2ab35551e20a"
+    }
   },
   {
     "date": "2004-11-15",
@@ -1649,21 +2133,43 @@
     "date": "2004-11-16",
     "type": "대국",
     "title": "삼성화재배 준결승 1국",
-    "description": "2국 · 이세돌 승　삼성화재배 준결승 1국",
+    "description": "2국 · 이세돌 승 (구리 1승 · 이세돌 1승 · 0무)　삼성화재배 준결승 1국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 2,
+      "score": [
+        1,
+        1,
+        0
+      ],
+      "black": "구리",
+      "moves": 228,
+      "url": "https://kifubara.app/games/ef7ff53a-4477-46fd-a24f-15bdda58d579"
+    }
   },
   {
     "date": "2004-11-18",
     "type": "대국",
     "title": "삼성화재배 준결승 2국",
-    "description": "3국 · 구리 승　삼성화재배 준결승 2국",
+    "description": "3국 · 구리 승 (구리 2승 · 이세돌 1승 · 0무)　삼성화재배 준결승 2국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 3,
+      "score": [
+        2,
+        1,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 172,
+      "url": "https://kifubara.app/games/d2ac6045-78c4-4ffd-9f33-1fe24e258dc3"
+    }
   },
   {
     "date": "2019-11-19",
@@ -1685,11 +2191,22 @@
     "date": "2004-11-19",
     "type": "대국",
     "title": "삼성화재배 준결승 3국",
-    "description": "4국 · 이세돌 승　삼성화재배 준결승 3국. 이세돌 2–1 결승 진출. 구리는 훗날 이 패배가 큰 자극이었다고 회고했다.",
+    "description": "4국 · 이세돌 승 (구리 2승 · 이세돌 2승 · 0무)　삼성화재배 준결승 3국. 이세돌 2–1 결승 진출. 구리는 훗날 이 패배가 큰 자극이었다고 회고했다.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 4,
+      "score": [
+        2,
+        2,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 157,
+      "url": "https://kifubara.app/games/d2ce9d8a-5ecb-457f-9d67-c8bb2bbf161a"
+    }
   },
   {
     "date": "2004-11-19",
@@ -1770,31 +2287,64 @@
     "date": "2005-12-10",
     "type": "대국",
     "title": "중국 갑조리그 20라운드",
-    "description": "8국 · 구리 승　중국 갑조리그 20라운드",
+    "description": "8국 · 구리 승 (구리 4승 · 이세돌 4승 · 0무)　중국 갑조리그 20라운드",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 8,
+      "score": [
+        4,
+        4,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 156,
+      "url": "https://kifubara.app/games/e265c28b-5493-4fe0-9b2c-f974c9721a85"
+    }
   },
   {
     "date": "2012-12-11",
     "type": "대국",
     "title": "삼성화재배 결승 1국",
-    "description": "32국 · 이세돌 승　삼성화재배 결승 1국",
+    "description": "32국 · 이세돌 승 (구리 16승 · 이세돌 15승 · 1무)　삼성화재배 결승 1국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 32,
+      "score": [
+        16,
+        15,
+        1
+      ],
+      "black": "구리",
+      "moves": 306,
+      "url": "https://kifubara.app/games/b53bde80-0f06-4091-bb42-b02a31159362"
+    }
   },
   {
     "date": "2012-12-12",
     "type": "대국",
     "title": "삼성화재배 결승 2국",
-    "description": "33국 · 구리 승　삼성화재배 결승 2국",
+    "description": "33국 · 구리 승 (구리 17승 · 이세돌 15승 · 1무)　삼성화재배 결승 2국",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 33,
+      "score": [
+        17,
+        15,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 174,
+      "url": "https://kifubara.app/games/08251a04-2364-4fda-93fc-3a9971c6125c"
+    }
   },
   {
     "date": "2012-12-13",
@@ -1816,11 +2366,22 @@
     "date": "2012-12-13",
     "type": "대국",
     "title": "삼성화재배 결승 3국",
-    "description": "34국 · 이세돌 승　삼성화재배 결승 3국. 이세돌 2–1 우승.",
+    "description": "34국 · 이세돌 승 (구리 17승 · 이세돌 16승 · 1무)　삼성화재배 결승 3국. 이세돌 2–1 우승.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
-    ]
+    ],
+    "match": {
+      "number": 34,
+      "score": [
+        17,
+        16,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 270,
+      "url": "https://kifubara.app/games/08a5f184-e43b-447f-a90f-037fef14028f"
+    }
   },
   {
     "date": "2012-12-15",

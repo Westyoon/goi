@@ -1,5 +1,5 @@
-@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf);font-weight:400;font-display:swap;}
-@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf);font-weight:900;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=2);font-weight:400;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=2);font-weight:900;font-display:swap;}
 @font-face{font-family:"Noto Diary SC";src:url(fonts/sc.otf);font-weight:400;font-display:swap;unicode-range:U+4E00-4E51,U+4E54-9FFF;}
 :root{--paper:#f7f5ee;--ink:#23312c;--red:#ad452e;--rule:#28382d33;--serif:"Noto Diary SC","Noto Diary KR","Noto Serif KR","Noto Serif CJK KR","AppleMyungjo","Batang",serif}
 *{box-sizing:border-box}
@@ -75,3 +75,16 @@ header{height:68px}#home{font-size:17px;gap:6px}.logo{transform:scale(.82)}nav b
 }
 .credit{font-size:13px;color:var(--red);margin-top:-.35em}
 #home{font-family:"Noto Serif SC Diary",var(--serif);font-weight:900;letter-spacing:.06em;font-size:24px}
+.record{font-size:13px;line-height:1.8;margin:12px auto;color:#54615a;max-width:32em}
+.record strong{display:block;font-weight:900;color:var(--ink);text-wrap:balance}
+.record a,.record span{display:inline-block;margin:10px 6px 3px}
+.record a{color:var(--red);font-weight:900}
+.record small{display:block}
+.record summary{cursor:pointer;padding:8px;color:var(--ink)}
+.record details{max-width:340px;margin:6px auto;border-top:1px solid var(--rule)}
+.controls{display:flex;align-items:center;gap:8px;margin-top:12px}
+.controls input{flex:1;min-width:0;accent-color:var(--red)}
+.controls button{font-size:23px;min-width:40px}
+.controls button:disabled{opacity:.28}
+.controls output{min-width:4em}
+.left{min-width:0;width:100%}
