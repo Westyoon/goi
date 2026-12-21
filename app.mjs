@@ -1,6 +1,6 @@
 import {todayKST,daily,monthly,background,replay} from './calendar.mjs'
 const $=s=>document.querySelector(s)
-const [events,games]=await Promise.all(['events','games'].map(async key=>(await fetch('./'+key+'.json?v=5')).json()))
+const [events,games]=await Promise.all(['events','games'].map(async key=>(await fetch('./'+key+'.json?v=6')).json()))
 let date=todayKST(), view='day',idx=0,timers=[],today=date
 const iso=d=>d.toISOString().slice(0,10)
 const fmt=d=>d.replaceAll('-','.')
@@ -51,7 +51,7 @@ function story(){
  const host=new URL(url).hostname
  return '<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+(host.includes('notion')?'아카이브':host.includes('gulee')?'중문 기록':host.includes('weibo.com')?'해설 기록':host.includes('bjnews')?'신경보 기사':host.includes('leesedol-vs-guli')?'전적표':'관련 기사')+' ↗</a>'
  }).join('')
- const label=['보도','게시'].includes(e.type)&&e.years?e.years+'년 전 '+e.type:e.label
+ const label=e.type==='직접 쓴 글'&&e.years?e.years+'년 전 쓴 글':e.label
  s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="이전 기록">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="다음 기록">›</button></div>':'')
  const headline=$('h1')
  headline.textContent=e.original ? e.translation : e.speaker ? '“'+e.translation+'”' : e.line||e.title
@@ -75,7 +75,7 @@ function story(){
   panel.className='record'
   panel.innerHTML='<strong>'+score+'</strong>'+(context===headline.textContent?'':'<div>'+context+'</div>')
   $('.details').replaceWith(panel)
- }else $('.details').textContent=e.description.startsWith('구리의 SNS 게시일')?e.title:e.description
+ }else $('.details').textContent=e.description
  s.querySelectorAll('.pager button').forEach((b,i)=>b.onclick=()=>{idx=(idx+(i?1:-1)+a.length)%a.length;story()})
 }
 const axis=Array.from({length:19},(_,i)=>20+i*20)
@@ -169,7 +169,7 @@ $('#home').onclick=$('#today').onclick=()=>show(todayKST())
 $('#days').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.date)}
 const dlg=$('dialog')
 $('#about').onclick=()=>{
- $('#info').innerHTML='<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 보도와 게시는 자료가 공개된 날을 가리킵니다.</p><p>한국 시간으로 날짜가 바뀌면 기보도 이어집니다. 붉은 점은 마지막 수입니다. 대국일에는 그날의 기보가 자동으로 재생됩니다. 속도 버튼으로 재생 속도를 바꾸거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
+ $('#info').innerHTML='<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 기사 발행일이나 영상 공개일은 기념일로 세지 않습니다. 두 사람이 만난 날, 서로에 관해 말한 날, 직접 글을 남긴 날을 기준으로 삼았습니다.</p><p>한국 시간으로 날짜가 바뀌면 기보도 이어집니다. 붉은 점은 마지막 수입니다. 대국일에는 그날의 기보가 자동으로 재생됩니다. 속도 버튼으로 재생 속도를 바꾸거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
  const cards=daily(events,date)
  const match=cards[idx]?.match||cards.find(e=>e.match)?.match
  if(match){
