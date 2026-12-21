@@ -1,5 +1,5 @@
-@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=2);font-weight:400;font-display:swap;}
-@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=2);font-weight:900;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=9);font-weight:400;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=9);font-weight:900;font-display:swap;}
 @font-face{font-family:"Noto Diary SC";src:url(fonts/sc.otf);font-weight:400;font-display:swap;unicode-range:U+4E00-4E51,U+4E54-9FFF;}
 :root{--paper:#f7f5ee;--ink:#23312c;--red:#ad452e;--rule:#28382d33;--serif:"Noto Diary SC","Noto Diary KR","Noto Serif KR","Noto Serif CJK KR","AppleMyungjo","Batang",serif}
 *{box-sizing:border-box}

@@ -1,6 +1,6 @@
 import {todayKST,daily,monthly,background,replay} from './calendar.mjs'
 const $=s=>document.querySelector(s)
-const [events,games]=await Promise.all(['events','games'].map(async key=>(await fetch('./'+key+'.json?v=7')).json()))
+const [events,games]=await Promise.all(['events','games'].map(async key=>(await fetch('./'+key+'.json?v=9')).json()))
 let date=todayKST(), view='day',idx=0,timers=[],today=date
 const iso=d=>d.toISOString().slice(0,10)
 const fmt=d=>d.replaceAll('-','.')

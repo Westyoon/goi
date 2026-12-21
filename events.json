@@ -458,10 +458,8 @@
     "type": "대국",
     "title": "10번기 4국 · 신안 증도",
     "description": "42국 · 구리 승 (구리 21승 · 이세돌 20승 · 1무)　10번기 4국 · 신안 증도. 2–2 동점.",
-    "priority": 50,
-    "links": [
-      "https://leesedol-vs-guli.com/"
-    ],
+    "priority": 110,
+    "links": [],
     "match": {
       "number": 42,
       "score": [
@@ -473,7 +471,10 @@
       "moves": 179,
       "sequence": "pddpqpdcfqcnlqpmpjpppqoqpoopqqoopnonomrnqmplqlolqknmipceicncocndpfkcfcgddbcbddccgcidfdhdhcjdffdffhqcpcdhihejlgngldnbnemenflenkqeqdmfqfmglmlokolpkpmqlreqfpemerdrfrfldncokblbjbnapapgqgphqhpiqiebifgeefhgehdihhggghlnknmmlillkmmrfkgkfjekglgmhlenhmorprkfgnkkigjjoigjfiikfmelmjmkogkhlhkgkijifblskrdegfhfhbksjsmsjrpsqsosqnnhohoeofesfsdsepdqieodpejelalcheedeceefedaeo",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-04-27_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "speaker": "구리",
+    "translation": "평소 너의 바둑이 파도가 치듯 변화무쌍한데 이래서인가?",
+    "medium": "『이세돌, 인생의 수읽기』"
   },
   {
     "date": "2016-04-27",
