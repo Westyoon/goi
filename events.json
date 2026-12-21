@@ -11,6 +11,20 @@
     "line": "축하주 한 잔 얻어 마시러, 충칭까지"
   },
   {
+    "date": "2024-01-16",
+    "type": "영상 공개",
+    "title": "나 아직 기억해?",
+    "description": "충칭바둑협회 브이로그에 구리가 자신을 기억하느냐고 묻는 장면이 실렸다.",
+    "priority": 35,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "speaker": "구리",
+    "medium": "충칭바둑협회 브이로그 자막",
+    "translation": "나 아직 기억해?",
+    "original": "还记得我？"
+  },
+  {
     "date": "2014-01-26",
     "type": "대국",
     "title": "베이징, 열 판의 첫 수",
@@ -1024,6 +1038,21 @@
     }
   },
   {
+    "date": "2021-09-02",
+    "type": "영상 공개",
+    "title": "아직도 우리 약속을 기억할까",
+    "description": "구리가 도우인에서 이세돌과 알파고가 함께 언급되는 데 대한 질투 질문에 답했다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/Af6wROr5V/",
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "original": "不知道李世石还记不记得我们的约定？",
+    "translation": "이세돌은 아직도 우리 약속을 기억할까?",
+    "medium": "도우인 제목",
+    "speaker": "구리"
+  },
+  {
     "date": "2012-09-05",
     "type": "대국",
     "title": "끝나지 않는 네 개의 패",
@@ -1078,6 +1107,35 @@
       "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
     ],
     "line": "비를 뚫고 찾아간 밤, 서로에게 받은 사인"
+  },
+  {
+    "date": "2026-09-06",
+    "type": "영상 공개",
+    "title": "동반자라는 말, 여전히 보고 싶다는 답",
+    "description": "EBS 다큐에서 이세돌은 구리를 동반자로 표현했고 구리는 여전히 이세돌이 보고 싶다고 말했다.",
+    "priority": 95,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "line": "사실 아직도 너무 보고 싶습니다",
+    "speaker": "구리",
+    "medium": "EBS 시대목격 · 아카이브 번역",
+    "translation": "사실 아직도 너무 보고 싶습니다."
+  },
+  {
+    "date": "2021-09-06",
+    "type": "영상 공개",
+    "title": "다시 태어나도 만났을까",
+    "description": "구리가 도우인에서 높이 평가하는 기사와 이세돌을 만난 시절을 이야기했다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/oVkhnL864/",
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "original": "与他，亦敌也亦友。",
+    "translation": "그와 나는 적이자 친구다",
+    "medium": "도우인 제목",
+    "speaker": "구리"
   },
   {
     "date": "2014-09-12",
@@ -1390,6 +1448,43 @@
     }
   },
   {
+    "date": "2020-11-20",
+    "type": "영상 공개",
+    "title": "하늘이 내게 준 또 한 사람",
+    "description": "충칭 캠페인 영상에서 구리가 두 사람이 25승씩 나눈 시대를 회고했다.",
+    "priority": 35,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "line": "하늘은 내게 이세돌을 하나 더 주었다"
+  },
+  {
+    "date": "2013-11-24",
+    "type": "사건",
+    "speaker": "이세돌",
+    "medium": "10번기 개막식 · 사이버오로 수록",
+    "translation": "구리는 내 바둑인생에 있어 최고의 선물이다.",
+    "title": "10번기 개막식에서 주고받은 말",
+    "description": "베이징에서 열린 10번기 개막 기자회견에서 두 사람이 서로에 대해 이야기했다.",
+    "priority": 91,
+    "links": [
+      "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
+    ]
+  },
+  {
+    "date": "2013-11-24",
+    "type": "사건",
+    "speaker": "구리",
+    "medium": "10번기 개막식 · 사이버오로 수록",
+    "translation": "이세돌은 내가 바둑에서 끊임없이 추구하던 목표다.",
+    "title": "10번기 개막식에서 주고받은 말",
+    "description": "베이징에서 열린 10번기 개막 기자회견에서 두 사람이 서로에 대해 이야기했다.",
+    "priority": 90,
+    "links": [
+      "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
+    ]
+  },
+  {
     "date": "2012-12-10",
     "type": "사건",
     "title": "내 바둑의 길잡이",
@@ -1509,6 +1604,19 @@
     }
   },
   {
+    "date": "2012-12-13",
+    "type": "사건",
+    "speaker": "이세돌",
+    "medium": "삼성화재배 결승 후 기자회견 · 타이젬",
+    "translation": "구리와 마흔살, 아니 환갑의 나이에도 승부를 겨루고 싶다.",
+    "title": "환갑에도 마주 앉고 싶은 상대",
+    "description": "삼성화재배 우승 직후, 이세돌이 구리와의 다음 승부를 이야기했다.",
+    "priority": 94,
+    "links": [
+      "https://news.tygem.com/news/tnews/viewpage.asp?find=&findword=&gubun=2&igubun=&pagec=360&seq=15925"
+    ]
+  },
+  {
     "date": "2012-12-15",
     "type": "직접 쓴 글",
     "title": "페이스북에서 웨이보로 건너간 응원",
@@ -1599,44 +1707,5 @@
     "translation": "정이 깊으면 예부터 이별에 가슴 아픈 법",
     "medium": "웨이보",
     "speaker": "구리"
-  },
-  {
-    "date": "2013-11-24",
-    "type": "사건",
-    "speaker": "이세돌",
-    "medium": "10번기 개막식 · 사이버오로 수록",
-    "translation": "구리는 내 바둑인생에 있어 최고의 선물이다.",
-    "title": "10번기 개막식에서 주고받은 말",
-    "description": "베이징에서 열린 10번기 개막 기자회견에서 두 사람이 서로에 대해 이야기했다.",
-    "priority": 91,
-    "links": [
-      "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
-    ]
-  },
-  {
-    "date": "2013-11-24",
-    "type": "사건",
-    "speaker": "구리",
-    "medium": "10번기 개막식 · 사이버오로 수록",
-    "translation": "이세돌은 내가 바둑에서 끊임없이 추구하던 목표다.",
-    "title": "10번기 개막식에서 주고받은 말",
-    "description": "베이징에서 열린 10번기 개막 기자회견에서 두 사람이 서로에 대해 이야기했다.",
-    "priority": 90,
-    "links": [
-      "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
-    ]
-  },
-  {
-    "date": "2012-12-13",
-    "type": "사건",
-    "speaker": "이세돌",
-    "medium": "삼성화재배 결승 후 기자회견 · 타이젬",
-    "translation": "구리와 마흔살, 아니 환갑의 나이에도 승부를 겨루고 싶다.",
-    "title": "환갑에도 마주 앉고 싶은 상대",
-    "description": "삼성화재배 우승 직후, 이세돌이 구리와의 다음 승부를 이야기했다.",
-    "priority": 94,
-    "links": [
-      "https://news.tygem.com/news/tnews/viewpage.asp?find=&findword=&gubun=2&igubun=&pagec=360&seq=15925"
-    ]
   }
 ]
