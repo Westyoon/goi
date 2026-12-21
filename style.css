@@ -1,5 +1,5 @@
-@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=9);font-weight:400;font-display:swap;}
-@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=9);font-weight:900;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=10);font-weight:400;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=10);font-weight:900;font-display:swap;}
 @font-face{font-family:"Noto Diary SC";src:url(fonts/sc.otf);font-weight:400;font-display:swap;unicode-range:U+4E00-4E51,U+4E54-9FFF;}
 :root{--paper:#f7f5ee;--ink:#23312c;--red:#ad452e;--rule:#28382d33;--serif:"Noto Diary SC","Noto Diary KR","Noto Serif KR","Noto Serif CJK KR","AppleMyungjo","Batang",serif}
 *{box-sizing:border-box}
@@ -55,15 +55,13 @@ footer span{letter-spacing:.24em;font-family:var(--serif)}
 #days button:hover{background:#00000007}
 #days button.sel{background:#e9e5d9}
 #days button.now{box-shadow:inset 0 3px var(--red)}
-#days small{font:13px/1.45 var(--serif);text-align:left;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-#days i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-left:7px;vertical-align:middle}
 dialog{width:min(440px,92%);color:inherit;border:0;border-radius:7px;background:var(--paper);padding:26px}
 dialog::backdrop{background:#16221d78}
 form{float:right;font-size:24px}
 #info button{display:block;width:100%;padding:12px;border-top:1px solid var(--rule)}
 @media(max-width:760px){
 header{height:68px}#home{font-size:17px;gap:6px}.logo{transform:scale(.82)}nav button{padding:5px 11px;font-size:13px}
-#sheet{display:flex;flex-direction:column;gap:25px;padding:22px 0 30px}.datebar{font-size:17px}.number{margin:0 0 18px;gap:14px}#num{font-size:118px}#weekday{font-size:13px}#story{min-height:0;padding-top:16px}h1{margin:10px auto;font-size:23px}.details{max-width:95%}.right{max-width:440px}.caption{font-size:16px}#days button{padding:6px 2px;font-size:17px;height:76px}#days small{font-size:10px;word-break:break-all}#days i{margin-left:4px;width:5px;height:5px}#grid{min-height:calc(100svh - 145px)}
+#sheet{display:flex;flex-direction:column;gap:25px;padding:22px 0 30px}.datebar{font-size:17px}.number{margin:0 0 18px;gap:14px}#num{font-size:118px}#weekday{font-size:13px}#story{min-height:0;padding-top:16px}h1{margin:10px auto;font-size:23px}.details{max-width:95%}.right{max-width:440px}.caption{font-size:16px}#days button{padding:6px 2px;font-size:17px;height:76px}#grid{min-height:calc(100svh - 145px)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 
@@ -93,3 +91,34 @@ header{height:68px}#home{font-size:17px;gap:6px}.logo{transform:scale(.82)}nav b
 #again{min-width:42px}
 .right:has(#transport:not([hidden])){max-width:min(510px,57svh)}
 @media(max-width:760px){.right:has(#transport:not([hidden])){max-width:440px}.buttons{gap:5px}}
+
+:root{--blue:#295c85;--band:#dfebf3}
+.key,.key span,#days b,#days button>span{display:flex;align-items:center}
+.key{justify-content:center;gap:22px;font-size:13px;margin-top:14px}
+.key span{gap:7px}
+.key i,#days i{display:block;background:var(--red);width:7px;height:7px;border-radius:50%}
+.key i.match,#days i.match{background:var(--blue)}
+#days button>span{gap:7px;line-height:1.4;flex-wrap:wrap}
+#days b{gap:3px}
+#days button{height:auto;min-height:clamp(108px,13vh,140px);padding:8px 0;gap:4px}
+#days button>span{padding:0 9px}
+#days small{display:block;width:100%;color:var(--red);font:14px/1.45 var(--serif);padding:4px 9px;overflow-wrap:anywhere}
+#days small.bout,.bout .meta{color:var(--blue)}
+#days em{display:block;font:12px/1.35 var(--serif);margin-bottom:2px;letter-spacing:.035em}
+#days .joinLeft small,#days .joinRight small{background:var(--band)}
+#days .joinRight:not(.joinLeft) small{border-radius:6px 0 0 6px}
+#days .joinLeft:not(.joinRight) small{border-radius:0 6px 6px 0}
+#compact{font-size:13px}
+.compact .right{display:none}
+.compact #sheet:not([hidden]){display:flex;justify-content:center;align-items:center}
+.compact .left{max-width:540px}
+dialog{max-height:84svh;overflow:auto}
+@media(max-width:760px){
+ #days{margin-top:16px}
+ #days button{min-height:99px;padding:7px 0;gap:2px}
+ #days button>span{gap:3px;padding:0 2px;font-size:16px}
+ #days b{gap:2px}#days i{width:5px;height:5px}
+ #days small{font-size:clamp(10px,2.72vw,13px);line-height:1.34;padding:4px 2px;letter-spacing:-.045em;word-break:keep-all}
+ #days em{font-size:10px}
+ #days .joinLeft small,#days .joinRight small{min-height:6.35em}
+}

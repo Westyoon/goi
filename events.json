@@ -8,7 +8,8 @@
     "links": [
       "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
     ],
-    "line": "축하주 한 잔 얻어 마시러, 충칭까지"
+    "line": "축하주 한 잔 얻어 마시러, 충칭까지",
+    "monthLabel": "구리 결혼식"
   },
   {
     "date": "2024-01-16",
@@ -22,7 +23,8 @@
     "speaker": "구리",
     "medium": "충칭바둑협회 브이로그 자막",
     "translation": "나 아직 기억해?",
-    "original": "还记得我？"
+    "original": "还记得我？",
+    "monthLabel": "나 아직 기억해?"
   },
   {
     "date": "2014-01-26",
@@ -50,7 +52,17 @@
       "moves": 251,
       "sequence": "pddpqpdcfqdnlqeqfpipcickceoplogoqnjqendmemgmdocoeodlflfrhqimcpcqbpbobqcrbrbseresgrfsfjhjklqqrqlnmnlmmodijngpgqglgkhkfirrinhnhpjmhokokmkniokpillppqnqqrjljkhmkkiiikhlmknlnkolmlmmonnnokplpkqlhhjhqkrljflhlfnhphmfleigkikhmgghgihigghgfhheedhcecngmhmilgoilindmdpiqiqhrjncmcriqjneofpfqgkcidhdjbebfbgbdbjcnbobmbpcicibkbjakafceafdfeffeegfifhfdhialciejdjekdgaqdqcrdpgrhoebjbklroomqmprbrcscqbdjorepdqjrprqsirkriqisqfrfpnpopmjggebmblgsdrcjelfmekfkegeffgdgrornsnsmsoqormnroqspslrpsmghihsrohqhbnnsajaiaksboaejradkmeap",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-01-26_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "10번기 1국"
+  },
+  {
+    "date": "1983-02-03",
+    "type": "생일",
+    "title": "구리 생일",
+    "monthLabel": "구리 생일",
+    "description": "1983년 2월 3일 출생",
+    "priority": 50,
+    "links": []
   },
   {
     "date": "2009-02-19",
@@ -72,7 +84,8 @@
       "moves": 294,
       "sequence": "pdddqpdpoqqjfccfqhqmjdqfplofndpiqerfqlfqjpoonllolqjoipqopppollphrjrirkrhjmnqnroppqrprqrnspiohohninkpkqhpgohqjqmmmlhmfnglflfkelklkmlmmompkoknjnolokomnmmnlpkkmjpkkjjjkijikoojnkpmjhihnonnlnonjkcpekigikkhfedbkehchdkcrormjcjbibocodlbmchbicldlhiakggdgcheidmegblfpcrdrerbpfogqgrgqbseobgefdhadecekffgccdcmfnegfhfggkdjeghfffhhggjlemdgadgcbjacddabebfadeeefdfhjhiiihhifdjejdiafcababbabaaqkpjbabcbdaaeqfpbafoegehgnaaoenfbaclacdmahbgagmbbjbkcjdkennbncbhaidnrcscqdqckbkarcemfmqceoeprchkijqcdocorcnjmiqcakckrcmklkqcalbmrcljjlqcamrcparaqabnirhrhsgsisgqpgmgnhnaoanimhohcichanaosnsmsonpmqlomoiqjreifjgkjgeb",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-02-19_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "농심신라면배 13국"
   },
   {
     "date": "2009-02-23",
@@ -96,7 +109,9 @@
       "moves": 163,
       "sequence": "pddpqpdcoqqjdeceddcdeccfqgqmdbccjdgegcpcqcocqbnepelckbkfcnckcqcpdqepbpbobqcofqgogqiojfjgifkekdldigggmfkgihgikimhmenfmgnglhlgmdmimcjijjligjkjfihiiihjjhkhkkjifhhgkiljendmdnbmgnhdbnanfohclehngmgkekfjcmclcjbjblamcibkdkbihmimiljmjlkmlkphfbfdhbibmmkpqhpgpfjenkpimqmpnpmopmplomdllqflhpipjqnooomllmfphogphqhagagbndqnqonlolnmmknninjnpk",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-02-23_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "백담사 결승 1국",
+    "series": "2009백담사 결승"
   },
   {
     "date": "2014-02-23",
@@ -118,18 +133,19 @@
       "moves": 287,
       "sequence": "pdddqpopeqqqcpcjrqpqqmqfqhqcqdpcodrdrercqenclqrrrpmpjpmqclejeldqdpfccfcedfchgfgdehgjghijglerdrfqephpjnhmhngnhodscrgogmipjojqkqjrfjfifkeigifhfgegefbfbgbecgbhiegrljllnkjlimkikjlimjjjjhjimmmininhohngoghihhihighgiioinjihggjgiiofpfihedeciipgphihdecdiimlhjnlolomplmeagdhbkdglohkgkperfmcjchckrkhjfihocobjhknlnihfpgpnmifsrnrhfigkghipbnbiijhhejecsjsesfriconnomonnooikjkqrlpkpqnpmnpkolspnenhrhsbjdmdnemdkdjbicieofncmprrsilhloekekfjdibjbhbjflfsdqbndmdlbahckfeffioqgpfeejedcccdbcbkdhdidlmmnjminlcjaiafdkmaffmekaepsosqspoqogekcnelrmrmambrgnalascseaiajkshmkkfsjfokgsdsppleikhimklkfofldlld",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-02-23_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "10번기 2국"
   },
   {
     "date": "2009-02-25",
     "type": "대국",
-    "title": "백담사, 짧은 복기 끝의 침묵",
+    "title": "백담사 결승 2국",
     "description": "17국 · 구리 승 (구리 9승 · 이세돌 8승 · 0무)　백담사 LG배 결승 2국. 구리 2–0 우승. 짧은 복기 후 두 사람은 별 대화 없이 헤어졌다.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
     ],
-    "line": "짧은 복기, 말없이 떠난 자리",
+    "line": "백담사 결승 2국",
     "match": {
       "number": 17,
       "score": [
@@ -141,7 +157,18 @@
       "moves": 172,
       "sequence": "pdddqpdpoqqfqindpfqcpcpgqeofpergogphnfrerdpioerpqqqkjcqopoqnfcnbobkeldcffqcnfedbpnpmompljpmeleocqboapblfkfmfkglhkhlikiljjklldgcgdhgdfdefggmodfchdilqrqdrnhmhlolnkompkmonoonnenfpcmcicododnbnbobmclcpdeceblsdscsemcncrcbpgogphofbgbebnjkjpjojokoininkmknlmjklmllmnmjjpkqjolrlkrknhpiknomnjmjlimlrnrjeiijrkqkshrjnlbicidjiihkpedjhjgibhddcrornspgchchbgaif",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-02-25_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "백담사 결승 2국",
+    "series": "2009백담사 결승"
+  },
+  {
+    "date": "1983-03-02",
+    "type": "생일",
+    "title": "이세돌 생일",
+    "monthLabel": "이세돌 생일",
+    "description": "1983년 3월 2일 출생",
+    "priority": 50,
+    "links": []
   },
   {
     "date": "2020-03-02",
@@ -155,7 +182,8 @@
     "original": "首先要祝赛豆生日快乐",
     "translation": "우선 세돌이의 생일을 축하해",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "생일 축하"
   },
   {
     "date": "2016-03-15",
@@ -171,7 +199,8 @@
     "original": "小李受累了，无论如何你都是我们围棋界的骄傲！",
     "translation": "샤오리, 고생 많았어. 어떤 결과든 넌 우리 바둑계의 자랑이야",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "샤오리에게"
   },
   {
     "date": "2016-03-16",
@@ -187,7 +216,8 @@
     "original": "你永远是我们围棋界真正的英雄",
     "translation": "너는 영원히 우리 바둑계의 진정한 영웅이야",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "구리의 답장"
   },
   {
     "date": "2014-03-17",
@@ -198,7 +228,8 @@
     "links": [
       "https://bronze-bottom-754.notion.site/3f8d33bb5f4981efb0a4fa1a5afcc070"
     ],
-    "line": "그 많은 사진 중에, 이세돌"
+    "line": "그 많은 사진 중에, 이세돌",
+    "monthLabel": "바이링배 추첨"
   },
   {
     "date": "2016-03-17",
@@ -213,7 +244,8 @@
     "original": "就是这样才特别呀",
     "translation": "바로 그래서 특별한 거야",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "이세돌의 목소리"
   },
   {
     "date": "2013-03-20",
@@ -235,7 +267,8 @@
       "moves": 236,
       "sequence": "pdddqpopeqqqcpckcfcedffdcicocmdodpeobmbogqcjemekelfpfqhpbigkglhkhngpiqdldmipjqhlhmjpjmkplrbjklggnpnomomplpnqlohqhrirjrbqbpapfndrerjnkojoimlmknkqlqkrisksgskmmnllnnkkfkfjflejbronnlommlpknjjlanbepioipoooojpjqiaocqohmhqgjjkjqlrknirijhkhkgjijghhrqqrroqnpnrrnrmrlsqmorpphckdhegdhdgbgfffhgghgcfcfbebncngmfneplolnfoerlqkofpeqdocobpfrhqjsirjmendogpgmdpcqcpbodnbmcqbrbrargrfreqhqaparcmblbsfqeqfsdsbnhphmaoalanahbfaiikiihgehfsemqpqfgfhhalhlgmknkmjakbkegeheffedhaigafbhigihjgjcldkmijk",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2013-03-20_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "천신약업배"
   },
   {
     "date": "2014-03-23",
@@ -257,7 +290,8 @@
       "moves": 162,
       "sequence": "pddpqpdcfqdnciopmqqqqmckcepprporjprqqfcgedecfdgcdhipjogpomgdkdcdbeefdfcqiqgqegpgpfogrhpjnjmgndmimjliljkiicbdmekjkkjkjlikhbfffgdecfgfgghfadbbbjbkakalajbmgbfbhrgrhnkqlqkpkrkllkjmiljqjrhqirioinimgohlfpfrhpfofneoknachgllmlpnqnmmnlqkonqcobjfaejdjcgmgnpopmnorjkeleldkcrkoiqhqipiohrgqgphngnfnhofmfrisiqjrirfreqepeserdsgrlsklgokojnk",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-03-23_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "초상부동산배 2R"
   },
   {
     "date": "2010-03-26",
@@ -272,7 +306,8 @@
     "line": "나는 구리의 디딤돌",
     "speaker": "이세돌",
     "medium": "춘란배 개막식 · 사이버오로",
-    "translation": "내가 있을 때 나는 구리의 디딤돌이었다. 구리는 나를 밟고 성장했다."
+    "translation": "내가 있을 때 나는 구리의 디딤돌이었다. 구리는 나를 밟고 성장했다.",
+    "monthLabel": "춘란배 개막식"
   },
   {
     "date": "2014-03-28",
@@ -294,7 +329,8 @@
       "moves": 297,
       "sequence": "pddpppddfccffqdnpjnclcqcqdpcodndocobpbqbnbpambnercrbpgnqpqjpmpnpmqmrkqorkpnopnnmjoqrprpsrqknplqqqprrrpkoipjnioinlengnjoipilhidgpgqfphpeqckcibnbpeoepljohrephqhqgrgojoknkmknllmonjipmqmqnomolpkpmpokjmnqiomrhlnqfekpmqlrnrklrkrrjrmslrogrhrfrhqkkmlecebdbfbfdgdgeccdcfeeeedsksnfdffhdedsrlsfdgciehchejdeffgeihgdldkfjelgldmigjgihifcmclcndidhbibmchdjbgcgbhbfgkhkjfajcjakdimsoqcigmhldinimjciaiagalhhdilomocinaoadigghfcifhgjdimclbcifmbldildkdcihnjhjlhmgoklkmjmlpimkikhlilfijikdikemdmeldkfjecierdrdighgfcigsesdibkdgcidacaeacbejfidienkglgahafdfdeehfobdcdfkhjiiemflfnmignhomhhigilljkegbchsfsrlqjsmsjqobjqkjjlk",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-03-28_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "춘란배 16강"
   },
   {
     "date": "2014-03-30",
@@ -316,7 +352,8 @@
       "moves": 222,
       "sequence": "pdddpqdpqkncpfjdcffccnfqdjmqpojpkdjejckemdkckblcmclbmbldlajbmeqmplqpqqrompppopooonnopnoqnprqornqlqlpmolrrrsrkqnrprkrnsmrqsrkrlqlrmqjpkriqorprgpcqdqcrdnbrbmfkaicnfngmglfofchsqsprsniehcjckdkekdlejbkcibjoielcpcqbqbpcobrdqcrlojqflfmemclfpglfkfnepdoiohpjokoknkpeneqgohohngmimgkbieofodrdndqbmblgjhjipgniqirhqgplmrnqnsnospiqhohojbhaidggiihhhhgiihighigkililhljmhkhjhkgnhikfidffgdidhcekkkjjjjiboaqkircscjiajaheiankiijhrhsfemlmknkgsisgdgcnllkmmokolnjpjll",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-03-30_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "10번기 3국"
   },
   {
     "date": "2010-04-14",
@@ -338,21 +375,8 @@
       "moves": 264,
       "sequence": "pdddqpdpfqcnkqqjqgqmpkqkpnqnqolplqnppmmqkplokolnoqoppporprknjnjminimhnhmgneqfpfldmcmdldncfcheffdfmceglfkdibfklkmgkfjgjfigifhllijgmnqriqirhoiphlrkrohnnpgpfogqhmmojpimonmonmnnompnjplolqlommkkjmjninkokminhofmgpekhjkikmhngjjqeqfrfodpcocpbqdpfoeobnbncmcndmdjiiiihkklghhnenfmemflelfmbkenaldnbkgjgkflhhgifigjhjfiejdhipqqrlighggfggfrnegidichcjcffgedgcgfcfeehdfcqbkckcjbjcldkbidqcpbqemdjciendheiegblajdgeperegkihkdgrmroegkbhbdgqfreeggbhdeeeddgdrcregmrhldgfrdsegebdbdgpsqsegdcccdgqqrqegcbecdgoqosegibgcdgrrsregnlmldgesfseghadeeljbhcfbjarj",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2010-04-14_Gu-Li__Lee-Sedol.sgf"
-    }
-  },
-  {
-    "date": "2013-04-18",
-    "type": "직접 쓴 글",
-    "title": "인터넷으로 둬도 좋다는 구리",
-    "description": "구리는 인터넷으로라도 이세돌과 바둑을 두는 자체가 즐겁다고 밝혔다.",
-    "priority": 35,
-    "links": [
-      "https://bronze-bottom-754.notion.site/2014-10-3f8d33bb5f498198bdbeddf1ae52b748"
-    ],
-    "line": "인터넷으로라도 한 판",
-    "speaker": "구리",
-    "medium": "시나 블로그 · 아카이브 번역",
-    "translation": "사실 나는 그와 바둑을 둘 수 있다는 것만으로도 즐겁다. 인터넷으로 둔다고 해도 안 될 것 없다."
+    },
+    "monthLabel": "후지쯔배 8강"
   },
   {
     "date": "2011-04-23",
@@ -374,7 +398,9 @@
       "moves": 170,
       "sequence": "pdddpqdpfqdnjppnqopjpoqfnccjplofnkqcqdrdrercqerfsfpcodrhobpbjdnendgcnilekcjfngoghdhqhpipioiqjqgphogqjoqlqmqkrmibnfoemenhmhmfohmdmchfgdfcfdedffdffhjidqcqepeocpdocrbqerbrbsbpfpgoqhqiphrgrjsdrisesljlldmehlicidlblcgifigkdiciccebchdhdgegehfgefggdeeecffecdgfdfgeigifklkkkmlkmldkgrjrkrgnekelflejfkfjglimdjdljjhkilikjkjmiihmlgkfijghkgbiahbhbgaidbaf",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-23_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "BC카드배 결승 1국",
+    "series": "2011BC카드배 결승"
   },
   {
     "date": "2011-04-24",
@@ -396,7 +422,9 @@
       "moves": 184,
       "sequence": "pddpqpddfqcnlqqjqgqmpkqkpnqnqompmqopnpoooqpqppnonqolomnmponlnnmnplpmonmoqqlmfcdfjddioknkpiqioirgrfrhlilckckekdmelelfldngmjmdkfkgjflgjgjhkhpcocodqcpbobqdpeqbmbrdogpfoeofqephnflhnhkimgmfqhnesgshpgsfkjjjkkjkklmiljjnjlhniijihmgnmhhkhlgkfmnjniflgmgpdmgqcmdnfjgielfidqenciemdjekdlejdkcjbjckdheibkchclbicjbhbmcqepcrgrhrergsfsfrcpbpgrhsrercjoinhqfrfofngriqhpfrknkpjpkodobojqip",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-24_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "BC카드배 결승 2국",
+    "series": "2011BC카드배 결승"
   },
   {
     "date": "2011-04-26",
@@ -418,18 +446,9 @@
       "moves": 261,
       "sequence": "qdppdcdpcnfpcjdeceddcdecdfccdbbcebfceffebbcfbfcgbdbgacdiffdjgeckhccpocjppjqngjninqoqnpokjrkqpoqoqqnrojnjnkolmkphpmpnomqkpkplqlnlrkqmqjnmonooljllnhndodnemhoepencobpfofognfqepdngmfmglflgkflhqfqgpgjhippfrekrinjojjmirmigiegggnhpeoepjnrnioiqlnnnrggfhfhgfddmjqircidkdhdgfheheichfgiikkgimlmodnfifojejfifhejdkckdmdlcmcichbgdeehdgcrhpgqiqhidfeqgrisirjpfsmhkbobpghhiapaqlolpaobqblbkclsgrfemgliljlhmgmgohogpfnimikhlhnjmkmgkfkhjknaebedlflmbldmmlmcmbmalkijgamkgpgafedpfnbakkpjskobnancobnjqsnsofjejmnnosjijjkmjlkshsfqhoiohhhagadpgjiihkl",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-26_Lee-Sedol__Gu-Li.sgf"
-    }
-  },
-  {
-    "date": "2014-04-27",
-    "type": "사건",
-    "title": "2대 2가 된 밤, 증도에서의 포옹",
-    "description": "증도 4국 뒤 밤에 두 사람이 후원사 회장 방에서 맥주를 마시고 헤어지며 포옹했다.",
-    "priority": 95,
-    "links": [
-      "https://bronze-bottom-754.notion.site/2014-10-3f8d33bb5f498198bdbeddf1ae52b748"
-    ],
-    "line": "두 판씩 나눠 가진 밤, 두 기사가 포옹했다"
+    },
+    "monthLabel": "BC카드배 결승 3국",
+    "series": "2011BC카드배 결승"
   },
   {
     "date": "2011-04-27",
@@ -451,7 +470,9 @@
       "moves": 273,
       "sequence": "pddpqpddfqcnlqqjqgqmpnropmqopoqlrpmplpppoppqqrprqqnqnpmqmolrkrnrmskqkpjrjqkskqnooopslsrrrsqssrssdospcocpbpeodnbqboeqfpfrgrerbrgqhraqcrcqepargpnnnmmnlommplnlpjnjqkrkpkrjpikknhjccffddincpcnflhikmenemknkmcmdldndlblenbkdlcohoinimgngmhmfogkijgpeqeobocpbqbqdqcphqhpfpgqfrdrfjikhkgjhihliigkfjekelgeihjdjdhehjjkmejfjekfkdkflegdmenghfifhgihigjhhijdgcjefjkjlilimhliihmomhdhcidgcgffgfecgbgbfbejfifjdicibhbjbeedeedecffceafchdcccdbfccbbcbbabgbfbadacbdcdbhcidjbibjahajaihgagggdfegbfinjmfsdrmrreriqdsdserckalanambiehejnjonsjsrglnlmsjqnkjljgdhaslrlsksmsiapaoescs",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-27_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "BC카드배 결승 4국",
+    "series": "2011BC카드배 결승"
   },
   {
     "date": "2014-04-27",
@@ -474,7 +495,8 @@
     },
     "speaker": "구리",
     "translation": "평소 너의 바둑이 파도가 치듯 변화무쌍한데 이래서인가?",
-    "medium": "『이세돌, 인생의 수읽기』"
+    "medium": "『이세돌, 인생의 수읽기』",
+    "monthLabel": "10번기 4국"
   },
   {
     "date": "2016-04-27",
@@ -490,7 +512,8 @@
     "original": "眼眶近乎湿润，然我仿佛已经明白了什么",
     "translation": "눈시울이 젖을 뻔했다. 그런데 무언가 알 것 같았다",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "팬 영상 답글"
   },
   {
     "date": "2011-04-28",
@@ -512,7 +535,9 @@
       "moves": 207,
       "sequence": "pdddpqdpqkjpncfccnfqbpmqnpmpnqnomooomnmrqpplpknlokqoroppqnporqoqprorqdmjosnsnmpnolqmrnommkrmljkdbebdcecdcimdndmcgdgcidjfhgdfmfmelfnekenboblbnamambrrlajdjeicpslkkjnfiekbngogofrjrksprsqiqgqfohpgphpfqhoerpcqcgdmcmdlcldkckmlnkkljlkmjmknkkllgodngqfpiodihjchbibhdhdgehbgrfrergqerdsdscserbbqdjfgeiglfnfkjokojqkpfrgphqerhmhlikgfhchbhdibahimilgmhnagaidecoghhihpgnipdojnincpbohhihlehfodocnhmgmhlhkflglikhigjheoenapaoaqgifdgg",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-28_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "BC카드배 결승 5국",
+    "series": "2011BC카드배 결승"
   },
   {
     "date": "2005-05-03",
@@ -534,7 +559,8 @@
       "moves": 246,
       "sequence": "pddpppddpjncpfpbjphqcfchefcebffddinqoqnppndhcieibhejlpqqorqopoqnqprprqrrqmiokmegdecdbjffcmjdqcldhcjchghelgkkikjlhmilhlhkepeofoeqfpfqdocpijgkihjnhnhihjkngjenfnlmfgemiphpfkcngfekeldlfldmfebgfcedebahcbbigdlolqmonrdbdcgbhbqbmkjrkrjqkakbndmdnfccdabbbaecfbdbcagedfiajbibicjaieidhdhahfsqrmrcrdsbllmmkljmjknknjokmlnlmipkqkmfnelfmgkgkhpcqdsdreafbesnrnropmomprqrkpsesfscrffhiqirkfkejfaeadagbdfmhoplqlgmglghdgehmeleonnngcgafalajsojoihrsmisksiijiodoeockolngpgngogqggsoqsrspsmqmrkqcggifjjehhjolrmpopnofioo",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-05-03_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "CSK배 3R"
   },
   {
     "date": "2006-05-03",
@@ -556,13 +582,14 @@
       "moves": 153,
       "sequence": "qddcppdpcecicnclgcedjdcdpjocmcohodqhpcrjdhdifhfigieifegheehhcqcpdqepbpbobqcofqgoqkndncoeobgqfrnjqniefdbekfjgkgidjfifecjeddcckekdjckhlhjhlilgmglflemfmenfoininhljogphkikjjingiihimhpfikjkjlijjjkkklilhjmkimhlgnhmhohnfogpfpfnenfmbndneonqnlmlmmnmnpomoqqmrmqlrlpnqorkdmfgicmomplplonokplqlnkqolpkllmjplpmoknnojhkqj",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2006-05-03_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "CSK배 3R"
   },
   {
     "date": "2011-05-17",
     "type": "대국",
-    "title": "보사이컵 초청전 2국",
-    "description": "28국 · 구리 승 (구리 14승 · 이세돌 14승 · 0무)　보사이컵 초청전 2국",
+    "title": "보사이컵 초청전 2국 · 충칭",
+    "description": "28국 · 구리 승 (구리 14승 · 이세돌 14승 · 0무)　보사이컵 초청전 2국 · 충칭",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
@@ -578,13 +605,16 @@
       "moves": 241,
       "sequence": "pddpppddpjnclcnqpnjpocndpfjckdjdkeifkhqcpcihccdccdcebecfbfcgdbebcbfcjgigkjqhqfqjqkpirjriqiqdoeqjjeieqikclbqjidicqildnbqjhdhcqirfrgreqjjlcncpemendneodlfmflgmpbqblqlpkpkokqjqmplomqpqjoopiohpknlnlmmnookmnpoqrpqpqoponnmmqqjrkrmjglhmjsisiphrhqksgqgrlsfqjsgpboqrrqlikilgkgnmlhmhnimimgnherfrngogofekelmrnrnsorcjbqbpapcqbrblckbkdjcmclbmdmdieiejdkdhficrbsprmsomppghbgbhoiohphbncocsahagafbilkmkllplmloknkosnrpmnlrrsrnomoqnpornrorlsnqlsqanaosofhfggikbeghhehefrsdghikalaqsspsmskqaqenfjnnjojmfjm",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-05-17_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "speaker": "이세돌",
+    "translation": "바둑에서 졌다고 삶까지 그만둘 수는 없잖아요? 그래도 삶은 계속되는 거죠.",
+    "monthLabel": "충칭 보사이컵 2국"
   },
   {
     "date": "2014-05-25",
     "type": "대국",
-    "title": "10번기 5국 · 샹그리라",
-    "description": "43국 · 이세돌 승 (구리 21승 · 이세돌 21승 · 1무)　10번기 5국 · 샹그리라. 3–2.",
+    "title": "10번기 5국 · 샹그릴라",
+    "description": "43국 · 이세돌 승 (구리 21승 · 이세돌 21승 · 1무)　10번기 5국 · 샹그릴라. 3–2.",
     "priority": 50,
     "links": [
       "https://leesedol-vs-guli.com/"
@@ -600,7 +630,8 @@
       "moves": 223,
       "sequence": "pdddpqdpqkfqncfccjclcfmppojpejreqdqhohpjpkqjojrkrlrjqmqfhcofbdccmfdfdgefjdcecndndoeococpbpbqepbofpeqgqendqcqdrgpfogrhqfrhoiqbnapblgofngnfmgmflglfkopppcghphrinilkojmlnlmkmklknmnmollnnmmnplploiokpkqlqmqlrkrmrjnnorcrdsdqbkekdgbhbbhbianammcmdcmaondbpldmebojklcnblebpifaqodocnfjlnjoirblgpbjejfkfkbngmbqepegcfbgfmhlfjilhpcihiijohnimhhfghegejhkjegfhgdneoeogpffdhdfeksahcididhcharapciecebchlikicieddcchkhmgcihfiechjjkkcijqjrchslsmciehokbgolmkmjnklkljnlmi",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-05-25_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "10번기 5국"
   },
   {
     "date": "2016-05-30",
@@ -627,7 +658,8 @@
       "moves": 158,
       "sequence": "qdddpqdpocpoqoqnqppmmqqepeqfrdpfqloeplnpommponlqfqeqfpdnjqhqnqopoqlpjopnlnoloknlnkmlmnmkknjriqirhripjpgrkrlrjshskqrnspqjrmropjrksmrprqqrqqnsrrprqhrhmjkkljjlimjifrlsksorfnerfslhmhlgmglfnendrgphqgpdpgogqipcnfofpbniohnhqcncobnjclbocffcbdccdhoipinbodmehcjchegffbebjdicfdgcffhdgerfbmcriiilklijhjkjihhkgjrisgsfrlrbsdsbpepd",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2016-05-30_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "알파고 이후 첫 대국"
   },
   {
     "date": "2008-06-07",
@@ -649,7 +681,8 @@
       "moves": 165,
       "sequence": "pddpqpddoqqopoqnppqjqlqfncojoljqcnfpbpqcqdrdrercqeobocnbmbpcmdrfsfpficgcpkkdnapajdldmfjeiekfiflgmgmhnhmipjpiqiriqhphrhsgogpgnisenjrjjflfkhjgihmjnkmeneleibjhjikiigkgkjlhljjjiimkjkkljpnmmlnlommmiqipkpclijjlhpiohohqirinhnhmgmhrimjnjrhlfnilgqdndmcoenbobndocmercfkbofdfdgcgbeefccdcdhfhfjgjgifigkbglnlmejcicbdifrfqgraolklllionpnlplomolq",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2008-06-07_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "후지쯔배 8강"
   },
   {
     "date": "2010-06-07",
@@ -671,7 +704,8 @@
       "moves": 291,
       "sequence": "pddpqpdcfqcnlqqfqimdqepcqcocpfqbcfcddjipdrfpgpeqergqfrgohphohqiqhrioefdgdfgdclgfopbgbfehbhcgegbidhdieichfhejdhcibkekdkelahdlbjcmagqqpqrprqqkbmqoqrjdqmokqgmfrcooommoonrmpoqnbnbornrorlsnqlspslsmjckchegeicgcmhkgmkpnnopmplolpkpjrknjmjnllmmnlckbldmclglfkoogngofohpgphrhrirfrgpeoenfpfsgqhperbpbpfalblperekplorapflpmppeshsfpfmqnppekdlbpfrjqjpeigpfjeifjfjghfhgihhdieidkqlhhlgmadjpjrfiehghjimgmisksjiriskjjkklkkllmlmmlnjllknmiljmojhjiknhnijonkbcedecbpaoeocpephikibrkefodqendocoacabaebbglcrfdliljflfcfbfjgjgigshsfiebgbgijqkrfihmdneqgngijsgrficqbqgilrksfiddfkcebddbccsqanamfeeeaiafdsescskhlgle",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2010-06-07_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "LG배 32강"
   },
   {
     "date": "2016-06-09",
@@ -685,7 +719,8 @@
     "original": "这次半决赛，我看好小李",
     "translation": "이번 준결승, 나는 샤오리에게 기대를 건다",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "샤오리 응원"
   },
   {
     "date": "2006-06-10",
@@ -707,7 +742,8 @@
       "moves": 226,
       "sequence": "qdddppdpfccfkcqjpiqiphqhqgqmplrgpgqlrfocpcpbqbldlcmdkdpdqclfkemgjglifedbfqnqlqoopqromonomnnmlkkjqorpnrmpmrlpkpkojpjoioinqnrnkkijjjjijknjikiilokmlmhnhpknmmnlhkfopmpkokmlllmjgjigifhflemepjqknnonojomkfprorhhlgmfljkiekglfiffdmhoipcndndocmbnfnfkgmfphmgqggiegfghmhnhlhmihejfhdfhngogninfoioepfnbmcncpaofdeceedgpmqdcdgolpneigiehdfeldkcicqbpcgckdlbgerfrgreqbhbfbicjbdcdchbmblbkejdinphrebefeedarhperrrisgqerekajbrqsrimgngoclaleoilhljrobmaohndbbbcaccckrjaibidirgb",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2006-06-10_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 5R"
   },
   {
     "date": "2015-06-13",
@@ -729,7 +765,8 @@
       "moves": 280,
       "sequence": "pdddqpdqcodmoqcpcfchcccddcedbdbebccefcqfqincpfqcpcqdpeqepbrhdncmbpbqdpcqfppgogphcjeneocnbfdfdgcgfndoefafdnembndobgbhdnapbododeepagkdicnfnemeofmfndmdiejcibdinbfiahbidhdjjpgebjciaieeaegglcmcmbgcgbgdjdkcohpilbjfifjgigjhhijjffgfdffhfoikqllqkqnqopkrjrmrorkojoknereqfqrkqkrjqjriimnnkplpjlllmononpmpkslslrhbfbkrjsqnpnqmonrlgjihhhglfjejhgblkkillknlolokpmjmnmmmmnomckeknmjbiaomeheinmadacomfgghnmhcoohamknkmliqlrgninmhgmhmfmhnflfkgkhleldldkioipjnhpjaidocoblmoipjqbrbkeldrasbodlomilijekfmjrokikjdrnhojpkplrqrpspqorncrqraraqbrbmngmgiijiecleqqrrmsprljlhhoingaijlnkmpsqsqhqg",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2015-06-13_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 7R"
   },
   {
     "date": "2004-06-17",
@@ -752,22 +789,10 @@
       "moves": 223,
       "sequence": "qdddpqocdppoooonoppmpeqhndmcqoqnroohrnrmncnbodobkdmdmeleldlbmfkejelgjcqbnhjfieifheofnfhflhkgoipiojpjokpkqlplfekjmijilkecdecedfcfcgdgcdbdccbccbdcbgbebbabacadffdhcifhfcdbedfbdaebbagcfdhbeafagdicafcadaeabfcalcmbdaefeecaeheidamgngcaegaadifgchfqdncqdqdrercreqbobncocndoeocpfpjqejmqgghiqmrlqkrkpnoeneqnkhjhpnqjqnqfaoapanfresgpfnorprrelfkfnndskqjraqargihhghhlgohphoipkoknjokrjlkkklijfsgseplllmmlmmhrbpbqgkiljkiojninhjlimhjjljrdapbsnrnqoqmrosjbpfogpgphom",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-06-17_Gu-Li__Lee-Sedol.sgf"
-    }
-  },
-  {
-    "date": "2016-06-17",
-    "type": "직접 쓴 글",
-    "title": "팬들이 알려준 첫 대국 12주년",
-    "description": "팬들이 알려준 첫 대국 12주년",
-    "priority": 45,
-    "links": [
-      "https://gulee100.github.io/post/t_B1t7HKp/"
-    ],
-    "line": "어느새 우리가 만난 지 열두 해",
-    "original": "今天是十二周年纪念日",
-    "translation": "오늘이 열두 번째 기념일이래",
-    "medium": "웨이보",
-    "speaker": "구리"
+    },
+    "speaker": "구리",
+    "translation": "눈앞의 이 가냘픈 소년은 어째서 오로지 공격에만 몰두하는 것일까?",
+    "monthLabel": "갑조리그 첫 대국"
   },
   {
     "date": "2008-06-21",
@@ -789,16 +814,18 @@
       "moves": 146,
       "sequence": "pdddqpdqopqiqkqfqepfndjqcockipjpiojoinhrgqephqdnlqlpmqkmilkkijkicndmbqbrcqcrblbkcldlcmejerdrcplcnbecbdbfihidceefccdbeedecfbgdfegcbfechbhbbqmplonpnpmompoqnqornooropppqoqprnporrpqqrmrqslrkrjnmsklnmplmjmkokppiphoiimhmjnglgrfqgnfohneogmiqjgeidhhlfmdicgcibidgehfifljrfjgjghgijkigjfhfgghdhciejeicjd",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2008-06-21_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 11R"
   },
   {
     "date": "2009-06-27",
     "type": "대국",
     "title": "중국 갑조리그 8라운드",
-    "description": "18국 · 이세돌 승 (구리 9승 · 이세돌 9승 · 0무)　중국 갑조리그 8라운드. 오후 2시 50분 중국기원 왕이가 이세돌에게 도움을 제안했다.",
+    "description": "18국 · 이세돌 승 (구리 9승 · 이세돌 9승 · 0무)　중국 갑조리그 8라운드. 이세돌이 백으로 148수 만에 구리에게 불계승을 거뒀다.",
     "priority": 50,
     "links": [
-      "https://leesedol-vs-guli.com/"
+      "https://leesedol-vs-guli.com/",
+      "https://sports.sina.com.cn/go/2009-06-27/15014453735.shtml"
     ],
     "match": {
       "number": 18,
@@ -811,7 +838,8 @@
       "moves": 148,
       "sequence": "pddpqpdcfqcnkqqfpimdqepfoephqhohqiofnemenflgmflfnhoimhpjrkmjlhqlqkplrlqnpkokolonnlrmrgrfroppslojpqopmmkjloqqrqqrprqorporrroqqslrkrlqnolpkpmokompnnomoopokelekhkdjdjeiejflkljjgifhfigihhgnknjhhggnmqmjkqcrekkklsfqgjijhhjjjjljmiliiijkipeqdodndocpcobrcncmcmblclbpbghoanbkckbjbicjcibidjahcgbffgcgihigjeh",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-06-27_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 8R"
   },
   {
     "date": "2009-06-28",
@@ -825,7 +853,8 @@
     "line": "나는 2월 3일생이고 너는 3월 2일생이다",
     "speaker": "구리",
     "medium": "구이저우팀 관계자 기록 · 아카이브 번역",
-    "translation": "나는 2월 3일생이고 너는 3월 2일생이다. 네가 동생이다."
+    "translation": "나는 2월 3일생이고 너는 3월 2일생이다. 네가 동생이다.",
+    "monthLabel": "두 사람의 포옹"
   },
   {
     "date": "2012-06-28",
@@ -840,21 +869,8 @@
     "original": "因为有了李世石，我有了坚持下去的动力",
     "translation": "이세돌이 있어 나도 계속할 힘을 얻었다",
     "medium": "웨이보",
-    "speaker": "구리"
-  },
-  {
-    "date": "2018-07-15",
-    "type": "직접 쓴 글",
-    "title": "내일이면 벌써 쉰 번째",
-    "description": "내일이면 벌써 쉰 번째",
-    "priority": 45,
-    "links": [
-      "https://gulee100.github.io/post/uabjL9059/"
-    ],
-    "original": "以及明天朱熹公园的第 50 局",
-    "translation": "그리고 내일, 주희공원에서의 50번째 대국",
-    "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "버틸 힘"
   },
   {
     "date": "2018-07-16",
@@ -882,7 +898,8 @@
       "moves": 278,
       "sequence": "pdcqppccncqnnqpjqhqpqqrqqorpporofqdopnpmqromqmrnqkqlpklqiqlnnnokrlrmrjslrknmkplplomokonpmnonnooompopmqmmmopqojoinjnimjphqimiljlipgkjcmfpdqgqcrcperemcjfreqgogrhrfshqprchejehfngleoepfmfldndmcodpenelbngmbibhfifhgibrbslkpimkdcddeccbhchgahjcbgedfdfegefcgdfbjemcmdldlemendkelfkfkdjdlciejfkgjgkckhldfflbdflgihhhhiiijiijjjikjkjlkljmkknkkmknjnlmhniniljohkipgnlrjroqjpirjqorhoiohpgpjsbocnnrbqbparmraokrhsisapgsimjnhshmfohlifhfheidghkihjilgflhnbjhmfofpfigngogohnhoephbececfbdohaebfphnfeeefgchdhbohclblckdkdlbkmbmalanaekdjggfgfjeiplsksmafadicibgkfkkslsqjojmgcdmhdekqgj",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2018-07-16_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "50번째 대국"
   },
   {
     "date": "2014-07-27",
@@ -904,7 +921,8 @@
       "moves": 178,
       "sequence": "pddpqpdcoqqfpindpfqcpcpgpephqingrenirgcejdhcnenkmhnhmefqkppkjbdjcnbpbjjpjqcjbkbidliqiriphrkqjrlqlpmpmonpmqnqmrnolnmnlolmlrelemclepeqekfldkckfkfidocpmmnnmlomkmllmkklljqnolokplqlnlrkqjqkpmpnrornjkilikhkjlgkfmknkrjmhmglgmimhlhjgifjinkkiikjijkigjlhfcicddcddbccecjckckdlcfecbbbgdgehdidhejehfggghhgigifjgkffggfdeefdfegbaabgbhbgacfdgehkglfdhedlgmgmfeelegcfdihkhjh",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-07-27_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "10번기 6국"
   },
   {
     "date": "2018-07-31",
@@ -917,7 +935,8 @@
     ],
     "speaker": "구리",
     "medium": "텐센트 세계 인공지능 바둑대회 · 아카이브 번역",
-    "translation": "처음 졌을 때 이세돌 입장에서는 맞은편에 앉아 있는 사람이 차라리 나였다면 좋겠다고 생각했을 거예요."
+    "translation": "처음 졌을 때 이세돌 입장에서는 맞은편에 앉아 있는 사람이 차라리 나였다면 좋겠다고 생각했을 거예요.",
+    "monthLabel": "알파고전 회고"
   },
   {
     "date": "2005-08-06",
@@ -939,7 +958,8 @@
       "moves": 284,
       "sequence": "qddcppdpcecigcedjdqjbcdfcfdgcgdhocqnnqfqqlrlqhplqopnrnrmcnbpbkckcldkbocodocpbmaobibhbjchbgahcblcjcdmdlelemenfmdncmflalgmfneokqoeqfncnbobpbodoapcobkegeccbbfcgbpgqgghggbnamhgdeffgffgeefegdfdhhighigijfhjiijhlgpfpdqcrdjjmfmdqkpjojmbpkokoikbrkrorpsnolopoqqqqppqrqrrornmoonknlmlpmomplspnpsqqronmklknjlmhqjncjdjhojpjqhrgqgrirgofrerfpeqinipiqhnhpimioaebeagadfbkdlekhafdbjgkfjiljjeifiehflinendnfibjbjaicrbqbrcqafaebhbiarascgakkllkjkinhhchdhafoskhlglmnmolnmmjkikjljmloilknslkmqmidgngppoopjorjlpmpnnnokplqsjldmeriphpisishmimjqeremhmgeadaofohaiepdoajanhsfsefegisgspekglflhrssrsbma",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-08-06_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 류판수이"
   },
   {
     "date": "2017-08-19",
@@ -956,7 +976,8 @@
     "original": "不会忘的，所以大家要坚持哦",
     "translation": "잊지 않을 테니 다들 끝까지 지켜봐 줘요",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "예순의 약속"
   },
   {
     "date": "2016-08-20",
@@ -972,7 +993,8 @@
     "original": "然与小李把酒言欢，仍是人间最快乐的事情！",
     "translation": "그래도 샤오리와 술잔을 기울이며 이야기하는 게 여전히 세상에서 제일 즐겁다!",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "교류전 술자리"
   },
   {
     "date": "2018-08-24",
@@ -987,7 +1009,8 @@
     "original": "时间还长，总会实现的",
     "translation": "시간은 많으니까, 언젠가 꼭 이뤄질 거야",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "백 판의 약속"
   },
   {
     "date": "2009-08-29",
@@ -1014,7 +1037,8 @@
     },
     "speaker": "이세돌",
     "medium": "봉황고성배 · 맹물국수 수록",
-    "translation": "상대가 고력이기 때문이다. 고력이 아닌 다른 사람이었다면 안 왔을지도 모른다."
+    "translation": "상대가 고력이기 때문이다. 고력이 아닌 다른 사람이었다면 안 왔을지도 모른다.",
+    "monthLabel": "봉황고성배"
   },
   {
     "date": "2014-08-31",
@@ -1036,13 +1060,14 @@
       "moves": 237,
       "sequence": "pddpqpdcfqcnopjqdeceddcdeccfncqjqhdbdrmqidqoropornpppqqqrpoqprooornpnrgqgpfrgrhqeperdqeqfphrdocpcobpbocrclqfrdphpiqipgohqgogpfnjhpbnanapdnaojpkcicdmcmamemdlekdkdjckelbkegkfmfjekiiehehfgeihijkhebjmlmkniqiripkqlnjklhlgjhjikgjgkhjjlfkeiihhikilgjlknhglgkngmgmcpmndmkmjljmlkknkkljlkjkokplolpmonnmrnmrroihkhjgmfnfihlhmgighfhqmqlfdchfegcgdhdfffgdgdhefhbjbibeafaggehfbfcgadfedcggbqrrqrsqshcrmqnrlplrkmpnopnssrigfcccbbcbbbddaabbasqnqsppcqcoeofeedgnenfpbpeocqbnssrqarapabirbrcacbfsain",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-08-31_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "10번기 7국"
   },
   {
     "date": "2021-09-02",
     "type": "영상 공개",
     "title": "아직도 우리 약속을 기억할까",
-    "description": "구리가 도우인에서 이세돌과 알파고가 함께 언급되는 데 대한 질투 질문에 답했다.",
+    "description": "구리가 도우인에서 이세돌과 알파고가 함께 언급되는 데 대한 질문에 답했다.",
     "priority": 35,
     "links": [
       "https://gulee100.github.io/post/Af6wROr5V/",
@@ -1051,7 +1076,8 @@
     "original": "不知道李世石还记不记得我们的约定？",
     "translation": "이세돌은 아직도 우리 약속을 기억할까?",
     "medium": "도우인 제목",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "우리의 약속"
   },
   {
     "date": "2012-09-05",
@@ -1074,7 +1100,8 @@
       "moves": 163,
       "sequence": "pdddqpdpfqcnlqqjqgqmpnropmqoporpqlppopqqprpqoqkcfodkjencjcjdkdidlckblbldkejbmdlemclfiehdhegdjhoeocpeqdqerdreogodobqbrbrgrhrcpcsdnfnbndnememfnapgphqhqingohofsbqfmiqhcdceqglambqhdecfqgscqcqhccdcqgseqaqhdbebqgpapbqhbbdaqgraoaqhcacbqgbapfmhlhlglipgqhnhsgninjkgigojrjsfshqkpjmjnkokmkpkoirksiskrmolnlomnmonoonnmnmokhlnjgsjrfpipfrgpj",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-09-05_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 사패빅"
   },
   {
     "date": "2012-09-05",
@@ -1096,7 +1123,8 @@
       "moves": 291,
       "sequence": "qdppdcdpcnfqchncpcjdhcnemdndqgdkehfckcperfhdicidlbddcddeecfdlfcebdbebbggmgpgphohnhoiogpfpilemenfngmfkereldqeobojpjokqllglhkgkhkflenbrdsdrcrhqhigjeifkjqbpbrbsbrgqfpkqkpdqcsfqjriofoeocpnrnroqnqopmomonporjkljkhkjlkmjmjnknsnsmsoolnmplnlrminhlkolnlonknimhmkmnnngkkkgigmefffmolqcpfiejfjfkijhjhiikgjiihkmjnjhjrlskhkminkhjslrkhklkllhjebhhdbdqepdofhekcqcrbqerfrbrenljnogbbmcmcldmbkcjdjeididhbpcodlembobnanaoapareqdrciccfbaccbcadabaaeeeedadamakajaqaobjeliegchafehebhaiblbgbiagegcgdfhmghfmesgpfneodsahhnfocsflhqhpiqgehigqhkjjhjgrbsihgnglimiljhjihgipjpirjqhrjrjskrjgjfgdksisgsnafajhsgmbsescasgo",
       "source": "https://github.com/wangjinzhuo/pgd/blob/b1e006b49dc286f8c513953e5caad0901cd2e895/All/2012-09-05_None_Gu%20Li_9p_Lee%20Sedol_9p_B+R.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 재대국"
   },
   {
     "date": "2012-09-06",
@@ -1107,21 +1135,8 @@
     "links": [
       "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
     ],
-    "line": "비를 뚫고 찾아간 밤, 서로에게 받은 사인"
-  },
-  {
-    "date": "2026-09-06",
-    "type": "영상 공개",
-    "title": "동반자라는 말, 여전히 보고 싶다는 답",
-    "description": "EBS 다큐에서 이세돌은 구리를 동반자로 표현했고 구리는 여전히 이세돌이 보고 싶다고 말했다.",
-    "priority": 95,
-    "links": [
-      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
-    ],
-    "line": "사실 아직도 너무 보고 싶습니다",
-    "speaker": "구리",
-    "medium": "EBS 시대목격 · 아카이브 번역",
-    "translation": "사실 아직도 너무 보고 싶습니다."
+    "line": "비를 뚫고 찾아간 밤, 서로에게 받은 사인",
+    "monthLabel": "《용연》 선물"
   },
   {
     "date": "2021-09-06",
@@ -1136,20 +1151,23 @@
     "original": "与他，亦敌也亦友。",
     "translation": "그와 나는 적이자 친구다",
     "medium": "도우인 제목",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "적이자 친구"
   },
   {
-    "date": "2014-09-12",
-    "type": "사건",
-    "title": "구리의 고향에서 끝내도 될까",
-    "description": "명인전 8강 직전 백홍석과 이세돌이 구리의 고향에서 10번기를 끝내는 문제로 대화했다.",
-    "priority": 65,
+    "date": "2026-09-06",
+    "type": "영상 공개",
+    "title": "동반자라는 말, 여전히 보고 싶다는 답",
+    "description": "EBS 다큐에서 이세돌은 구리를 동반자로 표현했고 구리는 여전히 이세돌이 보고 싶다고 말했다.",
+    "priority": 95,
     "links": [
-      "https://bronze-bottom-754.notion.site/2014-10-3f8d33bb5f498198bdbeddf1ae52b748"
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
     ],
-    "speaker": "이세돌",
-    "medium": "타이젬 · 아카이브 수록",
-    "translation": "빨리 끝내주는 것이 피차를 위해서 좋을 것이다"
+    "line": "사실 아직도 너무 보고 싶습니다",
+    "speaker": "구리",
+    "medium": "EBS 시대목격 · 아카이브 번역",
+    "translation": "사실 아직도 너무 보고 싶습니다.",
+    "monthLabel": "EBS 동반자"
   },
   {
     "date": "2012-09-16",
@@ -1171,7 +1189,8 @@
       "moves": 214,
       "sequence": "qddcdqdoppcqdecgccgcgdhdfcfdgefbhcecgbfcidcdheocpeqkqiqnqopnnpojoininjpiohpjphqhqgrhrirgrfooopmjmcnkcrcpgqmdncqfshpgsgodndoenenfqgognhmhmgngqhmflglfldqcrcpbrbkglhmidlbrcebddgdhbeegfedddfciglfhadbcdrdmemcmggghjqfoilhghololqkpkqeeefffedgphqeepfofedgneiehiikdkckenbflfkekfjdjgfgmkhjhjgigjfjdjekfkijckbjbibjaobicihhahbgamahhhkklkkjkjjlkbgbhcfchagacelfmaernrofqfrsospsnrpgjhjejfigigkbjjlkjikfgeeeqerkmbsarrkrlqjnompqlqbiahdpcpajohmdp",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-09-16_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "계림배 결승"
   },
   {
     "date": "2014-09-28",
@@ -1194,7 +1213,8 @@
       "moves": 350,
       "sequence": "pddppqddpkfqfcdfjcqfqepfndqirjnhchcjehcgbgbffeponqopoqqpriqqkqqmpmbhnfqcreocncnbmbrbobpbnanjpifgbiaghirlohogqnpnqlrmngphoiqjqhqkpgrdegeceddcebdbbpcpbobqcmiqcibjejdjbrcqemefeiffairfaqkrjrlqjqmqhqlocrhpipioirdndmjokoknkplnhogphndrfocobngogneofpgqfnepjnfrplrknlllfbhfrgpelrmrksjmingdhchdidiefdjdickdgfhhjfjeggghgekfjgkgjhkhjikijjnioffhsfqdseodmsnrhenmoepclekedacaeacbmmmlnnpjojomornsonokolnkppqoooosnpmoqrrrrspsrqprsrsprproqsilikhlljkjmhmkkkklmiifjljknonmommnjlimhkjksqsojlihgljksksljllshmjksnrnjllmkmkrqgjspdcsarlklcjkiijmilldmdbsgssjsifsishrkskckbjshsgrksfifjjscnenksgigjjssdsckslalbjseqdqksapaojsdsesksshrhjsahbgkslfmgjssbsakslrmepekkdhdijkeekkdecelpmpdgpapfoanbpdjpskiqjsimkmksdsjsigaphgmfaslglhmjli",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-09-28_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "10번기 8국"
   },
   {
     "date": "2007-10-13",
@@ -1216,7 +1236,8 @@
       "moves": 215,
       "sequence": "qdddpqdpfccfkcpnqlppopqqorqoqroonprqpfhcfeecfbhefgkedhlclbmcmbockdlejejfifiejdjgiggfihffefeedeeddfceggjbkbfdkfofpgqcpdpcmeodlfogohphqhpinhqioenepemfldndmgrdrercrhnfrichcibhfqcndjolnoqkrknnmnmmnmonlnrjsjqjrmojrnhqmlroplompknlllqnoknknjdqfohojqjriqirhrgpgrkqkplrlqkriplpkofpepgqeqeodrcrerfscqcpbqbrbpenarfrbsmjniicgohphnioinjpfmelemdmdldkclflgmckcmejhfgebiegbkblbmbjalaididgcjmkpaqaoanbnarbekjjjohskijnjmmqrrkjhjhkgkhlgliijhhigjjlkl",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2007-10-13_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 13R"
   },
   {
     "date": "2010-10-14",
@@ -1238,7 +1259,8 @@
       "moves": 246,
       "sequence": "pdddqpdqdonpoqcodpcpeqcndrcqjqgqfogogpfqepiqhoipgnnqkpjpkokrlrlqkqjrmrpqopppoopoorpnqljnkninrnroqoplpkrmrpqmolrlqkrkqirrprqqrjfrerjlgldlkmonnohrocgjcffmgmdielemfldkdmdnencefcdfjdhefjhcccdcdbbbfhgiejdhehfejbicjcjfdjcjdgcgegchefeecbbdieifcmbmclblhdgdkfkglflgmgjeidgckemfldmhngnhohhffnckikqcpbreqdrdrbognfrhqhqgrircqbsgpmqnsiodnepcoeibjalioihkilijjjjkiihjkjhljhjgimjmhmhhlknndemompdfgghgdeeifidfcrmndeqepfpepdpgofqfscndmenknlmkmlllcddfmjljdencobdfkknjdenboadfnimidelbsbdfkllmdelpmqdfghbfhiphpimb",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2010-10-14_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 8강"
   },
   {
     "date": "2005-10-19",
@@ -1260,7 +1282,8 @@
       "moves": 231,
       "sequence": "qddcppdpcecicnclgcedjdfqbcdfcfdgbhbbcccbebdbbicjbjbkcpcqbqcobpdocrbodqlcocjcickdjbkbkcacbdjcdkckkcdecgjckejeidjfleldnencmdmcodibkcobjcpblbmbkaqcrcrbrdpgsbpepdndoememflfmdadmeaemaqkqmnqokplonolpqpnqnnnnpmpnomonmmnommknlnkojnillmlmmlmpmklhqkqjqjpipjririqagafjqnanbiqchbfjqiooiohnjmjnhmiphogqirirhpipjqjqhshrgrfrjsjsierdrriqlrkpkiqgggejqhfepiqeoendnbnfnemjqfofpgogphomhlhlgkhrliqecddjqkgkfiqbmdmjqmgngiqlklijqnfofiqlnkmjqhpgqiqmrmqnrlroqishrfseqhsfdfeieiffresdsgsao",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-10-19_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "LG배 준결승"
   },
   {
     "date": "2013-10-19",
@@ -1274,7 +1297,8 @@
     "original": "与小李的第 36 战期待完美发挥！",
     "translation": "샤오리와의 서른여섯 번째 대국, 기량을 한껏 발휘할 수 있기를!",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "36국을 앞두고"
   },
   {
     "date": "2013-10-20",
@@ -1296,7 +1320,8 @@
       "moves": 163,
       "sequence": "pddppqddfqcnippnqopjqnqfnckqmqjodrcqcihqiqirhpgphrgqgrjrepgoinfncriodocodqcpenckfmcfpiqiqhphoiohqjrinhrhniqkdbfcfbecebgcccdjehdhdgdicgegeffgdfcdffbcbbgfggfhgehfheifdcfeeeedfdbeghfiiebgchabgiicfjeijfcahbgbibigjciiijjjjijekfkijhihjkkjjghjikgjhifkofhahcqcqdrdrercqeobnbrfseocodpcgkejhkfjokopdmcmoqlljnkoknmmmnnnlolpplpmmpqmhnholr",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2013-10-20_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 17R"
   },
   {
     "date": "2015-10-28",
@@ -1319,13 +1344,14 @@
       "moves": 197,
       "sequence": "pddppqddfccfqknclcqcqdpcodnbmemppojpcnfqbpojoknknjpkolpjplnimjqjmiqlqmrkrlnhmhngqgrmqkmgqlkgphpikelhmkigipiohpjqhodninjocmdmdleldkekdoeocoenfmdjcjcibkbjckejhmhrgrgqirfriqjnjmjrjsksislrkmgnhnilijhkimkjnqmnknkolnlononpopidnrlqmomqrcrbrdjcdbcccbgbbcbddccdgchbacofoefblfriedlbsklgpfebecdadfbabbcacgdeefbgbfbecellmlcfeafacergcfqhrfqesgrhrescieldjdkdjendrjsiicibhdmdnelekfmfhhjkjhjiiiihsdsfqbpbsbqajj",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2015-10-28_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 18R"
   },
   {
     "date": "2018-11-09",
     "type": "대국",
-    "title": "꽃 브로치와 마지막 대국, 25승씩",
-    "description": "51국 · 구리 승 (구리 25승 · 이세돌 25승 · 1무)　중국 갑조리그 23라운드. 마지막 맞대결. 이세돌은 꽃 브로치를 달았다.",
+    "title": "마지막 대국, 25승씩",
+    "description": "51국 · 구리 승 (구리 25승 · 이세돌 25승 · 1무)　중국 갑조리그 23라운드. 마지막 맞대결.",
     "priority": 85,
     "links": [
       "https://leesedol-vs-guli.com/"
@@ -1342,7 +1368,8 @@
       "moves": 187,
       "sequence": "qcdpqpdcopfqcefdgpmqdikdcncodnfpgnfnfmgohofogmpdqdpeobhnioemelhmlpdlekdkejenhljnilmpmololnkokppqqqnomnoqoojpjoknjqnpnnkqiplqjponqoqnmlpnqrjrirkspkrorpqkqjpjqlrkplqirlrjrfhqiqklnklkmjmknlnjmikiinninhohkejejfkflelfmfjgifmeldielckgnfogndmgcccbddbcbdcdcqboccedorprpsnroslrhscddernqsspsrompplmmsnsjsisnqoqjscikrchlsdhccbbhehfighdgegdihfgggffngneofpfmhoekhjhjilhlgslkhrmrhnmmmriqh",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2018-11-09_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 23R"
   },
   {
     "date": "2006-11-11",
@@ -1364,7 +1391,8 @@
       "moves": 218,
       "sequence": "qddcppdpdeceddcdeccfdbcckcqjfdqnnqodqfqcrclemcofjehfjghdegggichcibeedfebfbedeafecgbgchbhcigjdmhbcbbbcadkckcldlcjdjbkekckeifjejflfmglelbidoepcpcocnbobpbnbmcmdnbldqeqdrbrergqfrcqfqfpgpgohpfogmhoioiphqhmgihigkfkfihhhninjognfnlokohneolnhlhkiljmijhjkmjlkniklppcrbmdldkemendkdlgobkgrppbidqhqgphcrmbnbrerdlblcnakbpalasfognfqkrirkpkplokolnlpnmljhmpnnlmkqlqkpnomqlibqpoonqpqqooqorjgegdfffcefebrgsgecrmrnebnjnkecqmqlslsksnromnrlnmpmheljkiklkkkjjk",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2006-11-11_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 16R"
   },
   {
     "date": "2004-11-16",
@@ -1386,7 +1414,9 @@
       "moves": 228,
       "sequence": "qdddpqocdppopemdqmqqqpppqoqnpnrnrqqrrormoqnprrqlpmplnmopolpjqhoknknjmksorpmmnnmnmjnimimhlhmglgonommfjpkmjjimlpnqprorqsnonllogpjhjiihhjfmkfifkdidfjdmckkkleofcfdhhghhghggfhhiikgifigjgkfkglflgmgnhnhmfngofohoilejjnjminhpgqjoioipkoknjojqkphrkrgrjrfpfqfreqirerlrmrlqkqmqiqhqfsksismpfggfffeneodoepcogsjqgehfiqhlhkjqjgjsigcqcpbpbrfdcdccdebddlekcmbnbqcjbjcibmbiedcedceecdjfkgddeidjcdcrapdddfecdgbfbgagahaffebhgdqgrgqfrfqcrkrlqirjqjqkohogoiojriskrdrcodpcmenhsiaobosd",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-11-16_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 준결승 1국",
+    "series": "2004삼성화재배 준결승"
   },
   {
     "date": "2004-11-18",
@@ -1408,23 +1438,11 @@
       "moves": 172,
       "sequence": "pdddpqdpqkgqfccfjdqfrerfqhqdqcqercodpcphpioepepfofognfoipjocobnbpbmdlfngmgmhlhliminhkhkcjcjbiblbjakbljrdqgpgkioarbscsbqaparancmcnambccdcdbicidhchbebcbhdhegdfdgefegfgcffefegdgeedfdececdecehcgbedibgbhahgheidjfgcqcpdqepbijebcbdiqnicmeqbpbobqcnbmdmaiagbnpoqpopmpoqqopmqnnmolmqlqlpmokqlrkrlokpnqmrnrlsorjndncoaolmhniokmknlnlljmimjlnlokomnpnkhohpinip",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-11-18_Lee-Sedol__Gu-Li.sgf"
-    }
-  },
-  {
-    "date": "2019-11-19",
-    "type": "사건",
-    "title": "지금은 그저 그를 꼭 안아주고 싶다",
-    "description": "이세돌이 한국기원에 사직서를 제출했다. 구리가 안아주고 싶은 마음과 고마움을 웨이보 두 글에 담았다.",
-    "priority": 95,
-    "links": [
-      "https://gulee100.github.io/post/sZGeF_OgW/",
-      "https://gulee100.github.io/post/dpPtURmAK/",
-      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77"
-    ],
-    "original": "此刻只想给他一个大大的拥抱",
-    "translation": "지금은 그저 그를 꼭 안아주고 싶다",
-    "medium": "웨이보",
-    "speaker": "구리"
+    },
+    "speaker": "이세돌",
+    "translation": "나는 결코 빨리 두려 하지 않았는데 구리가 나를 빨리 두게 만들었다.",
+    "monthLabel": "삼성화재배 준결승 2국",
+    "series": "2004삼성화재배 준결승"
   },
   {
     "date": "2004-11-19",
@@ -1446,7 +1464,26 @@
       "moves": 157,
       "sequence": "qdppdccpepeqdpdqcofqbpcqcicnbndobodncmdmclkcnchcfcheqjkpdlfmfnemgmglhmhlilfkimfoiplmgpfplkknijlinkkkklllkjjkjjmkljmjqnqpnmmljgpkpjnlqlchidhddhcdccbicgbhdfcjdidjbkbjjbjfkgkflflemeldmfqcrdocmdkbifielckdlbnbkaicpdpcobphpfofoeoiojnjpipgohndmcrjrircpbqkrkrlplskokqbnaognirhsinhoireodqgqisdshmimhbengeebcpnpmbqamhhdeddbf",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-11-19_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 준결승 3국",
+    "series": "2004삼성화재배 준결승"
+  },
+  {
+    "date": "2019-11-19",
+    "type": "사건",
+    "title": "지금은 그저 그를 꼭 안아주고 싶다",
+    "description": "이세돌이 한국기원에 사직서를 제출했다. 구리가 안아주고 싶은 마음과 고마움을 웨이보 두 글에 담았다.",
+    "priority": 95,
+    "links": [
+      "https://gulee100.github.io/post/sZGeF_OgW/",
+      "https://gulee100.github.io/post/dpPtURmAK/",
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77"
+    ],
+    "original": "此刻只想给他一个大大的拥抱",
+    "translation": "지금은 그저 그를 꼭 안아주고 싶다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "은퇴 소식에 부친 글"
   },
   {
     "date": "2020-11-20",
@@ -1457,7 +1494,8 @@
     "links": [
       "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
     ],
-    "line": "하늘은 내게 이세돌을 하나 더 주었다"
+    "line": "하늘은 내게 이세돌을 하나 더 주었다",
+    "monthLabel": "충칭 캠페인"
   },
   {
     "date": "2013-11-24",
@@ -1470,7 +1508,8 @@
     "priority": 91,
     "links": [
       "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
-    ]
+    ],
+    "monthLabel": "10번기 개막식"
   },
   {
     "date": "2013-11-24",
@@ -1483,22 +1522,8 @@
     "priority": 90,
     "links": [
       "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
-    ]
-  },
-  {
-    "date": "2012-12-10",
-    "type": "사건",
-    "title": "내 바둑의 길잡이",
-    "description": "삼성화재배 결승 전 기자회견에서 구리가 이세돌을 자신의 바둑 길잡이로 꼽았다.",
-    "priority": 65,
-    "links": [
-      "https://www.chinanews.com/ty/2012/12-11/4399444.shtml",
-      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
     ],
-    "speaker": "구리",
-    "medium": "삼성화재배 결승 전 기자회견 · 충칭상보",
-    "translation": "사실 이세돌은 내 바둑의 길잡이입니다.",
-    "original": "其实，李世石是我围棋的领路人。"
+    "monthLabel": "10번기 개막식"
   },
   {
     "date": "2005-12-10",
@@ -1520,7 +1545,24 @@
       "moves": 156,
       "sequence": "qdppdccpepcedgeqfqdqdekcochccfchfcfpqnnqpjrdqegpdkdhfkegfifheiehbfihgeeeedikidelcjgigjhicnicenrercqfqhphpiofmckejfkfjglbkgmfohefdffnfmgdjihjgnglflnhmhniminjmjnkmknlhfklggghlmjnkkkjkmlkmljmngogpgmgpfkhjhkilglhlfnmmenfjdgbnpmphphogqhqipfrjokomqnoopoqoopoonnnpqpnomprlpmoloknlnpmkpiojpgomrnrinimhkgriqjrjjjkijhnqlpl",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-12-10_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "갑조리그 20R"
+  },
+  {
+    "date": "2012-12-10",
+    "type": "사건",
+    "title": "내 바둑의 길잡이",
+    "description": "삼성화재배 결승 전 기자회견에서 구리가 이세돌을 자신의 바둑 길잡이로 꼽았다.",
+    "priority": 65,
+    "links": [
+      "https://www.chinanews.com/ty/2012/12-11/4399444.shtml",
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "speaker": "구리",
+    "medium": "삼성화재배 결승 전 기자회견 · 충칭상보",
+    "translation": "사실 이세돌은 내 바둑의 길잡이입니다.",
+    "original": "其实，李世石是我围棋的领路人。",
+    "monthLabel": "결승 기자회견"
   },
   {
     "date": "2012-12-11",
@@ -1542,7 +1584,9 @@
       "moves": 306,
       "sequence": "pdddqpdqlqqfncpjdocodpcpeqcndrcqfppmopemcfcheffddidheheiejfifhgicjbjbkbickbfbebgceffegahflgnhlbchgiighidjgkijjijjijkjhilhmhoimkkfmfndndmcmbmclenfrjojmhqbrcrcsbsasbqgqhrgrlolmmqmrnqlpmompnpnonrkrmslrpqkoknkpjnlnkmmnjlhihjgjhhfjhiciigifggihfecgepeofoepajdgbhafakalblbnamboapaqaranbsalesqqkjlgmdndqdqcpcqerdperepbpfkckdjdjejciemeldlbmflflenenfmhmjnionirhspiqiojpkiphphegfphrcqbqhkfppgchfhdfcqnicibhchbkeofogoepgngoogbqmrngdioiqjpighkikhgokprrmsmslsnrlcccbnjigpooqhgcdlligfbjfebkldcdbecbdrblhkgohjqisoipnqosbhnjrdabblsqrrrospsorqsernnminhrflkdeljlinmgpaecaeamcmbbpagdldknlomoladraqaacgmelekfqmlmkmgnkaiscsaopransinjs",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-12-11_Gu-Li__Lee-Sedol.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 결승 1국",
+    "series": "2012삼성화재배 결승"
   },
   {
     "date": "2012-12-12",
@@ -1564,23 +1608,9 @@
       "moves": 174,
       "sequence": "pdddqpdpoqcjfcdfdbqfndccicrdqgqcrfocfqdnjpodoeneqeofpenbnfmemfplqnpilemdognlfonqnpmqorlommnomplpopjqipiqhpknmlqmpnjmnkokqkqjrknjmkmjljlikkmhkikhjilfemdmhqilelijckdkdlclbkbllgkflhmgmingdjekfkejeifjgjfigifhglhrgrjrkpghiiengmnirifbebgchcfdechkgkkqlrlqgshjjkhihhisksihhgjhhehdidgegdnrnshdgfiegdmsoshdjehfifhefegdedgbggjfehdifgdjefdgegdeeemrigjdhskecbbb",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-12-12_Lee-Sedol__Gu-Li.sgf"
-    }
-  },
-  {
-    "date": "2012-12-13",
-    "type": "사건",
-    "title": "예순까지, 우리 둘이 백 판",
-    "description": "삼성화재배 결승 직후, 구리는 예순까지 이세돌과 함께 바둑을 두고 싶다고 말했다.",
-    "priority": 95,
-    "links": [
-      "https://www.chinanews.com/ty/2012/12-14/4407589.shtml",
-      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
-    ],
-    "line": "예순까지, 우리 둘이 백 판",
-    "speaker": "구리",
-    "medium": "삼성화재배 결승 후 기자회견 · 중국신문망",
-    "translation": "우리 둘이 평생 백 판을 둘 수 있으면 좋겠습니다.",
-    "original": "希望我俩这一生能完成100盘对局。"
+    },
+    "monthLabel": "삼성화재배 결승 2국",
+    "series": "2012삼성화재배 결승"
   },
   {
     "date": "2012-12-13",
@@ -1602,7 +1632,26 @@
       "moves": 270,
       "sequence": "pdddpqcpeqpopllpnqnpopoompnomqmoloqqlnlqqrppoqrrlrkrmrjprqqpsrnlpigqllqlqkrkpkrmrjpmdocodncmgocqioipjofpepfodmclfmgnhphqfnkpkofrfcjdlcecfddfhdkejfodoendpcldnbiejbifskrlmfjgccebcedebfcfbechbbmcgggembkbkcjclbibkamhlhlikikjljmijjkkjkofpejikhlkjhiiigjlhfikhmmghenfpfhhhgickflfiheodperejhifeekjmslcjfhdkglgmdlfighbgriqisjrhqjohshrgbhcgdhbiogpgflahimklijinilmlsgsfsirfrsqslsmsksssrpbkblfkelalamakcnegehfbdgdqdrmnspsqckdjnhomonnmcabaoinkphpjcdbdrjmjgkfjojokgphoocobiadceddadbcbjakbhcgbeafggcgdefciffgfnjmkqhqgohnemekdjekglggjhlhjcajriqdafqhncaajda",
       "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-12-13_Lee-Sedol__Gu-Li.sgf"
-    }
+    },
+    "monthLabel": "삼성화재배 결승 3국",
+    "series": "2012삼성화재배 결승"
+  },
+  {
+    "date": "2012-12-13",
+    "type": "사건",
+    "title": "예순까지, 우리 둘이 백 판",
+    "description": "삼성화재배 결승 직후, 구리는 예순까지 이세돌과 함께 바둑을 두고 싶다고 말했다.",
+    "priority": 95,
+    "links": [
+      "https://www.chinanews.com/ty/2012/12-14/4407589.shtml",
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "line": "예순까지, 우리 둘이 백 판",
+    "speaker": "구리",
+    "medium": "삼성화재배 결승 후 기자회견 · 중국신문망",
+    "translation": "우리 둘이 평생 백 판을 둘 수 있으면 좋겠습니다.",
+    "original": "希望我俩这一生能完成100盘对局。",
+    "monthLabel": "백 판의 약속"
   },
   {
     "date": "2012-12-13",
@@ -1615,7 +1664,8 @@
     "priority": 94,
     "links": [
       "https://news.tygem.com/news/tnews/viewpage.asp?find=&findword=&gubun=2&igubun=&pagec=360&seq=15925"
-    ]
+    ],
+    "monthLabel": "환갑의 약속"
   },
   {
     "date": "2012-12-15",
@@ -1631,7 +1681,8 @@
     "original": "小李同学，我会陪你一直战斗下去",
     "translation": "샤오리, 앞으로도 너와 함께 계속 싸울게",
     "medium": "웨이보 보존본 제목",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "응원에 보낸 답"
   },
   {
     "date": "2019-12-18",
@@ -1647,7 +1698,8 @@
     "original": "期待着他再次弈出神之一手",
     "translation": "그가 다시 한번 신의 한 수를 두기를",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "은퇴기 1국 해설"
   },
   {
     "date": "2019-12-19",
@@ -1665,7 +1717,8 @@
       "https://m.bjnews.com.cn/detail/157675099915439.html",
       "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77",
       "https://gulee100.github.io/post/ekQ7koczp/"
-    ]
+    ],
+    "monthLabel": "짧은 원망, 오랜 사랑"
   },
   {
     "date": "2014-12-20",
@@ -1676,7 +1729,12 @@
     "links": [
       "https://bronze-bottom-754.notion.site/2014-10-3f8d33bb5f498198bdbeddf1ae52b748"
     ],
-    "line": "첫 수는 천원에, 다음 수는 그 곁에"
+    "line": "첫 수는 천원에, 다음 수는 그 곁에",
+    "opening": [
+      "jj",
+      "jk"
+    ],
+    "monthLabel": "천원과 붙임"
   },
   {
     "date": "2019-12-21",
@@ -1693,13 +1751,14 @@
     "original": "送君千里，终须一别",
     "translation": "천 리를 배웅해도\n결국에는 헤어져야 하네",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "천 리를 배웅해도"
   },
   {
     "date": "2019-12-22",
     "type": "직접 쓴 글",
-    "title": "이별 다음 날, 해설 사진과 함께 남긴 글",
-    "description": "이별 다음 날, 해설 사진과 함께 남긴 글",
+    "title": "은퇴기 3국 다음 날, 해설 사진과 함께 남긴 글",
+    "description": "은퇴기 3국 다음 날, 해설 사진과 함께 남긴 글",
     "priority": 45,
     "links": [
       "https://gulee100.github.io/post/4OqGoRBr0/"
@@ -1707,6 +1766,7 @@
     "original": "多情自古伤离别",
     "translation": "정이 깊으면 예부터 이별에 가슴 아픈 법",
     "medium": "웨이보",
-    "speaker": "구리"
+    "speaker": "구리",
+    "monthLabel": "은퇴기 3국 다음 날"
   }
 ]

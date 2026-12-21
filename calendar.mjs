@@ -11,7 +11,7 @@ export function daily(events,date=todayKST()){
  return events.filter(e=>e.date.slice(5)===date.slice(5)&&e.date<=date)
  .map(e=>{const n=Number(date.slice(0,4))-Number(e.date.slice(0,4))
  return {...e,years:n,label:e.type==='생일'?(n?n+'번째 생일':'태어난 날'):n?n+'주년':'오늘'}})
- .sort((a,b)=>b.priority-a.priority||a.date.localeCompare(b.date))
+ .sort((a,b)=>a.date.localeCompare(b.date)||(a.match?.number??100)-(b.match?.number??100))
 }
 export function monthly(events,ym){
  const days=new Date(Date.UTC(+ym.slice(0,4),+ym.slice(5),0)).getUTCDate()
