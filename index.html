@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f5ee">
+<title>古李 · 바둑 일력</title>
+<link rel="stylesheet" href="style.css">
+<header><button id="home" aria-label="고이, 오늘 일력"><i class="logo"></i>古李</button>
+<nav><button id="day">일력</button><button id="month">월별 보기</button></nav></header>
+<main>
+<section id="sheet">
+<div class="left">
+<div class="datebar"><button class="prev" aria-label="전날"></button><button id="pick" title="날짜 선택"></button><button class="next" aria-label="다음 날"></button></div>
+<div class="number"><span id="num"></span><span id="weekday"></span></div>
+<div id="story" aria-live="polite"></div>
+</div>
+<div class="right">
+<div class="wood"><svg id="board" viewBox="0 0 400 400" role="img" aria-label="19줄 바둑판"></svg></div>
+<div class="caption"><button id="game"></button><button id="again" title="오늘의 수 다시 보기" aria-label="오늘의 수 다시 보기">↻</button></div>
+<div class="players"></div>
+</div>
+</section>
+<section id="grid" hidden><div class="datebar"><button class="prev" aria-label="이전 달"></button><b id="ym"></b><button class="next" aria-label="다음 달"></button></div><div id="days"></div></section>
+<footer><button id="today">오늘로</button><span>古力　·　李世乭</span><button id="about">일력 소개</button></footer>
+</main>
+<dialog><form method="dialog"><button aria-label="닫기">×</button></form><div id="info"></div></dialog>
+<script type="module" src="app.mjs"></script>
+</html>
