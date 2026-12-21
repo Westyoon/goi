@@ -86,7 +86,7 @@ const grid='<defs>'+['B','W'].map((c,i)=>'<radialGradient id="'+c+'" cx=".31" cy
    return '<g transform="translate('+x+' '+y+')"><circle cy="1.2" r="9.8" fill="#41280f55"/><circle r="9.6" fill="url(#'+c+')"/>'+(p===mark?'<circle r="3.4" fill="#c64c31" stroke="white" stroke-width=".65"/>':'')+'</g>'
   }).join('')
  }
-let speed=1
+let speed=0.25
 function review(event){
  const {number,black,sequence}=event.match
  const frames=replay({moves:sequence.match(/../g)}),end=frames.length
@@ -120,12 +120,18 @@ function review(event){
   back.disabled=k===0;next.disabled=k===end
   if(k===end)active=false
   play.textContent=active?'일시정지':k===end?'다시 보기':'재생'
-  rate.textContent=speed+'×'
+
  }
  function schedule(){
-  clearTimeout(timer)
-  if(active&&visible&&!closed&&!document.hidden)
-   timer=setTimeout(()=>{render(n+1);schedule()},n===0?300:65/speed)
+  cancelAnimationFrame(timer)
+  if(!active||!visible||closed||document.hidden)return
+  const start=performance.now(),initial=n,interval=65/speed
+  function tick(now){
+   const k=Math.min(end,initial+Math.floor((now-start)/interval))
+   if(k>n)render(k)
+   if(active)timer=requestAnimationFrame(tick)
+  }
+  timer=requestAnimationFrame(tick)
  }
  function seek(k,run=false){
   active=run
@@ -136,7 +142,8 @@ function review(event){
  next.onclick=()=>seek(n+1)
  play.onclick=()=>seek(n===end?0:n,!active)
  $('#again').onclick=()=>seek(0,true)
- rate.onclick=()=>{speed=speed===1?2:speed===2?0.5:1;rate.textContent=speed+'×';schedule()}
+ rate.value=String(speed)
+ rate.onchange=()=>{speed=Number(rate.value);schedule()}
  render(active?0:end)
  const watcher=new IntersectionObserver(([entry])=>{
   visible=entry.intersectionRatio>=0.35;schedule()
@@ -144,7 +151,7 @@ function review(event){
  watcher.observe(board)
  document.addEventListener('visibilitychange',schedule)
  stopReview=()=>{
-  closed=true;clearTimeout(timer);watcher.disconnect()
+  closed=true;cancelAnimationFrame(timer);watcher.disconnect()
   document.removeEventListener('visibilitychange',schedule)
   stopReview=()=>{}
  }
@@ -169,7 +176,7 @@ $('#home').onclick=$('#today').onclick=()=>show(todayKST())
 $('#days').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.date)}
 const dlg=$('dialog')
 $('#about').onclick=()=>{
- $('#info').innerHTML='<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 두 사람이 만난 날과 서로에 대해 말하거나 직접 글을 쓴 날을 기록했습니다. 영상에서 상대를 언급한 경우에는 공개일을 따로 표시합니다. 기사 발행일은 제외했습니다.</p><p>한국 시간으로 날짜가 바뀌면 기보도 이어집니다. 붉은 점은 마지막 수입니다. 대국일에는 그날의 기보가 자동으로 재생됩니다. 속도 버튼으로 재생 속도를 바꾸거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
+ $('#info').innerHTML='<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 두 사람이 만난 날과 서로에 대해 말하거나 직접 글을 쓴 날을 기록했습니다. 영상에서 상대를 언급한 경우에는 공개일을 따로 표시합니다. 기사 발행일은 제외했습니다.</p><p>한국 시간으로 날짜가 바뀌면 기보도 이어집니다. 붉은 점은 마지막 수입니다. 대국일에는 그날의 기보가 자동으로 재생됩니다. 기본 속도는 0.25×입니다. 최대 16×까지 선택하거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
  const cards=daily(events,date)
  const match=cards[idx]?.match||cards.find(e=>e.match)?.match
  if(match){
@@ -181,10 +188,10 @@ $('#about').onclick=()=>{
  dlg.showModal()
 }
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
-onkeydown=e=>{if(!e.target.closest?.('input')&&!dlg.open&&['ArrowLeft','ArrowRight'].includes(e.key))move(e.key==='ArrowLeft'?-1:1)}
+onkeydown=e=>{if(!e.target.closest?.('input,select')&&!dlg.open&&['ArrowLeft','ArrowRight'].includes(e.key))move(e.key==='ArrowLeft'?-1:1)}
 let x,y
 $('main').ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY}
-$('main').ontouchend=e=>{if(e.target.closest("input"))return;let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y)*1.6)move(dx>0?-1:1)}
+$('main').ontouchend=e=>{if(e.target.closest("input,select"))return;let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y)*1.6)move(dx>0?-1:1)}
 setInterval(()=>{const t=todayKST();if(t!==today){const follow=date===today;today=t;show(follow?t:date,view)}},30000)
 const requested=new URLSearchParams(location.search).get('date')
 if(/^\d{4}-\d{2}-\d{2}$/.test(requested)&&isFinite(Date.parse(requested))&&iso(new Date(requested))===requested)date=requested

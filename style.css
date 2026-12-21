@@ -87,7 +87,7 @@ header{height:68px}#home{font-size:17px;gap:6px}.logo{transform:scale(.82)}nav b
 #seek{display:block;width:100%;margin:4px 0;height:32px;accent-color:var(--red);cursor:pointer;touch-action:pan-y}
 .buttons #back,.buttons #forward{font:24px/1 var(--serif);width:44px}
 .buttons button:disabled{opacity:.3;cursor:default}
-#speed{min-width:62px;border:1px solid var(--rule)}
+#speed{font:14px var(--serif);color:inherit;cursor:pointer;background:var(--paper);height:42px;padding:0 6px;border:1px solid var(--rule);border-radius:24px;text-align:center;min-width:80px}
 .players span{font-variant-numeric:tabular-nums}
 #game{font-size:clamp(14px,1.6vw,18px);text-wrap:balance}
 #again{min-width:42px}
