@@ -60,7 +60,7 @@ function preview(button){
   const excerpt=excerptOf(e)
   const phrase=document.createElement('b')
   let line=headlineOf(e)
-  if(!e.speaker&&!excerpt&&!e.line&&e.match)line=e.description.split('　')[0].split(/[（(]/)[0].trim()
+  if(e.match&&!e.speaker&&!excerpt&&(!e.line||line===e.monthLabel))line=e.description.split('　')[0].split(/[（(]/)[0].trim()
   else if(!e.speaker&&!excerpt&&!e.line&&e.type==='대국')line=e.description
   phrase.textContent=e.speaker&&!line.startsWith("“")?"“"+line+"”":line
   part.append(phrase)
