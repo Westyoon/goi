@@ -1,11 +1,11 @@
-import {todayKST,daily,monthly,replay,monthCells} from './calendar.mjs?v=14'
+import {todayKST,daily,monthly,replay,monthCells} from './calendar.mjs?v=15'
 const $=s=>document.querySelector(s)
-import {name as zhName,localize,age,translateUI,about as zhAbout} from './language.mjs?v=14'
+import {name as zhName,localize,age,translateUI,about as zhAbout} from './language.mjs?v=15'
 const cn=document.documentElement.lang==='zh-Hans'
 const tr=(ko,zh)=>cn?zh:ko
 const params=new URLSearchParams(location.search)
 const daysOfWeek=tr('일월화수목금토','日一二三四五六')
-const read=async path=>(await fetch(path+'?v=14')).json()
+const read=async path=>(await fetch(path+'?v=15')).json()
 const [raw,dict]=await Promise.all([read('./events.json'),cn?read('./zh.json'):null])
 const events=cn?raw.map(e=>localize(e,dict)):raw
 if(cn)translateUI()
