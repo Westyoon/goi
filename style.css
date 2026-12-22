@@ -1,5 +1,5 @@
-@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=10);font-weight:400;font-display:swap;}
-@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=10);font-weight:900;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/kr.otf?v=12);font-weight:400;font-display:swap;}
+@font-face{font-family:"Noto Diary KR";src:url(fonts/heavy.ttf?v=12);font-weight:900;font-display:swap;}
 @font-face{font-family:"Noto Diary SC";src:url(fonts/sc.otf);font-weight:400;font-display:swap;unicode-range:U+4E00-4E51,U+4E54-9FFF;}
 :root{--paper:#f7f5ee;--ink:#23312c;--red:#ad452e;--rule:#28382d33;--serif:"Noto Diary SC","Noto Diary KR","Noto Serif KR","Noto Serif CJK KR","AppleMyungjo","Batang",serif}
 *{box-sizing:border-box}
@@ -105,6 +105,7 @@ header{height:68px}#home{font-size:17px;gap:6px}.logo{transform:scale(.82)}nav b
 #days button{height:auto;min-height:clamp(108px,13vh,140px);padding:8px 0;gap:4px}
 #days button>span{padding:0 9px}
 #days small{display:block;width:100%;color:var(--ink);font:14px/1.45 var(--serif);padding:4px 9px;overflow-wrap:anywhere}
+#days em.milestone{margin-top:6px}
 #days em{color:#635f56}
 #days em{display:block;font:12px/1.35 var(--serif);margin-bottom:2px;letter-spacing:.035em}
 #days .joinLeft small,#days .joinRight small{background:var(--band)}

@@ -186,6 +186,69 @@
     "monthLabel": "생일 축하"
   },
   {
+    "date": "2016-03-09",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 1국",
+    "monthLabel": "구글 딥마인드 챌린지 1국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "이세돌과 알파고의 첫 대국. 알파고가 승리했다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-10",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 2국",
+    "monthLabel": "구글 딥마인드 챌린지 2국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "알파고가 2국에서 승리해 두 판을 앞섰다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-12",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 3국",
+    "monthLabel": "구글 딥마인드 챌린지 3국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "알파고가 3연승으로 5번기 승부를 결정지었다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-13",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 4국",
+    "monthLabel": "구글 딥마인드 챌린지 4국 · 신의 한 수",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "구글 딥마인드 챌린지 4국 · 이세돌이 백 78수로 흐름을 바꾸고 180수 만에 불계승을 거뒀다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20160313.99002180355"
+    ],
+    "line": "신의 한 수",
+    "shortTitle": "신의 한 수"
+  },
+  {
+    "date": "2016-03-15",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 5국",
+    "monthLabel": "구글 딥마인드 챌린지 5국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "알파고가 마지막 판을 이겼다. 이세돌은 1승 4패로 5번기를 마쳤다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
     "date": "2016-03-15",
     "type": "사건",
     "title": "고생한 샤오리에게",
@@ -1471,19 +1534,21 @@
   {
     "date": "2019-11-19",
     "type": "사건",
-    "title": "지금은 그저 그를 꼭 안아주고 싶다",
-    "description": "이세돌이 한국기원에 사직서를 제출했다. 구리가 안아주고 싶은 마음과 고마움을 웨이보 두 글에 담았다.",
+    "title": "이세돌 은퇴일",
+    "description": "이세돌이 한국기원에 사직서를 내고 은퇴했다. 구리는 웨이보에 두 차례 글을 남겨 고마움과 안아주고 싶은 마음을 전했다.",
     "priority": 95,
     "links": [
       "https://gulee100.github.io/post/sZGeF_OgW/",
       "https://gulee100.github.io/post/dpPtURmAK/",
-      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77"
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77",
+      "https://www.yna.co.kr/view/AKR20191119164551007"
     ],
     "original": "此刻只想给他一个大大的拥抱",
     "translation": "지금은 그저 그를 꼭 안아주고 싶다",
     "medium": "웨이보",
     "speaker": "구리",
-    "monthLabel": "은퇴 소식에 부친 글"
+    "monthLabel": "이세돌 은퇴일",
+    "milestone": "이세돌 은퇴일"
   },
   {
     "date": "2020-11-20",
@@ -1745,14 +1810,16 @@
     "links": [
       "https://m.bjnews.com.cn/detail/157691890615827.html",
       "https://gulee100.github.io/post/rCOIUb7Cq/",
-      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77"
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77",
+      "https://www.yna.co.kr/view/AKR20191221030951007"
     ],
     "line": "천 리를 배웅해도\n결국에는 헤어져야 하네",
     "original": "送君千里，终须一别",
     "translation": "천 리를 배웅해도\n결국에는 헤어져야 하네",
     "medium": "웨이보",
     "speaker": "구리",
-    "monthLabel": "천 리를 배웅해도"
+    "monthLabel": "천 리를 배웅해도",
+    "milestone": "이세돌 은퇴 대국 최종국"
   },
   {
     "date": "2019-12-22",

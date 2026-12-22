@@ -1,6 +1,6 @@
-import {todayKST,daily,monthly,replay} from './calendar.mjs?v=10'
+import {todayKST,daily,monthly,replay} from './calendar.mjs?v=12'
 const $=s=>document.querySelector(s)
-const events=await (await fetch('./events.json?v=10')).json()
+const events=await (await fetch('./events.json?v=12')).json()
 const compact=document.documentElement.classList.contains('compact')
 if(compact){
  $('#compact').textContent='기보와 함께 보기'
@@ -25,13 +25,13 @@ function show(d,v='day'){
   const days=monthly(events,date.slice(0,7))
   const cells=days.map(({date:d,events:a},i)=>{
    const dow=new Date(d).getUTCDay()
-   const first=a.find(e=>e.match)||a[0]
+   const first=a.find(e=>e.type==='대국')||a[0]
    const series=first?.series
    const connects=j=>series&&days[j]?.events.some(e=>e.series===series)
    const group=[connects(i-1)&&dow>0?'joinLeft':'',connects(i+1)&&dow<6?'joinRight':''].join(' ')
-   const dots=a.map(e=>'<i class="'+(e.match?'match':'')+'"></i>').join('')
-   const details=a.map(e=>e.date.slice(0,4)+'년 '+(e.match?'백돌 대국 ':'흑돌 ')+e.monthLabel).join(', ')
-   const label=first?'<small class="'+(first.match?'bout':'')+'"><em>'+first.date.slice(0,4)+'</em>'+first.monthLabel+'</small>':''
+   const dots=a.map(e=>'<i class="'+(e.type==='대국'?'match':'')+'"></i>').join('')
+   const details=a.map(e=>e.date.slice(0,4)+'년 '+(e.type==='대국'?'백돌 대국 ':'흑돌 ')+e.monthLabel).join(', ')
+   const label=first?'<small class="'+(first.type==='대국'?'bout':'')+'"><em>'+first.date.slice(0,4)+'</em>' +first.monthLabel+a.filter(x=>x!==first&&x.milestone).map(x=>'<em class="milestone">'+x.date.slice(0,4)+'</em>'+x.milestone).join('')+'</small>':''
    return '<button aria-label="'+labelDate(d)+ ' '+details+'" title="'+details+'" style="'+(i?'':'grid-column:'+(dow+1))+'" data-date="'+d+'" class="'+(date===d?'sel ':'')+(d===today?'now ':'')+group+'"><span>'+(i+1)+'<b>'+dots+'</b></span>'+label+'</button>'
   })
   $('#days').innerHTML=[...'일월화수목금토'].map(s=>'<span>'+s+'</span>').join('')+cells.join('')
@@ -46,7 +46,7 @@ function story(){
  const selected=compact?null:(e?.match?e:bouts.find(x=>x.date===e?.date))
  $('.caption').hidden=$('.players').hidden=!selected
  $('#story').hidden=!e
- $('#story').classList.toggle('bout',!!e?.match)
+ $('#story').classList.toggle('bout',e?.type==='대국')
  $('#board').setAttribute('aria-label',selected?'대국 기보':e?.opening?'천원에 흑, 바로 아래에 백':'빈 바둑판')
  if(compact)$('#compact').href='./?date='+date
  else $('#compact').href='?mode=card'
@@ -82,7 +82,7 @@ function story(){
  return '<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+(host.includes('notion')?'아카이브':host.includes('gulee')?'중문 기록':host.includes('weibo.com')?'해설 기록':host.includes('bjnews')?'신경보 기사':host.includes('leesedol-vs-guli')?'전적표':'관련 기사')+' ↗</a>'
  }).join('')
  const label=e.type==='영상 공개'?'영상 공개'+(e.years?' '+e.years+'주년':''):e.type==='직접 쓴 글'&&e.years?e.years+'년 전 쓴 글':e.label
- s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="이전 기록">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="다음 기록">›</button></div>':'')
+ s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+(e.milestone?'<br>'+e.milestone:'')+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="이전 기록">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="다음 기록">›</button></div>':'')
  const headline=$('h1')
  headline.textContent=e.original ? e.translation : e.speaker ? '“'+e.translation+'”' : e.line||e.title
  if(e.original){
@@ -198,7 +198,7 @@ $('#home').onclick=$('#today').onclick=()=>show(todayKST())
 $('#days').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.date)}
 const dlg=$('dialog')
 $('#about').onclick=()=>{
- $('#info').innerHTML='<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 두 사람이 만난 날과 서로에 대해 말하거나 직접 글을 쓴 날을 기록했습니다. 영상에서 상대를 언급한 경우에는 공개일을 따로 표시합니다. 기사 발행일은 제외했습니다.</p><p>월력의 돌 하나는 기록 한 건입니다. 흑돌은 생일과 그 외의 기록, 백돌은 대국을 뜻합니다. 같은 날의 기록은 오래된 순으로 넘겨 볼 수 있습니다. 연이어 열린 같은 대회는 띠로 연결했습니다. 붉은 점은 마지막 수입니다. 대국 기록을 열면 그날의 기보가 자동으로 재생됩니다. 기본 속도는 0.25×입니다. 최대 16×까지 선택하거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
+ $('#info').innerHTML='<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 두 사람이 만난 날과 서로에 대해 말하거나 직접 글을 쓴 날을 기록했습니다. 영상에서 상대를 언급한 경우에는 공개일을 따로 표시합니다. 기사 발행일은 제외했습니다.</p><p>월력의 돌 하나는 기록 한 건입니다. 흑돌은 생일과 그 외의 기록, 백돌은 대국을 뜻합니다. 같은 날의 기록은 오래된 순으로 넘겨 볼 수 있습니다. 연이어 열린 같은 대회는 띠로 연결했습니다. 붉은 점은 마지막 수입니다. 구리와 이세돌의 대국 기록을 열면 그날의 기보가 자동으로 재생됩니다. 기본 속도는 0.25×입니다. 최대 16×까지 선택하거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
  const cards=daily(events,date)
  const match=cards[idx]?.match||cards.find(e=>e.match&&e.date===cards[idx]?.date)?.match
  if(match){
