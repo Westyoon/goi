@@ -31,13 +31,13 @@ const labelDate=d=>d.slice(5,7)+tr('월 ','月')+d.slice(8)+tr('일','日')
 const fmt=d=>d.replaceAll('-','.')
 const motion=matchMedia('(prefers-reduced-motion: reduce)')
 let stopReview=()=>{}
-let rotation,paused=motion.matches,playing=false,finishedAt=0
-function rotateLater(delay=15000){
+let rotation,paused=motion.matches
+function rotateLater(delay=6000){
  clearTimeout(rotation)
  const count=daily(events,date).length
  if(paused||view!=='day'||count<2||document.hidden)return
  rotation=setTimeout(()=>{
-  if(playing||(finishedAt&&performance.now()-finishedAt<3000)||$('dialog').open||
+  if($('dialog').open||
      document.activeElement?.matches('#story a, #story button:focus-visible:not(.rotate)')||window.getSelection()?.toString()){
    rotateLater(1000);return
   }
@@ -104,7 +104,6 @@ new ResizeObserver(alignBands).observe(document.querySelector('#grid .datebar'))
 document.fonts.addEventListener('loadingdone',alignBands)
 window.addEventListener('resize',alignBands)
 function story(){
- playing=false;finishedAt=0
  const a=daily(events,date),e=a[idx],s=$('#story')
  const bouts=a.filter(item=>item.match)
  const selected=compact?null:(e?.match?e:bouts.find(x=>x.date===e?.date))
@@ -232,10 +231,8 @@ function review(event){
   $('.players span').textContent=k+tr('수 / ','手 / ')+end+tr('수','手')
   back.disabled=k===0;next.disabled=k===end
   if(k===end){
-   if(active)finishedAt=performance.now()
    active=false
   }
-  playing=active&&visible
   play.textContent=active?tr('일시정지','暂停'):k===end?tr('다시 보기','重播'):tr('재생','播放')
 
  }
@@ -265,7 +262,7 @@ function review(event){
  render(active?0:end)
  const watcher=new IntersectionObserver(([entry])=>{
   if(closed)return
-  visible=entry.intersectionRatio>=0.35;playing=active&&visible;schedule()
+  visible=entry.intersectionRatio>=0.35;schedule()
  },{threshold:[0,0.35]})
  watcher.observe(board)
  document.addEventListener('visibilitychange',schedule)
