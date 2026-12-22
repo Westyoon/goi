@@ -31,32 +31,6 @@ const labelDate=d=>d.slice(5,7)+tr('월 ','月')+d.slice(8)+tr('일','日')
 const fmt=d=>d.replaceAll('-','.')
 const motion=matchMedia('(prefers-reduced-motion: reduce)')
 let stopReview=()=>{}
-let rotation,paused=motion.matches
-function rotateLater(delay=6000){
- clearTimeout(rotation)
- const count=daily(events,date).length
- if(paused||view!=='day'||count<2||document.hidden)return
- rotation=setTimeout(()=>{
-  if($('dialog').open||
-     document.activeElement?.matches('#story a, #story button:focus-visible:not(.rotate)')||window.getSelection()?.toString()){
-   rotateLater(1000);return
-  }
-  idx=(idx+1)%count
-  story()
- },delay)
-}
-function setPaused(value){
- paused=value
- const btn=$('.rotate')
- if(btn){
-  btn.dataset.paused=String(paused)
-  btn.title=btn.ariaLabel=paused?tr('자동 넘김 시작','开始轮播'):tr('자동 넘김 정지','暂停轮播')
-  $('#story').setAttribute('aria-live',paused?'polite':'off')
- }
- rotateLater()
-}
-document.addEventListener('visibilitychange',()=>rotateLater())
-motion.addEventListener('change',()=>setPaused(motion.matches))
 const headlineOf=e=>cn?e.heading:e.original?e.translation:e.speaker?'“'+e.translation+'”':e.line||e.title
 const excerptOf=e=>cn?e.koLayout:e.original
 const tip=document.createElement('aside')
@@ -110,8 +84,6 @@ window.addEventListener('resize',hidePreview)
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePreview()})
 function show(d,v='day',page=0){
  hidePreview()
- clearTimeout(rotation)
- paused=motion.matches
  stopReview()
  date=d;view=v;idx=Number.isInteger(page)&&page>0&&page<daily(events,d).length?page:0
 
@@ -197,7 +169,7 @@ function story(){
  return '<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+(host.includes('notion')?tr('아카이브','档案'):host.includes('gulee')?tr('중문 기록','中文记录'):host.includes('weibo.com')?tr('해설 기록','解说记录'):host.includes('bjnews')?tr('신경보 기사','新京报'):host.includes('leesedol-vs-guli')?tr('전적표','交手记录'):tr('관련 기사','相关新闻'))+' ↗</a>'
  }).join('')
  const label=cn?age(e):e.type==='영상 공개'?'영상 공개'+(e.years?' '+e.years+'주년':''):e.type==='직접 쓴 글'&&e.years?e.years+'년 전 쓴 글':e.label
- s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+(e.milestone?'<br>'+e.milestone:'')+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="'+tr('이전 기록','上一条记录')+'">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="'+tr('다음 기록','下一条记录')+'">›</button><button class="rotate"></button></div>':'')
+ s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+(e.milestone?'<br>'+e.milestone:'')+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="'+tr('이전 기록','上一条记录')+'">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="'+tr('다음 기록','下一条记录')+'">›</button></div>':'')
  const headline=$('h1')
  headline.textContent=headlineOf(e)
  const excerpt=excerptOf(e)
@@ -236,7 +208,7 @@ function story(){
   panel.innerHTML='<strong>'+score+'</strong>'+(context===headline.textContent?'':'<div>'+context+'</div>')
   $('.details').replaceWith(panel)
  }else $('.details').textContent=e.description
- s.querySelectorAll('.pager button:not(.rotate)').forEach((b,i)=>b.onclick=()=>{idx=(idx+(i?1:-1)+a.length)%a.length;story()})
+ s.querySelectorAll('.pager button').forEach((b,i)=>b.onclick=()=>{idx=(idx+(i?1:-1)+a.length)%a.length;story()})
  if(a.length>1){
   const menu=document.createElement('div')
   menu.className='record-index'
@@ -253,16 +225,13 @@ function story(){
    if(label!==item.monthLabel)row.setAttribute('aria-label',row.textContent+' · '+item.monthLabel)
    row.onclick=()=>{
     idx=i
-    paused=true
     story()
     $('.record-index [aria-pressed=true]').focus({preventScroll:true})
    }
    menu.append(row)
   })
   s.prepend(menu)
-  $('.rotate').onclick=()=>setPaused(!paused)
-  setPaused(paused)
- }else s.setAttribute('aria-live','polite')
+ }
 }
 const axis=Array.from({length:19},(_,i)=>20+i*20)
 const grid='<defs>'+['B','W'].map((c,i)=>'<radialGradient id="'+c+'" cx=".31" cy=".23" r=".8"><stop stop-color="'+(i?'#fff':'#525352')+'"/><stop offset=".68" stop-color="'+(i?'#f3f2e9':'#171918')+'"/><stop offset="1" stop-color="'+(i?'#c1bbae':'#080908')+'"/></radialGradient>').join('')+'</defs><path stroke="#543716" stroke-width=".68" fill="none" d="'+axis.map(v=>'M20 '+v+'H380M'+v+' 20V380').join('')+'"/>'+[80,200,320].flatMap(x=>[80,200,320].map(y=>'<circle cx="'+x+'" cy="'+y+'" r="2" fill="#442c12"/>')).join('')
@@ -322,7 +291,6 @@ function review(event){
   timer=requestAnimationFrame(tick)
  }
  function seek(k,run=false){
-  setPaused(true)
   active=run
   render(k);schedule()
  }
@@ -332,7 +300,7 @@ function review(event){
  play.onclick=()=>seek(n===end?0:n,!active)
  $('#again').onclick=()=>seek(0,true)
  rate.value=String(speed)
- rate.onchange=()=>{setPaused(true);speed=Number(rate.value);schedule()}
+ rate.onchange=()=>{speed=Number(rate.value);schedule()}
  render(active?0:end)
  const watcher=new IntersectionObserver(([entry])=>{
   if(closed)return
