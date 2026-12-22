@@ -1,11 +1,11 @@
-import {todayKST,daily,monthly,replay,monthCells} from './calendar.mjs?v=15'
+import {todayKST,daily,monthly,replay,monthCells} from './calendar.mjs?v=16'
 const $=s=>document.querySelector(s)
-import {name as zhName,localize,age,translateUI,about as zhAbout} from './language.mjs?v=15'
+import {name as zhName,localize,age,translateUI,about as zhAbout} from './language.mjs?v=16'
 const cn=document.documentElement.lang==='zh-Hans'
 const tr=(ko,zh)=>cn?zh:ko
 const params=new URLSearchParams(location.search)
 const daysOfWeek=tr('일월화수목금토','日一二三四五六')
-const read=async path=>(await fetch(path+'?v=15')).json()
+const read=async path=>(await fetch(path+'?v=16')).json()
 const [raw,dict]=await Promise.all([read('./events.json'),cn?read('./zh.json'):null])
 const events=cn?raw.map(e=>localize(e,dict)):raw
 if(cn)translateUI()
@@ -120,12 +120,26 @@ function story(){
  s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+(e.milestone?'<br>'+e.milestone:'')+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="'+tr('이전 기록','上一条记录')+'">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="'+tr('다음 기록','下一条记录')+'">›</button></div>':'')
  const headline=$('h1')
  headline.textContent=cn?e.heading:e.original ? e.translation : e.speaker ? '“'+e.translation+'”' : e.line||e.title
- const excerpt=cn?e.ko:e.original
+ const excerpt=cn?e.koLayout:e.original
  if(excerpt){
   const original=document.createElement('span')
   original.lang=tr('zh-Hans','ko')
   original.className='original'
-  original.textContent='“'+excerpt+'”'
+  const quote='“'+excerpt+'”'
+  if(cn){
+   for(const row of quote.split('\n')){
+    const line=document.createElement('span')
+    line.className='ko-line'
+    for(const word of row.split(' ')){
+     if(line.childNodes.length)line.append(' ')
+     const part=document.createElement('span')
+     part.textContent=word
+     line.append(part)
+    }
+    if(original.childNodes.length)original.append(' ')
+    original.append(line)
+   }
+  }else original.textContent=quote
   headline.prepend(original)
  }
  if(e.speaker){

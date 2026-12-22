@@ -10,7 +10,7 @@ export function localize(e,dict){
   const result=e.description.includes('구리 승 (')?'古力胜':e.description.includes('이세돌 승 (')?'李世石胜':'无胜负'
   description='第'+e.match.number+'局 · '+result+'（古力'+gu+'胜 · 李世石'+lee+'胜 · '+tie+'局无胜负）　'+detail
  }
- return {...e,...z,heading,description,speaker:z.speaker||name(e.speaker),medium:z.medium||'',milestone:z.milestone||''}
+ return {...e,...z,ko:z.ko?.replaceAll("\n"," "),koLayout:z.ko,heading,description,speaker:z.speaker||name(e.speaker),medium:z.medium||'',milestone:z.milestone||''}
 }
 export function age(e){
  const y=e.years

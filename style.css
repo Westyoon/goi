@@ -138,7 +138,13 @@ dialog{max-height:84svh;overflow:auto}
 :root[lang="zh-Hans"]{word-break:normal}
 :root[lang="zh-Hans"] body,:root[lang="zh-Hans"] #days small{word-break:normal;line-break:strict}
 :root[lang="zh-Hans"] h1{letter-spacing:.01em}
-:root[lang="zh-Hans"] .original{font-family:"Noto Diary KR",serif;word-break:keep-all;letter-spacing:-.035em}
+:root[lang="zh-Hans"] #story{container-type:inline-size}
+.original[lang="ko"]{
+ font-family:"Noto Diary KR",serif;word-break:keep-all;letter-spacing:-.035em;
+ line-height:1.54;line-break:auto;font-size:min(1em,6.4cqi);margin-bottom:.52em
+}
+.ko-line{display:block;text-wrap:balance}
+.ko-line>span{display:inline-block;white-space:nowrap}
 :root[lang="zh-Hans"] #days small{letter-spacing:0}
 :root[lang="zh-Hans"] #days small em{letter-spacing:.04em}
 @font-face{font-family:"Noto Diary SC";src:url(fonts/zh-regular.woff2);font-weight:400;unicode-range:U+3000-303F,U+3400-9FFF,U+FF00-FFEF;font-display:swap}
