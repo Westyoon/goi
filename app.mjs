@@ -1,6 +1,6 @@
 import {todayKST,daily,monthly,replay,monthCells} from './calendar.mjs?v=16'
 const $=s=>document.querySelector(s)
-import {name as zhName,localize,age,translateUI,about as zhAbout} from './language.mjs?v=16'
+import {name as zhName,localize,age,translateUI,about as zhAbout} from './language.mjs?v=19'
 const cn=document.documentElement.lang==='zh-Hans'
 const tr=(ko,zh)=>cn?zh:ko
 const params=new URLSearchParams(location.search)
@@ -37,7 +37,7 @@ function rotateLater(delay=6000){
  const count=daily(events,date).length
  if(paused||view!=='day'||count<2||document.hidden)return
  rotation=setTimeout(()=>{
-  if($('dialog').open||
+  if($('dialog').open||$('.record-index[open]')||
      document.activeElement?.matches('#story a, #story button:focus-visible:not(.rotate)')||window.getSelection()?.toString()){
    rotateLater(1000);return
   }
@@ -49,7 +49,7 @@ function setPaused(value){
  paused=value
  const btn=$('.rotate')
  if(btn){
-  btn.textContent=paused?'▶':'Ⅱ'
+  btn.dataset.paused=String(paused)
   btn.title=btn.ariaLabel=paused?tr('자동 넘김 시작','开始轮播'):tr('자동 넘김 정지','暂停轮播')
   $('#story').setAttribute('aria-live',paused?'polite':'off')
  }
@@ -186,6 +186,27 @@ function story(){
  }else $('.details').textContent=e.description
  s.querySelectorAll('.pager button:not(.rotate)').forEach((b,i)=>b.onclick=()=>{idx=(idx+(i?1:-1)+a.length)%a.length;story()})
  if(a.length>1){
+  const menu=document.createElement('details')
+  menu.className='record-index'
+  const summary=document.createElement('summary')
+  summary.textContent=tr('이날의 기록','当日记录')+' · '+a.length
+  menu.append(summary)
+  a.forEach((item,i)=>{
+   const row=document.createElement('button')
+   row.setAttribute('aria-current',String(i===idx))
+   const year=document.createElement('time')
+   year.textContent=item.date.slice(0,4)
+   row.append(year,item.monthLabel||item.title)
+   row.onclick=()=>{
+    idx=i
+    paused=true
+    story()
+    $('.record-index summary').focus({preventScroll:true})
+   }
+   menu.append(row)
+  })
+  menu.ontoggle=()=>{if(!menu.open&&menu.isConnected)rotateLater()}
+  s.prepend(menu)
   $('.rotate').onclick=()=>setPaused(!paused)
   setPaused(paused)
  }else s.setAttribute('aria-live','polite')
@@ -198,7 +219,7 @@ const grid='<defs>'+['B','W'].map((c,i)=>'<radialGradient id="'+c+'" cx=".31" cy
    return '<g transform="translate('+x+' '+y+')"><circle cy="1.2" r="9.8" fill="#41280f55"/><circle r="9.6" fill="url(#'+c+')"/>'+(p===mark?'<circle r="3.4" fill="#c64c31" stroke="white" stroke-width=".65"/>':'')+'</g>'
   }).join('')
  }
-let speed=0.25
+let speed=1
 function review(event){
  const {number,black,sequence}=event.match
  const frames=replay({moves:sequence.match(/../g)}),end=frames.length
@@ -239,7 +260,7 @@ function review(event){
  function schedule(){
   cancelAnimationFrame(timer)
   if(!active||!visible||closed||document.hidden)return
-  const start=performance.now(),initial=n,interval=65/speed
+  const start=performance.now(),initial=n,interval=520/speed
   function tick(now){
    const k=Math.min(end,initial+Math.floor((now-start)/interval))
    if(k>n)render(k)
@@ -284,7 +305,7 @@ $('#home').onclick=$('#today').onclick=()=>show(todayKST())
 $('#days').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.date)}
 const dlg=$('dialog')
 $('#about').onclick=()=>{
- $('#info').innerHTML=cn?zhAbout:'<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 두 사람이 만난 날과 서로에 대해 말하거나 직접 글을 쓴 날을 기록했습니다. 영상에서 상대를 언급한 경우에는 공개일을 따로 표시합니다. 기사 발행일은 제외했습니다.</p><p>월력의 돌 하나는 기록 한 건입니다. 흑돌은 생일과 그 외의 기록, 백돌은 대국을 뜻합니다. 같은 날의 기록은 오래된 순으로 넘겨 볼 수 있습니다. 같은 시리즈의 대국은 각각 배경을 넣고 연속된 날만 연결했습니다. 붉은 점은 마지막 수입니다. 구리와 이세돌의 대국 기록을 열면 그날의 기보가 자동으로 재생됩니다. 기본 속도는 0.25×입니다. 최대 16×까지 선택하거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
+ $('#info').innerHTML=cn?zhAbout:'<h2>古李</h2><p>구리와 이세돌이 함께 둔 바둑과 서로에 대해 남긴 말을 월일별로 모았습니다. 중국어 원문이 있으면 원문에만 큰따옴표를 붙이고 그 아래에 한국어 번역을 실었습니다. 아카이브에서 옮긴 번역과 전사, 보존본 제목은 별도로 표시했습니다. 그 밖의 제목은 아카이브의 발언과 장면을 바탕으로 다듬었습니다. 두 사람이 만난 날과 서로에 대해 말하거나 직접 글을 쓴 날을 기록했습니다. 영상에서 상대를 언급한 경우에는 공개일을 따로 표시합니다. 기사 발행일은 제외했습니다.</p><p>월력의 돌 하나는 기록 한 건입니다. 흑돌은 생일과 그 외의 기록, 백돌은 대국을 뜻합니다. 같은 날의 기록은 오래된 순으로 넘겨 볼 수 있습니다. 같은 시리즈의 대국은 각각 배경을 넣고 연속된 날만 연결했습니다. 붉은 점은 마지막 수입니다. 구리와 이세돌의 대국 기록을 열면 그날의 기보가 자동으로 재생됩니다. 기본 속도는 1×입니다. 최대 16×까지 선택하거나 막대를 움직여 원하는 수를 볼 수 있습니다. 사패빅은 1무로 셉니다.</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">이세돌 & 구리 스타터 아카이브 ↗</a>'
  const cards=daily(events,date)
  const match=cards[idx]?.match||cards.find(e=>e.match&&e.date===cards[idx]?.date)?.match
  if(match){
