@@ -246,10 +246,11 @@ function story(){
    const row=document.createElement('button')
    row.setAttribute('aria-pressed',String(i===idx))
    const year=item.date.slice(0,4)
-   const label=item.match?item.match.number+tr('국','局'):
+   const tenGame=item.match&&/^(10번기 |十番棋第)/.test(item.monthLabel)
+   const label=tenGame?item.monthLabel:item.match?item.match.number+tr('국','局'):
     item.type==='대국'?tr('대국','对局'):item.speaker||item.monthLabel
    row.textContent=year+' · '+label
-   row.setAttribute('aria-label',row.textContent+' · '+item.monthLabel)
+   if(label!==item.monthLabel)row.setAttribute('aria-label',row.textContent+' · '+item.monthLabel)
    row.onclick=()=>{
     idx=i
     paused=true
