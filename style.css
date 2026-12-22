@@ -105,12 +105,12 @@ header{height:68px}#home{font-size:17px;gap:6px}.logo{transform:scale(.82)}nav b
 #days button{height:auto;min-height:clamp(108px,13vh,140px);padding:8px 0;gap:4px}
 #days button>span{padding:0 9px}
 #days small{display:block;width:100%;color:var(--ink);font:14px/1.45 var(--serif);padding:4px 9px;overflow-wrap:anywhere}
-#days em.milestone{margin-top:6px}
+#days .extra{margin-top:2px}
 #days em{color:#635f56}
 #days em{display:block;font:12px/1.35 var(--serif);margin-bottom:2px;letter-spacing:.035em}
-#days .joinLeft small,#days .joinRight small{background:var(--band)}
-#days .joinRight:not(.joinLeft) small{border-radius:6px 0 0 6px}
-#days .joinLeft:not(.joinRight) small{border-radius:0 6px 6px 0}
+#days .joinLeft .primary,#days .joinRight .primary{background:var(--band)}
+#days .joinRight:not(.joinLeft) .primary{border-radius:6px 0 0 6px}
+#days .joinLeft:not(.joinRight) .primary{border-radius:0 6px 6px 0}
 #compact{font-size:13px}
 .compact .right{display:none}
 .compact #sheet:not([hidden]){display:flex;justify-content:center;align-items:center}
@@ -123,7 +123,24 @@ dialog{max-height:84svh;overflow:auto}
  #days b{gap:2px}#days i{width:7px;height:7px}
  #days small{font-size:clamp(10px,2.72vw,13px);line-height:1.34;padding:4px 2px;letter-spacing:-.045em;word-break:keep-all}
  #days em{font-size:10px}
- #days .joinLeft small,#days .joinRight small{min-height:6.35em}
+ #days .joinLeft .primary,#days .joinRight .primary{min-height:6.35em}
 }
 
 @media(max-width:369px){#days button>span{gap:2px;font-size:15px;padding:0 1px}#days b{gap:1px}#days i{width:6px;height:6px}}
+#language{margin-left:auto;margin-right:18px;padding:7px 4px;font:14px var(--serif);color:var(--ink)}
+#language:hover{text-decoration:underline;text-underline-offset:4px}
+#days .joinLeft .primary,#days .joinRight .primary{flex:none;min-height:0}
+#days .joinLeft>span,#days .joinRight>span{flex-wrap:nowrap}
+#days .rest small{pointer-events:none}
+@media(max-width:420px){#language{font-size:13px;margin-right:9px}#days .joinLeft>span,#days .joinRight>span{gap:2px;padding:0 1px}#days .joinLeft b,#days .joinRight b{gap:1px}}
+@media(min-width:761px) and (max-width:880px){#days button>span{font-size:19px;gap:4px;padding:0 5px}}
+:root[lang="zh-Hans"]{word-break:normal}
+:root[lang="zh-Hans"] body,:root[lang="zh-Hans"] #days small{word-break:normal;line-break:strict}
+:root[lang="zh-Hans"] h1{letter-spacing:.01em}
+:root[lang="zh-Hans"] .original{font-family:"Noto Diary KR",serif;word-break:keep-all;letter-spacing:-.035em}
+:root[lang="zh-Hans"] #days small{letter-spacing:0}
+:root[lang="zh-Hans"] #days small em{letter-spacing:.04em}
+@font-face{font-family:"Noto Diary SC";src:url(fonts/zh-regular.woff2);font-weight:400;unicode-range:U+3000-303F,U+3400-9FFF,U+FF00-FFEF;font-display:swap}
+@font-face{font-family:"Noto Diary SC";src:url(fonts/zh-bold.woff2);font-weight:900;unicode-range:U+3000-303F,U+3400-9FFF,U+FF00-FFEF;font-display:swap}
+#days button.sel:is(.joinLeft,.joinRight){background:transparent}
+#days button.sel:is(.joinLeft,.joinRight)>span{background:#e9e5d9;border-radius:5px}
