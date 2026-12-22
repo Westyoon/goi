@@ -30,4 +30,4 @@ export function translateUI(){
  for(const [id,text] of Object.entries({day:'日历',month:'月历',today:'今天',compact:'只看日历',about:'关于日历',play:'播放'}))document.getElementById(id).textContent=text
  document.querySelector('.key').innerHTML='<span><i></i>生日及其他</span><span><i class="match"></i>对局</span>'
 }
-export const about='<h2>古李</h2><p>这本日历按月日收录古力与李世石的对局、相遇和彼此谈起对方的片段，也记下了李世石与 AlphaGo 的五番棋。视频以公开日期为准。韩语原文加引号，下方附中文翻译。中文原文直接呈现，转译的内容另有标注。部分标题据档案整理。</p><p>月历中，每颗棋子代表一条记录。白子代表对局，黑子代表生日及其他记录。浅色带串起同一系列的各局，包括休赛日。同一天的记录按时间先后排列。</p><p>古李对局的棋谱会自动播放。红点表示最后一手，默认速度为 0.25 倍，最高可调至 16 倍，也可以拖动进度条。四劫循环计为一局无胜负。</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">古力与李世石档案 ↗</a>'
+export const about='<h2>古李</h2><p>这本日历按月日收录古力与李世石的对局、相遇和彼此谈起对方的片段，也记下了李世石与 AlphaGo 的五番棋。视频以公开日期为准。韩语原文加引号，下方附中文翻译。中文原文直接呈现，转译的内容另有标注。部分标题据档案整理。</p><p>月历中，每颗棋子代表一条记录。白子代表对局，黑子代表生日及其他记录。同一系列的各局都有浅色底纹，只有连续对局的日期才相连。同一天的记录按时间先后排列。</p><p>古李对局的棋谱会自动播放。红点表示最后一手，默认速度为 0.25 倍，最高可调至 16 倍，也可以拖动进度条。四劫循环计为一局无胜负。</p><a href="https://bronze-bottom-754.notion.site/3f8d33bb5f498132965dd3814a480839" target="_blank" rel="noopener">古力与李世石档案 ↗</a>'

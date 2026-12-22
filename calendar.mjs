@@ -57,16 +57,8 @@ export function monthCells(days){
   const first=events.find(e=>e.type==='대국')||events[0]
   return {date,events,first,band:first?.type==='대국'?first.series:undefined}
  })
- let last=-1
- for(let i=0;i<cells.length;i++){
-  if(!cells[i].first)continue
-  if(last>=0&&cells[i].band&&cells[last].band===cells[i].band){
-   for(let j=last+1;j<i;j++)cells[j].band=cells[i].band
-  }
-  last=i
- }
  return cells.map((cell,i)=>({...cell,
-  left:!!cell.band&&cells[i-1]?.band===cell.band,
-  right:!!cell.band&&cells[i+1]?.band===cell.band
+  left:!!cell.band&&new Date(cell.date).getUTCDay()!==0&&cells[i-1]?.band===cell.band,
+  right:!!cell.band&&new Date(cell.date).getUTCDay()!==6&&cells[i+1]?.band===cell.band
  }))
 }
