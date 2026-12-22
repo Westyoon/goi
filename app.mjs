@@ -37,7 +37,7 @@ function rotateLater(delay=6000){
  const count=daily(events,date).length
  if(paused||view!=='day'||count<2||document.hidden)return
  rotation=setTimeout(()=>{
-  if($('dialog').open||$('.record-index[open]')||
+  if($('dialog').open||
      document.activeElement?.matches('#story a, #story button:focus-visible:not(.rotate)')||window.getSelection()?.toString()){
    rotateLater(1000);return
   }
@@ -81,20 +81,14 @@ function preview(button){
  for(const e of entries){
   const part=document.createElement('div')
   const meta=document.createElement('small')
-  meta.textContent=[fmt(e.date),e.speaker,e.medium].filter(Boolean).join(' · ')
+  meta.textContent=[fmt(e.date),e.speaker].filter(Boolean).join(' · ')
   part.append(meta)
   const excerpt=excerptOf(e)
-  if(excerpt){
-   const original=document.createElement('strong')
-   original.lang=tr('zh-Hans','ko')
-   original.textContent='“'+excerpt.replaceAll('\n',' ')+'”'
-   part.append(original)
-  }
   const phrase=document.createElement('b')
   let line=headlineOf(e)
   if(!e.speaker&&!excerpt&&!e.line&&e.match)line=e.description.split('　')[0].split(/[（(]/)[0].trim()
   else if(!e.speaker&&!excerpt&&!e.line&&e.type==='대국')line=e.description
-  phrase.textContent=line
+  phrase.textContent=e.speaker&&!line.startsWith("“")?"“"+line+"”":line
   part.append(phrase)
   tip.append(part)
  }
@@ -244,26 +238,26 @@ function story(){
  }else $('.details').textContent=e.description
  s.querySelectorAll('.pager button:not(.rotate)').forEach((b,i)=>b.onclick=()=>{idx=(idx+(i?1:-1)+a.length)%a.length;story()})
  if(a.length>1){
-  const menu=document.createElement('details')
+  const menu=document.createElement('div')
   menu.className='record-index'
-  const summary=document.createElement('summary')
-  summary.textContent=tr('이날의 기록','当日记录')+' · '+a.length
-  menu.append(summary)
+  menu.setAttribute('role','group')
+  menu.setAttribute('aria-label',tr('이날의 기록','当日记录'))
   a.forEach((item,i)=>{
    const row=document.createElement('button')
-   row.setAttribute('aria-current',String(i===idx))
-   const year=document.createElement('time')
-   year.textContent=item.date.slice(0,4)
-   row.append(year,item.monthLabel||item.title)
+   row.setAttribute('aria-pressed',String(i===idx))
+   const year=item.date.slice(0,4)
+   const label=item.match?item.match.number+tr('국','局'):
+    item.type==='대국'?tr('대국','对局'):item.speaker||item.monthLabel
+   row.textContent=year+' · '+label
+   row.setAttribute('aria-label',row.textContent+' · '+item.monthLabel)
    row.onclick=()=>{
     idx=i
     paused=true
     story()
-    $('.record-index summary').focus({preventScroll:true})
+    $('.record-index [aria-pressed=true]').focus({preventScroll:true})
    }
    menu.append(row)
   })
-  menu.ontoggle=()=>{if(!menu.open&&menu.isConnected)rotateLater()}
   s.prepend(menu)
   $('.rotate').onclick=()=>setPaused(!paused)
   setPaused(paused)
