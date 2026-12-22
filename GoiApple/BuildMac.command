@@ -13,7 +13,8 @@ for item in "$ext" "$app"; do
   codesign --force --sign - --entitlements Shared/Mac.entitlements --timestamp=none "$item"
   codesign --verify --strict --verbose "$item"
 done
-lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/GoiMac"
+lipo "$app/Contents/MacOS/GoiMac" -archs
+lipo "$app/Contents/MacOS/GoiMac" -verify_arch arm64 x86_64
 ln -s /Applications "$temp/volume/Applications"
 hdiutil create -volname 'Goi Calendar' -srcfolder "$temp/volume" -format UDZO -ov 'Output/Goi-Mac-test.dmg'
 hdiutil verify 'Output/Goi-Mac-test.dmg'
