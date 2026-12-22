@@ -57,7 +57,65 @@ function setPaused(value){
 }
 document.addEventListener('visibilitychange',()=>rotateLater())
 motion.addEventListener('change',()=>setPaused(motion.matches))
+const headlineOf=e=>cn?e.heading:e.original?e.translation:e.speaker?'“'+e.translation+'”':e.line||e.title
+const excerptOf=e=>cn?e.koLayout:e.original
+const tip=document.createElement('aside')
+tip.id='dayPreview'
+tip.setAttribute('role','tooltip')
+tip.hidden=true
+document.body.append(tip)
+let previewDay
+function hidePreview(){
+ previewDay?.removeAttribute('aria-describedby')
+ previewDay=null
+ tip.hidden=true
+}
+function preview(button){
+ if(previewDay===button)return
+ hidePreview()
+ if(!button)return
+ const entries=daily(events,button.dataset.date)
+ if(!entries.length)return
+ previewDay=button
+ tip.replaceChildren()
+ for(const e of entries){
+  const part=document.createElement('div')
+  const meta=document.createElement('small')
+  meta.textContent=[fmt(e.date),e.speaker,e.medium].filter(Boolean).join(' · ')
+  part.append(meta)
+  const excerpt=excerptOf(e)
+  if(excerpt){
+   const original=document.createElement('strong')
+   original.lang=tr('zh-Hans','ko')
+   original.textContent='“'+excerpt.replaceAll('\n',' ')+'”'
+   part.append(original)
+  }
+  const phrase=document.createElement('b')
+  let line=headlineOf(e)
+  if(!e.speaker&&!excerpt&&!e.line&&e.match)line=e.description.split('　')[0].split(/[（(]/)[0].trim()
+  else if(!e.speaker&&!excerpt&&!e.line&&e.type==='대국')line=e.description
+  phrase.textContent=line
+  part.append(phrase)
+  tip.append(part)
+ }
+ button.setAttribute('aria-describedby',tip.id)
+ tip.hidden=false
+ const box=button.getBoundingClientRect()
+ const w=tip.offsetWidth,h=tip.offsetHeight
+ tip.style.left=Math.max(10,Math.min(innerWidth-w-15,box.left+(box.width-w)/2))+'px'
+ const above=box.top-h-6,below=box.bottom+6
+ tip.style.top=Math.max(8,Math.min(innerHeight-h-8,below+h<=innerHeight-8?below:above))+'px'
+}
+const daysGrid=$('#days')
+daysGrid.onpointerover=e=>{if(e.pointerType!=='touch')preview(e.target.closest('button[data-date]'))}
+daysGrid.onpointerleave=hidePreview
+daysGrid.onfocusin=e=>{if(e.target.matches('button:focus-visible'))preview(e.target)}
+daysGrid.onfocusout=hidePreview
+window.addEventListener('scroll',hidePreview,{passive:true})
+window.addEventListener('resize',hidePreview)
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePreview()})
 function show(d,v='day',page=0){
+ hidePreview()
  clearTimeout(rotation)
  paused=motion.matches
  stopReview()
@@ -77,7 +135,7 @@ function show(d,v='day',page=0){
    const primary=first?'<small class="primary"><em>'+first.date.slice(0,4)+'</em>'+first.monthLabel+'</small>':''
    const extras=a.filter(x=>x!==first&&x.milestone).map(x=>'<small class="extra"><em>'+x.date.slice(0,4)+'</em>'+x.milestone+'</small>').join('')
    const label=primary+extras
-   return '<button aria-label="'+labelDate(d)+ ' '+details+'" title="'+details+'" style="'+(i?'':'grid-column:'+(dow+1))+'" data-date="'+d+'" class="'+(date===d?'sel ':'')+(d===today?'now ':'')+group+'"><span>'+(i+1)+'<b>'+dots+'</b></span>'+label+'</button>'
+   return '<button aria-label="'+labelDate(d)+ ' '+details+'" style="'+(i?'':'grid-column:'+(dow+1))+'" data-date="'+d+'" class="'+(date===d?'sel ':'')+(d===today?'now ':'')+group+'"><span>'+(i+1)+'<b>'+dots+'</b></span>'+label+'</button>'
   })
   $('#days').innerHTML=[...daysOfWeek].map(s=>'<span>'+s+'</span>').join('')+cells.join('')
   alignBands()
@@ -147,8 +205,8 @@ function story(){
  const label=cn?age(e):e.type==='영상 공개'?'영상 공개'+(e.years?' '+e.years+'주년':''):e.type==='직접 쓴 글'&&e.years?e.years+'년 전 쓴 글':e.label
  s.innerHTML='<div class="meta">'+fmt(e.date)+'　·　'+label+(e.milestone?'<br>'+e.milestone:'')+'</div><h1></h1><p class="details"></p><div class="links">'+sources+'</div>'+(a.length>1?'<div class="pager"><button aria-label="'+tr('이전 기록','上一条记录')+'">‹</button>'+(idx+1)+' / '+a.length+'<button aria-label="'+tr('다음 기록','下一条记录')+'">›</button><button class="rotate"></button></div>':'')
  const headline=$('h1')
- headline.textContent=cn?e.heading:e.original ? e.translation : e.speaker ? '“'+e.translation+'”' : e.line||e.title
- const excerpt=cn?e.koLayout:e.original
+ headline.textContent=headlineOf(e)
+ const excerpt=excerptOf(e)
  if(excerpt){
   const original=document.createElement('span')
   original.lang=tr('zh-Hans','ko')
