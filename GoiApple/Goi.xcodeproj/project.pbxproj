@@ -1,0 +1,668 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 56;
+objects = {
+4BDC3A6BE42CB3929687A51D = {
+isa = PBXFileReference;
+path = "App/Goi.swift";
+sourceTree = "<group>";
+lastKnownFileType = "sourcecode.swift";
+};
+CB14E166D7C555DC1B1A45D1 = {
+isa = PBXFileReference;
+path = "Widget/GoiWidget.swift";
+sourceTree = "<group>";
+lastKnownFileType = "sourcecode.swift";
+};
+EAFF87114E7BA647F7D5A9FC = {
+isa = PBXFileReference;
+path = "Shared/Diary.swift";
+sourceTree = "<group>";
+lastKnownFileType = "sourcecode.swift";
+};
+E0C46FC9C6960273B8657C66 = {
+isa = PBXFileReference;
+path = "App/Assets.xcassets";
+sourceTree = "<group>";
+lastKnownFileType = "folder.assetcatalog";
+};
+129C2410F7286174290F8C39 = {
+isa = PBXFileReference;
+path = "Widget/Info.plist";
+sourceTree = "<group>";
+lastKnownFileType = "text.plist.xml";
+};
+2E98395ABB8013A3ABE30AD7 = {
+isa = PBXFileReference;
+path = "Shared/Mac.entitlements";
+sourceTree = "<group>";
+lastKnownFileType = "text.plist.entitlements";
+};
+78198F3852AA4BAC1D9CB457 = {
+isa = PBXFileReference;
+path = "Widget/PrivacyInfo.xcprivacy";
+sourceTree = "<group>";
+lastKnownFileType = "text.xml";
+};
+6BE947A6B6A7E531C8B47395 = {
+isa = PBXFileReference;
+path = "Resources/events.json";
+sourceTree = "<group>";
+lastKnownFileType = "text.json";
+};
+3EF53C3F7873381E7664CF3E = {
+isa = PBXFileReference;
+path = "Resources/kr.otf";
+sourceTree = "<group>";
+lastKnownFileType = file;
+};
+37C9F2D0B5DCE6ABC5330EDA = {
+isa = PBXFileReference;
+path = "Resources/sc-black.ttf";
+sourceTree = "<group>";
+lastKnownFileType = file;
+};
+2AF3A8B3848C8A5414F2BF07 = {
+isa = PBXFileReference;
+path = "Resources/heavy.ttf";
+sourceTree = "<group>";
+lastKnownFileType = file;
+};
+6F1972CE384B40BE1E7BCE13 = {
+isa = PBXFileReference;
+path = "Resources/OFL.txt";
+sourceTree = "<group>";
+lastKnownFileType = text;
+};
+3468B3FC349B3CCFEA245CB9 = {
+isa = PBXFileReference;
+path = "GoiPhoneWidget.appex";
+sourceTree = "BUILT_PRODUCTS_DIR";
+explicitFileType = "wrapper.app-extension";
+includeInIndex = 0;
+};
+F940455CA78B3094F8DD7223 = {
+isa = PBXBuildFile;
+fileRef = CB14E166D7C555DC1B1A45D1;
+};
+3C19C694B8288A8FE54760D1 = {
+isa = PBXBuildFile;
+fileRef = EAFF87114E7BA647F7D5A9FC;
+};
+83B1A8D8E40795708B1234E3 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (F940455CA78B3094F8DD7223,3C19C694B8288A8FE54760D1,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+C85C07845A30050A787A68FC = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+921F9FD71220389E3BC9E0CA = {
+isa = PBXBuildFile;
+fileRef = 6BE947A6B6A7E531C8B47395;
+};
+60450300A6BF35B165B00649 = {
+isa = PBXBuildFile;
+fileRef = 3EF53C3F7873381E7664CF3E;
+};
+F75E005C0FB5C5A040ACEF1D = {
+isa = PBXBuildFile;
+fileRef = 37C9F2D0B5DCE6ABC5330EDA;
+};
+F35026064FDC03BD13DFD7C4 = {
+isa = PBXBuildFile;
+fileRef = 2AF3A8B3848C8A5414F2BF07;
+};
+4265F927AC197D8090D964AF = {
+isa = PBXBuildFile;
+fileRef = 6F1972CE384B40BE1E7BCE13;
+};
+A99E7C046FDA4477471241E3 = {
+isa = PBXBuildFile;
+fileRef = 78198F3852AA4BAC1D9CB457;
+};
+81DA4CBACD123E3BDE121F0F = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (921F9FD71220389E3BC9E0CA,60450300A6BF35B165B00649,F75E005C0FB5C5A040ACEF1D,F35026064FDC03BD13DFD7C4,4265F927AC197D8090D964AF,A99E7C046FDA4477471241E3,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+F8CD5935C76FC3413B718E14 = {
+isa = XCBuildConfiguration;
+name = Debug;
+buildSettings = {
+PRODUCT_NAME = GoiPhoneWidget;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).ios.widget";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = iphoneos;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+TARGETED_DEVICE_FAMILY = 1;
+SUPPORTS_MACCATALYST = NO;
+INFOPLIST_FILE = "Widget/Info.plist";
+APPLICATION_EXTENSION_API_ONLY = YES;
+SKIP_INSTALL = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+ONLY_ACTIVE_ARCH = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+};
+};
+CD89CB8863C5632DC9CBA4B1 = {
+isa = XCBuildConfiguration;
+name = Release;
+buildSettings = {
+PRODUCT_NAME = GoiPhoneWidget;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).ios.widget";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = iphoneos;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+TARGETED_DEVICE_FAMILY = 1;
+SUPPORTS_MACCATALYST = NO;
+INFOPLIST_FILE = "Widget/Info.plist";
+APPLICATION_EXTENSION_API_ONLY = YES;
+SKIP_INSTALL = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+6883B7EA5CA27BD6BAF801B1 = {
+isa = XCConfigurationList;
+buildConfigurations = (F8CD5935C76FC3413B718E14,CD89CB8863C5632DC9CBA4B1,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+C0DA2F3A2471F39F304F0D2A = {
+isa = PBXNativeTarget;
+name = GoiPhoneWidget;
+productName = GoiPhoneWidget;
+productReference = 3468B3FC349B3CCFEA245CB9;
+buildConfigurationList = 6883B7EA5CA27BD6BAF801B1;
+buildPhases = (83B1A8D8E40795708B1234E3,C85C07845A30050A787A68FC,81DA4CBACD123E3BDE121F0F,);
+dependencies = ();
+buildRules = ();
+productType = "com.apple.product-type.app-extension";
+};
+8BD16632E3504E23FDE72A7F = {
+isa = PBXFileReference;
+path = "GoiPhone.app";
+sourceTree = "BUILT_PRODUCTS_DIR";
+explicitFileType = "wrapper.application";
+includeInIndex = 0;
+};
+68881A2E7B76E576CDF539F4 = {
+isa = PBXBuildFile;
+fileRef = 4BDC3A6BE42CB3929687A51D;
+};
+252EDEFC65AA0E1AEAE46714 = {
+isa = PBXBuildFile;
+fileRef = EAFF87114E7BA647F7D5A9FC;
+};
+77210CAB86D4B7B47DDA6BB1 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (68881A2E7B76E576CDF539F4,252EDEFC65AA0E1AEAE46714,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+6E5C54E58608422BD3E9B9EC = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+07EC9BFAAC3ABA2EA5A6E7D2 = {
+isa = PBXBuildFile;
+fileRef = 6BE947A6B6A7E531C8B47395;
+};
+C2C11947EF191037A8AE216E = {
+isa = PBXBuildFile;
+fileRef = 3EF53C3F7873381E7664CF3E;
+};
+F9BD63FA3A2DF0515BB4DE5A = {
+isa = PBXBuildFile;
+fileRef = 37C9F2D0B5DCE6ABC5330EDA;
+};
+EB1353BE51E6CA986B794FAA = {
+isa = PBXBuildFile;
+fileRef = 2AF3A8B3848C8A5414F2BF07;
+};
+586F1B1B8E82F22E093E463B = {
+isa = PBXBuildFile;
+fileRef = 6F1972CE384B40BE1E7BCE13;
+};
+F9F4C795CE749F5CD0857141 = {
+isa = PBXBuildFile;
+fileRef = E0C46FC9C6960273B8657C66;
+};
+42168A5A6EB2F859C94D0FA4 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (07EC9BFAAC3ABA2EA5A6E7D2,C2C11947EF191037A8AE216E,F9BD63FA3A2DF0515BB4DE5A,EB1353BE51E6CA986B794FAA,586F1B1B8E82F22E093E463B,F9F4C795CE749F5CD0857141,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+8C39645B5CFC8CA2776796AB = {
+isa = PBXBuildFile;
+fileRef = 3468B3FC349B3CCFEA245CB9;
+settings = {
+ATTRIBUTES = (RemoveHeadersOnCopy,);
+};
+};
+7F535FDDD27AF55B00426295 = {
+isa = PBXCopyFilesBuildPhase;
+buildActionMask = 2147483647;
+files = (8C39645B5CFC8CA2776796AB,);
+runOnlyForDeploymentPostprocessing = 0;
+dstPath = "";
+dstSubfolderSpec = 13;
+name = "Embed App Extensions";
+};
+97DB70D7AF740E0E3FD2E1AE = {
+isa = PBXContainerItemProxy;
+containerPortal = 98F54143AB4E86B28C3AFEE0;
+proxyType = 1;
+remoteGlobalIDString = C0DA2F3A2471F39F304F0D2A;
+remoteInfo = GoiPhoneWidget;
+};
+CF04C34FFCC2BF949EA8F62A = {
+isa = PBXTargetDependency;
+target = C0DA2F3A2471F39F304F0D2A;
+targetProxy = 97DB70D7AF740E0E3FD2E1AE;
+};
+778EC0972FB8A6E6E70E8B68 = {
+isa = XCBuildConfiguration;
+name = Debug;
+buildSettings = {
+PRODUCT_NAME = GoiPhone;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).ios";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = iphoneos;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+TARGETED_DEVICE_FAMILY = 1;
+SUPPORTS_MACCATALYST = NO;
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+ONLY_ACTIVE_ARCH = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+};
+};
+7AE881E61EFE6CD4F84C1AA7 = {
+isa = XCBuildConfiguration;
+name = Release;
+buildSettings = {
+PRODUCT_NAME = GoiPhone;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).ios";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = iphoneos;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+TARGETED_DEVICE_FAMILY = 1;
+SUPPORTS_MACCATALYST = NO;
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+9E60A4C891F8CD096B06A717 = {
+isa = XCConfigurationList;
+buildConfigurations = (778EC0972FB8A6E6E70E8B68,7AE881E61EFE6CD4F84C1AA7,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+F042EBFD6F7933BC311A8558 = {
+isa = PBXNativeTarget;
+name = GoiPhone;
+productName = GoiPhone;
+productReference = 8BD16632E3504E23FDE72A7F;
+buildConfigurationList = 9E60A4C891F8CD096B06A717;
+buildPhases = (77210CAB86D4B7B47DDA6BB1,6E5C54E58608422BD3E9B9EC,42168A5A6EB2F859C94D0FA4,7F535FDDD27AF55B00426295,);
+dependencies = (CF04C34FFCC2BF949EA8F62A,);
+buildRules = ();
+productType = "com.apple.product-type.application";
+};
+63D9CB483230D465FCD7CBA5 = {
+isa = PBXFileReference;
+path = "GoiMacWidget.appex";
+sourceTree = "BUILT_PRODUCTS_DIR";
+explicitFileType = "wrapper.app-extension";
+includeInIndex = 0;
+};
+6E035F597E0CAE2F09015FDC = {
+isa = PBXBuildFile;
+fileRef = CB14E166D7C555DC1B1A45D1;
+};
+F7E091905FDE1A812FA19065 = {
+isa = PBXBuildFile;
+fileRef = EAFF87114E7BA647F7D5A9FC;
+};
+A95EC11366363F1F317E1425 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (6E035F597E0CAE2F09015FDC,F7E091905FDE1A812FA19065,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+33AF2075875D67CC617FDB46 = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+9684B81A3F1C578951F59A41 = {
+isa = PBXBuildFile;
+fileRef = 6BE947A6B6A7E531C8B47395;
+};
+5F46917A64A153BEBD18C53A = {
+isa = PBXBuildFile;
+fileRef = 3EF53C3F7873381E7664CF3E;
+};
+1EAAB2E90BD27DFBF4AC26FC = {
+isa = PBXBuildFile;
+fileRef = 37C9F2D0B5DCE6ABC5330EDA;
+};
+31846B9B6C2E098F76FC4A22 = {
+isa = PBXBuildFile;
+fileRef = 2AF3A8B3848C8A5414F2BF07;
+};
+9963DECB6FE52A34DA6A0CA3 = {
+isa = PBXBuildFile;
+fileRef = 6F1972CE384B40BE1E7BCE13;
+};
+1D3992EDD2C8F92395E8809F = {
+isa = PBXBuildFile;
+fileRef = 78198F3852AA4BAC1D9CB457;
+};
+9EB56297F7F9690A56F72238 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (9684B81A3F1C578951F59A41,5F46917A64A153BEBD18C53A,1EAAB2E90BD27DFBF4AC26FC,31846B9B6C2E098F76FC4A22,9963DECB6FE52A34DA6A0CA3,1D3992EDD2C8F92395E8809F,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+5B8B7DDC8AD2F8D0A61AE228 = {
+isa = XCBuildConfiguration;
+name = Debug;
+buildSettings = {
+PRODUCT_NAME = GoiMacWidget;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).mac.widget";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = macosx;
+SUPPORTED_PLATFORMS = macosx;
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+MACOSX_DEPLOYMENT_TARGET = "14.0";
+CODE_SIGN_ENTITLEMENTS = "Shared/Mac.entitlements";
+ENABLE_HARDENED_RUNTIME = YES;
+INFOPLIST_FILE = "Widget/Info.plist";
+APPLICATION_EXTENSION_API_ONLY = YES;
+SKIP_INSTALL = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+ONLY_ACTIVE_ARCH = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+};
+};
+A8A3A048A20412772080E712 = {
+isa = XCBuildConfiguration;
+name = Release;
+buildSettings = {
+PRODUCT_NAME = GoiMacWidget;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).mac.widget";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = macosx;
+SUPPORTED_PLATFORMS = macosx;
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+MACOSX_DEPLOYMENT_TARGET = "14.0";
+CODE_SIGN_ENTITLEMENTS = "Shared/Mac.entitlements";
+ENABLE_HARDENED_RUNTIME = YES;
+INFOPLIST_FILE = "Widget/Info.plist";
+APPLICATION_EXTENSION_API_ONLY = YES;
+SKIP_INSTALL = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+FB5557F3D01070A389E449F1 = {
+isa = XCConfigurationList;
+buildConfigurations = (5B8B7DDC8AD2F8D0A61AE228,A8A3A048A20412772080E712,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+B996C56DDBDC19A03C15A305 = {
+isa = PBXNativeTarget;
+name = GoiMacWidget;
+productName = GoiMacWidget;
+productReference = 63D9CB483230D465FCD7CBA5;
+buildConfigurationList = FB5557F3D01070A389E449F1;
+buildPhases = (A95EC11366363F1F317E1425,33AF2075875D67CC617FDB46,9EB56297F7F9690A56F72238,);
+dependencies = ();
+buildRules = ();
+productType = "com.apple.product-type.app-extension";
+};
+A7E4786A103D09B42C0C9714 = {
+isa = PBXFileReference;
+path = "GoiMac.app";
+sourceTree = "BUILT_PRODUCTS_DIR";
+explicitFileType = "wrapper.application";
+includeInIndex = 0;
+};
+9F6BEAF7FED526EC58A9BB00 = {
+isa = PBXBuildFile;
+fileRef = 4BDC3A6BE42CB3929687A51D;
+};
+105D8644AC90F004494AD879 = {
+isa = PBXBuildFile;
+fileRef = EAFF87114E7BA647F7D5A9FC;
+};
+7264AE6212949FF498DD9AF6 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (9F6BEAF7FED526EC58A9BB00,105D8644AC90F004494AD879,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+06CBD569034D8356502E648C = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+3A31D43115677963BC01F2F8 = {
+isa = PBXBuildFile;
+fileRef = 6BE947A6B6A7E531C8B47395;
+};
+C893B00E0D5F066ECDE320FB = {
+isa = PBXBuildFile;
+fileRef = 3EF53C3F7873381E7664CF3E;
+};
+36CFC7526D79E3D7477745FE = {
+isa = PBXBuildFile;
+fileRef = 37C9F2D0B5DCE6ABC5330EDA;
+};
+1B574122925C1FBB4B9A2A93 = {
+isa = PBXBuildFile;
+fileRef = 2AF3A8B3848C8A5414F2BF07;
+};
+68F0E99F3335A95D701D7FB2 = {
+isa = PBXBuildFile;
+fileRef = 6F1972CE384B40BE1E7BCE13;
+};
+C752A6AEECE95CDAD6DE8672 = {
+isa = PBXBuildFile;
+fileRef = E0C46FC9C6960273B8657C66;
+};
+745FF54751F51985A7F403D2 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (3A31D43115677963BC01F2F8,C893B00E0D5F066ECDE320FB,36CFC7526D79E3D7477745FE,1B574122925C1FBB4B9A2A93,68F0E99F3335A95D701D7FB2,C752A6AEECE95CDAD6DE8672,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+054247BDBBB3E638E6749A57 = {
+isa = PBXBuildFile;
+fileRef = 63D9CB483230D465FCD7CBA5;
+settings = {
+ATTRIBUTES = (RemoveHeadersOnCopy,);
+};
+};
+D2959E0D4A9BB89F98D0CCA5 = {
+isa = PBXCopyFilesBuildPhase;
+buildActionMask = 2147483647;
+files = (054247BDBBB3E638E6749A57,);
+runOnlyForDeploymentPostprocessing = 0;
+dstPath = "";
+dstSubfolderSpec = 13;
+name = "Embed App Extensions";
+};
+32D1C38723CB7E6DFE21CB5B = {
+isa = PBXContainerItemProxy;
+containerPortal = 98F54143AB4E86B28C3AFEE0;
+proxyType = 1;
+remoteGlobalIDString = B996C56DDBDC19A03C15A305;
+remoteInfo = GoiMacWidget;
+};
+B7213047C8C4CB5135ED847D = {
+isa = PBXTargetDependency;
+target = B996C56DDBDC19A03C15A305;
+targetProxy = 32D1C38723CB7E6DFE21CB5B;
+};
+18690DCD21714C8E78164746 = {
+isa = XCBuildConfiguration;
+name = Debug;
+buildSettings = {
+PRODUCT_NAME = GoiMac;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).mac";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = macosx;
+SUPPORTED_PLATFORMS = macosx;
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+MACOSX_DEPLOYMENT_TARGET = "14.0";
+CODE_SIGN_ENTITLEMENTS = "Shared/Mac.entitlements";
+ENABLE_HARDENED_RUNTIME = YES;
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+ONLY_ACTIVE_ARCH = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+};
+};
+AAA8E4BE6BDBF636770FB849 = {
+isa = XCBuildConfiguration;
+name = Release;
+buildSettings = {
+PRODUCT_NAME = GoiMac;
+PRODUCT_BUNDLE_IDENTIFIER = "$(GOI_BASE_ID).mac";
+INFOPLIST_KEY_CFBundleDisplayName = "古李";
+GENERATE_INFOPLIST_FILE = YES;
+SDKROOT = macosx;
+SUPPORTED_PLATFORMS = macosx;
+CODE_SIGN_STYLE = Automatic;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+MACOSX_DEPLOYMENT_TARGET = "14.0";
+CODE_SIGN_ENTITLEMENTS = "Shared/Mac.entitlements";
+ENABLE_HARDENED_RUNTIME = YES;
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+431702DC31B96942A59B6879 = {
+isa = XCConfigurationList;
+buildConfigurations = (18690DCD21714C8E78164746,AAA8E4BE6BDBF636770FB849,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+999235DB4D41450567E2A58E = {
+isa = PBXNativeTarget;
+name = GoiMac;
+productName = GoiMac;
+productReference = A7E4786A103D09B42C0C9714;
+buildConfigurationList = 431702DC31B96942A59B6879;
+buildPhases = (7264AE6212949FF498DD9AF6,06CBD569034D8356502E648C,745FF54751F51985A7F403D2,D2959E0D4A9BB89F98D0CCA5,);
+dependencies = (B7213047C8C4CB5135ED847D,);
+buildRules = ();
+productType = "com.apple.product-type.application";
+};
+FBDC4F23F93125BBEEAE800C = {
+isa = PBXGroup;
+name = Products;
+children = (3468B3FC349B3CCFEA245CB9,8BD16632E3504E23FDE72A7F,63D9CB483230D465FCD7CBA5,A7E4786A103D09B42C0C9714,);
+sourceTree = "<group>";
+};
+DC76E9F0C0006E8F919E0C51 = {
+isa = PBXGroup;
+children = (4BDC3A6BE42CB3929687A51D,CB14E166D7C555DC1B1A45D1,EAFF87114E7BA647F7D5A9FC,E0C46FC9C6960273B8657C66,129C2410F7286174290F8C39,2E98395ABB8013A3ABE30AD7,78198F3852AA4BAC1D9CB457,6BE947A6B6A7E531C8B47395,3EF53C3F7873381E7664CF3E,37C9F2D0B5DCE6ABC5330EDA,2AF3A8B3848C8A5414F2BF07,6F1972CE384B40BE1E7BCE13,FBDC4F23F93125BBEEAE800C,);
+sourceTree = "<group>";
+};
+89E1FD6268CC0F221A2BE178 = {
+isa = XCBuildConfiguration;
+name = Debug;
+buildSettings = {
+SWIFT_VERSION = "5.0";
+CLANG_ENABLE_MODULES = YES;
+GOI_BASE_ID = "io.github.westyoon.goi";
+MARKETING_VERSION = "0.1.0";
+CURRENT_PROJECT_VERSION = 1;
+CODE_SIGN_STYLE = Automatic;
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+ONLY_ACTIVE_ARCH = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+};
+};
+E6DE6C99132752C914FEF632 = {
+isa = XCBuildConfiguration;
+name = Release;
+buildSettings = {
+SWIFT_VERSION = "5.0";
+CLANG_ENABLE_MODULES = YES;
+GOI_BASE_ID = "io.github.westyoon.goi";
+MARKETING_VERSION = "0.1.0";
+CURRENT_PROJECT_VERSION = 1;
+CODE_SIGN_STYLE = Automatic;
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+862894B703A6DEDF96A9DD6C = {
+isa = XCConfigurationList;
+buildConfigurations = (89E1FD6268CC0F221A2BE178,E6DE6C99132752C914FEF632,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+98F54143AB4E86B28C3AFEE0 = {
+isa = PBXProject;
+attributes = {
+BuildIndependentTargetsInParallel = YES;
+};
+buildConfigurationList = 862894B703A6DEDF96A9DD6C;
+compatibilityVersion = "Xcode 14.0";
+developmentRegion = ko;
+knownRegions = (ko,en,Base,);
+mainGroup = DC76E9F0C0006E8F919E0C51;
+productRefGroup = FBDC4F23F93125BBEEAE800C;
+projectDirPath = "";
+projectRoot = "";
+targets = (C0DA2F3A2471F39F304F0D2A,F042EBFD6F7933BC311A8558,B996C56DDBDC19A03C15A305,999235DB4D41450567E2A58E,);
+};
+};
+rootObject = 98F54143AB4E86B28C3AFEE0;
+}

@@ -1,0 +1,31 @@
+name: Apple test builds
+on:
+  push:
+    branches: [apple-build]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    name: Build Goi ${{ matrix.device }}
+    runs-on: macos-15
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [Mac, Phone]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check toolchain
+        run: xcodebuild -version
+      - name: Build and package
+        working-directory: GoiApple
+        run: bash Build${{ matrix.device }}.command
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Goi-${{ matrix.device }}-test
+          path: GoiApple/Output/*
+          if-no-files-found: error
+          retention-days: 14

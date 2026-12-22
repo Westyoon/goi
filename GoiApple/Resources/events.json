@@ -1,0 +1,1839 @@
+[
+  {
+    "date": "2013-01-01",
+    "type": "사건",
+    "title": "새해 첫날, 서울에서 충칭 결혼식으로",
+    "description": "이세돌이 약속대로 서울에서 충칭으로 날아가 구리의 결혼식에 참석하고 무대에서 축하했다.",
+    "priority": 95,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "line": "축하주 한 잔 얻어 마시러, 충칭까지",
+    "monthLabel": "구리 결혼식"
+  },
+  {
+    "date": "2024-01-16",
+    "type": "영상 공개",
+    "title": "나 아직 기억해?",
+    "description": "충칭바둑협회 브이로그에 구리가 자신을 기억하느냐고 묻는 장면이 실렸다.",
+    "priority": 35,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "speaker": "구리",
+    "medium": "충칭바둑협회 브이로그 자막",
+    "translation": "나 아직 기억해?",
+    "original": "还记得我？",
+    "monthLabel": "나 아직 기억해?"
+  },
+  {
+    "date": "2014-01-26",
+    "type": "대국",
+    "title": "베이징, 열 판의 첫 수",
+    "description": "37국 · 이세돌 승 (구리 17승 · 이세돌 19승 · 1무)　10번기 1국 · 베이징. 국후 공개해설.",
+    "priority": 85,
+    "links": [
+      "https://gulee100.github.io/post/rfT1F-1aY/",
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "열 판을 기약한 첫 수",
+    "original": "小李更胜我一筹",
+    "translation": "샤오리가 나보다 한 수 위였다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "match": {
+      "number": 37,
+      "score": [
+        17,
+        19,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 251,
+      "sequence": "pddpqpdcfqdnlqeqfpipcickceoplogoqnjqendmemgmdocoeodlflfrhqimcpcqbpbobqcrbrbseresgrfsfjhjklqqrqlnmnlmmodijngpgqglgkhkfirrinhnhpjmhokokmkniokpillppqnqqrjljkhmkkiiikhlmknlnkolmlmmonnnokplpkqlhhjhqkrljflhlfnhphmfleigkikhmgghgihigghgfhheedhcecngmhmilgoilindmdpiqiqhrjncmcriqjneofpfqgkcidhdjbebfbgbdbjcnbobmbpcicibkbjakafceafdfeffeegfifhfdhialciejdjekdgaqdqcrdpgrhoebjbklroomqmprbrcscqbdjorepdqjrprqsirkriqisqfrfpnpopmjggebmblgsdrcjelfmekfkegeffgdgrornsnsmsoqormnroqspslrpsmghihsrohqhbnnsajaiaksboaejradkmeap",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-01-26_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "10번기 1국"
+  },
+  {
+    "date": "1983-02-03",
+    "type": "생일",
+    "title": "구리 생일",
+    "monthLabel": "구리 생일",
+    "description": "1983년 2월 3일 출생",
+    "priority": 50,
+    "links": []
+  },
+  {
+    "date": "2009-02-19",
+    "type": "대국",
+    "title": "농심신라면배 13국",
+    "description": "15국 · 이세돌 승 (구리 7승 · 이세돌 8승 · 0무)　농심신라면배 13국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 15,
+      "score": [
+        7,
+        8,
+        0
+      ],
+      "black": "구리",
+      "moves": 294,
+      "sequence": "pdddqpdpoqqjfccfqhqmjdqfplofndpiqerfqlfqjpoonllolqjoipqopppollphrjrirkrhjmnqnroppqrprqrnspiohohninkpkqhpgohqjqmmmlhmfnglflfkelklkmlmmompkoknjnolokomnmmnlpkkmjpkkjjjkijikoojnkpmjhihnonnlnonjkcpekigikkhfedbkehchdkcrormjcjbibocodlbmchbicldlhiakggdgcheidmegblfpcrdrerbpfogqgrgqbseobgefdhadecekffgccdcmfnegfhfggkdjeghfffhhggjlemdgadgcbjacddabebfadeeefdfhjhiiihhifdjejdiafcababbabaaqkpjbabcbdaaeqfpbafoegehgnaaoenfbaclacdmahbgagmbbjbkcjdkennbncbhaidnrcscqdqckbkarcemfmqceoeprchkijqcdocorcnjmiqcakckrcmklkqcalbmrcljjlqcamrcparaqabnirhrhsgsisgqpgmgnhnaoanimhohcichanaosnsmsonpmqlomoiqjreifjgkjgeb",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-02-19_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "농심신라면배 13국"
+  },
+  {
+    "date": "2009-02-23",
+    "type": "대국",
+    "title": "백담사 LG배 결승 1국",
+    "description": "16국 · 구리 승 (구리 8승 · 이세돌 8승 · 0무)　백담사 LG배 결승 1국. 이세돌은 대국 당일 새벽에 도착했다.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/",
+      "https://bronze-bottom-754.notion.site/2009-3f8d33bb5f4981d88000e14bb7d92587",
+      "https://bronze-bottom-754.notion.site/3f8d33bb5f4981efb0a4fa1a5afcc070"
+    ],
+    "match": {
+      "number": 16,
+      "score": [
+        8,
+        8,
+        0
+      ],
+      "black": "구리",
+      "moves": 163,
+      "sequence": "pddpqpdcoqqjdeceddcdeccfqgqmdbccjdgegcpcqcocqbnepelckbkfcnckcqcpdqepbpbobqcofqgogqiojfjgifkekdldigggmfkgihgikimhmenfmgnglhlgmdmimcjijjligjkjfihiiihjjhkhkkjifhhgkiljendmdnbmgnhdbnanfohclehngmgkekfjcmclcjbjblamcibkdkbihmimiljmjlkmlkphfbfdhbibmmkpqhpgpfjenkpimqmpnpmopmplomdllqflhpipjqnooomllmfphogphqhagagbndqnqonlolnmmknninjnpk",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-02-23_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "백담사 결승 1국",
+    "series": "2009백담사 결승"
+  },
+  {
+    "date": "2014-02-23",
+    "type": "대국",
+    "title": "10번기 2국 · 핑후",
+    "description": "38국 · 이세돌 승 (구리 17승 · 이세돌 20승 · 1무)　10번기 2국 · 핑후. 이세돌 2–0.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 38,
+      "score": [
+        17,
+        20,
+        1
+      ],
+      "black": "구리",
+      "moves": 287,
+      "sequence": "pdddqpopeqqqcpcjrqpqqmqfqhqcqdpcodrdrercqenclqrrrpmpjpmqclejeldqdpfccfcedfchgfgdehgjghijglerdrfqephpjnhmhngnhodscrgogmipjojqkqjrfjfifkeigifhfgegefbfbgbecgbhiegrljllnkjlimkikjlimjjjjhjimmmininhohngoghihhihighgiioinjihggjgiiofpfihedeciipgphihdecdiimlhjnlolomplmeagdhbkdglohkgkperfmcjchckrkhjfihocobjhknlnihfpgpnmifsrnrhfigkghipbnbiijhhejecsjsesfriconnomonnooikjkqrlpkpqnpmnpkolspnenhrhsbjdmdnemdkdjbicieofncmprrsilhloekekfjdibjbhbjflfsdqbndmdlbahckfeffioqgpfeejedcccdbcbkdhdidlmmnjminlcjaiafdkmaffmekaepsosqspoqogekcnelrmrmambrgnalascseaiajkshmkkfsjfokgsdsppleikhimklkfofldlld",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-02-23_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "10번기 2국"
+  },
+  {
+    "date": "2009-02-25",
+    "type": "대국",
+    "title": "백담사 결승 2국",
+    "description": "17국 · 구리 승 (구리 9승 · 이세돌 8승 · 0무)　백담사 LG배 결승 2국. 구리 2–0 우승. 짧은 복기 후 두 사람은 별 대화 없이 헤어졌다.",
+    "priority": 85,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "백담사 결승 2국",
+    "match": {
+      "number": 17,
+      "score": [
+        9,
+        8,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 172,
+      "sequence": "pdddqpdpoqqfqindpfqcpcpgqeofpergogphnfrerdpioerpqqqkjcqopoqnfcnbobkeldcffqcnfedbpnpmompljpmeleocqboapblfkfmfkglhkhlikiljjklldgcgdhgdfdefggmodfchdilqrqdrnhmhlolnkompkmonoonnenfpcmcicododnbnbobmclcpdeceblsdscsemcncrcbpgogphofbgbebnjkjpjojokoininkmknlmjklmllmnmjjpkqjolrlkrknhpiknomnjmjlimlrnrjeiijrkqkshrjnlbicidjiihkpedjhjgibhddcrornspgchchbgaif",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-02-25_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "백담사 결승 2국",
+    "series": "2009백담사 결승"
+  },
+  {
+    "date": "1983-03-02",
+    "type": "생일",
+    "title": "이세돌 생일",
+    "monthLabel": "이세돌 생일",
+    "description": "1983년 3월 2일 출생",
+    "priority": 50,
+    "links": []
+  },
+  {
+    "date": "2020-03-02",
+    "type": "직접 쓴 글",
+    "title": "구리의 웨이보 첫마디는 이세돌 생일 축하",
+    "description": "구리의 웨이보 첫마디는 이세돌 생일 축하",
+    "priority": 45,
+    "links": [
+      "https://gulee100.github.io/post/dGunQpQyA/"
+    ],
+    "original": "首先要祝赛豆生日快乐",
+    "translation": "우선 세돌이의 생일을 축하해",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "생일 축하"
+  },
+  {
+    "date": "2016-03-09",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 1국",
+    "monthLabel": "구글 딥마인드 챌린지 1국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "이세돌과 알파고의 첫 대국. 알파고가 승리했다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-10",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 2국",
+    "monthLabel": "구글 딥마인드 챌린지 2국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "알파고가 2국에서 승리해 두 판을 앞섰다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-12",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 3국",
+    "monthLabel": "구글 딥마인드 챌린지 3국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "알파고가 3연승으로 5번기 승부를 결정지었다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-13",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 4국",
+    "monthLabel": "구글 딥마인드 챌린지 4국 · 신의 한 수",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "구글 딥마인드 챌린지 4국 · 이세돌이 백 78수로 흐름을 바꾸고 180수 만에 불계승을 거뒀다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20160313.99002180355"
+    ],
+    "line": "신의 한 수",
+    "shortTitle": "신의 한 수"
+  },
+  {
+    "date": "2016-03-15",
+    "type": "대국",
+    "title": "구글 딥마인드 챌린지 5국",
+    "monthLabel": "구글 딥마인드 챌린지 5국",
+    "series": "2016 구글 딥마인드 챌린지",
+    "description": "알파고가 마지막 판을 이겼다. 이세돌은 1승 4패로 5번기를 마쳤다.",
+    "priority": 50,
+    "links": [
+      "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/"
+    ]
+  },
+  {
+    "date": "2016-03-15",
+    "type": "사건",
+    "title": "고생한 샤오리에게",
+    "description": "알파고전 종료. 이세돌이 구리와의 10번기와 이번 승부를 비교했다. 구리는 웨이보로 이세돌을 격려했다.",
+    "priority": 65,
+    "links": [
+      "https://gulee100.github.io/post/0M42YIb5R/",
+      "https://bronze-bottom-754.notion.site/2016-3f8d33bb5f49815b81edd529bb2f0af8"
+    ],
+    "line": "샤오리, 고생 많았어",
+    "original": "小李受累了，无论如何你都是我们围棋界的骄傲！",
+    "translation": "샤오리, 고생 많았어. 어떤 결과든 넌 우리 바둑계의 자랑이야",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "샤오리에게"
+  },
+  {
+    "date": "2016-03-16",
+    "type": "직접 쓴 글",
+    "title": "미안하다는 이세돌에게 구리가 보낸 답",
+    "description": "이세돌이 자신에게 미안하다고 하자 구리가 웨이보에 답을 남겼다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/vGSl9c_ve/",
+      "https://bronze-bottom-754.notion.site/2016-3f8d33bb5f49815b81edd529bb2f0af8"
+    ],
+    "line": "미안하다는 말에 부친 답장",
+    "original": "你永远是我们围棋界真正的英雄",
+    "translation": "너는 영원히 우리 바둑계의 진정한 영웅이야",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "구리의 답장"
+  },
+  {
+    "date": "2014-03-17",
+    "type": "사건",
+    "title": "구리가 뽑은 이세돌의 사진",
+    "description": "바이링배 개막식에서 구리가 이세돌의 사진을 골랐다. 이세돌 차례 전에 다카오 신지가 구리의 사진을 뽑았다.",
+    "priority": 65,
+    "links": [
+      "https://bronze-bottom-754.notion.site/3f8d33bb5f4981efb0a4fa1a5afcc070"
+    ],
+    "line": "그 많은 사진 중에, 이세돌",
+    "monthLabel": "바이링배 추첨"
+  },
+  {
+    "date": "2016-03-17",
+    "type": "직접 쓴 글",
+    "title": "구리가 말한 이세돌의 목소리",
+    "description": "구리가 이세돌의 목소리에 관해 웨이보에 썼다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/K7hdQXKJs/",
+      "https://bronze-bottom-754.notion.site/3f8d33bb5f4981efb0a4fa1a5afcc070"
+    ],
+    "original": "就是这样才特别呀",
+    "translation": "바로 그래서 특별한 거야",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "이세돌의 목소리"
+  },
+  {
+    "date": "2013-03-20",
+    "type": "대국",
+    "title": "천신약업배 정상대결",
+    "description": "35국 · 이세돌 승 (구리 17승 · 이세돌 17승 · 1무)　천신약업배 정상대결",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 35,
+      "score": [
+        17,
+        17,
+        1
+      ],
+      "black": "구리",
+      "moves": 236,
+      "sequence": "pdddqpopeqqqcpckcfcedffdcicocmdodpeobmbogqcjemekelfpfqhpbigkglhkhngpiqdldmipjqhlhmjpjmkplrbjklggnpnomomplpnqlohqhrirjrbqbpapfndrerjnkojoimlmknkqlqkrisksgskmmnllnnkkfkfjflejbronnlommlpknjjlanbepioipoooojpjqiaocqohmhqgjjkjqlrknirijhkhkgjijghhrqqrroqnpnrrnrmrlsqmorpphckdhegdhdgbgfffhgghgcfcfbebncngmfneplolnfoerlqkofpeqdocobpfrhqjsirjmendogpgmdpcqcpbodnbmcqbrbrargrfreqhqaparcmblbsfqeqfsdsbnhphmaoalanahbfaiikiihgehfsemqpqfgfhhalhlgmknkmjakbkegeheffedhaigafbhigihjgjcldkmijk",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2013-03-20_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "천신약업배"
+  },
+  {
+    "date": "2014-03-23",
+    "type": "대국",
+    "title": "초상부동산배 한중대항전 2라운드",
+    "description": "39국 · 구리 승 (구리 18승 · 이세돌 20승 · 1무)　초상부동산배 한중대항전 2라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 39,
+      "score": [
+        18,
+        20,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 162,
+      "sequence": "pddpqpdcfqdnciopmqqqqmckcepprporjprqqfcgedecfdgcdhipjogpomgdkdcdbeefdfcqiqgqegpgpfogrhpjnjmgndmimjliljkiicbdmekjkkjkjlikhbfffgdecfgfgghfadbbbjbkakalajbmgbfbhrgrhnkqlqkpkrkllkjmiljqjrhqirioinimgohlfpfrhpfofneoknachgllmlpnqnmmnlqkonqcobjfaejdjcgmgnpopmnorjkeleldkcrkoiqhqipiohrgqgphngnfnhofmfrisiqjrirfreqepeserdsgrlsklgokojnk",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-03-23_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "초상부동산배 2R"
+  },
+  {
+    "date": "2010-03-26",
+    "type": "사건",
+    "title": "구리의 디딤돌을 자처한 이세돌",
+    "description": "춘란배 개막식에서 이세돌이 자신을 구리의 디딤돌에 비유했다.",
+    "priority": 65,
+    "links": [
+      "https://cyberoro.com/news/N_news_view.oro?agree=1&blockNo=1&div_no=A1&num=513729&pageNo_cmt=1",
+      "https://bronze-bottom-754.notion.site/2009-3f8d33bb5f4981d88000e14bb7d92587"
+    ],
+    "line": "나는 구리의 디딤돌",
+    "speaker": "이세돌",
+    "medium": "춘란배 개막식 · 사이버오로",
+    "translation": "내가 있을 때 나는 구리의 디딤돌이었다. 구리는 나를 밟고 성장했다.",
+    "monthLabel": "춘란배 개막식"
+  },
+  {
+    "date": "2014-03-28",
+    "type": "대국",
+    "title": "춘란배 16강",
+    "description": "40국 · 구리 승 (구리 19승 · 이세돌 20승 · 1무)　춘란배 16강",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 40,
+      "score": [
+        19,
+        20,
+        1
+      ],
+      "black": "구리",
+      "moves": 297,
+      "sequence": "pddpppddfccffqdnpjnclcqcqdpcodndocobpbqbnbpambnercrbpgnqpqjpmpnpmqmrkqorkpnopnnmjoqrprpsrqknplqqqprrrpkoipjnioinlengnjoipilhidgpgqfphpeqckcibnbpeoepljohrephqhqgrgojoknkmknllmonjipmqmqnomolpkpmpokjmnqiomrhlnqfekpmqlrnrklrkrrjrmslrogrhrfrhqkkmlecebdbfbfdgdgeccdcfeeeedsksnfdffhdedsrlsfdgciehchejdeffgeihgdldkfjelgldmigjgihifcmclcndidhbibmchdjbgcgbhbfgkhkjfajcjakdimsoqcigmhldinimjciaiagalhhdilomocinaoadigghfcifhgjdimclbcifmbldildkdcihnjhjlhmgoklkmjmlpimkikhlilfijikdikemdmeldkfjecierdrdighgfcigsesdibkdgcidacaeacbejfidienkglgahafdfdeehfobdcdfkhjiiemflfnmignhomhhigilljkegbchsfsrlqjsmsjqobjqkjjlk",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-03-28_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "춘란배 16강"
+  },
+  {
+    "date": "2014-03-30",
+    "type": "대국",
+    "title": "10번기 3국 · 청두",
+    "description": "41국 · 구리 승 (구리 20승 · 이세돌 20승 · 1무)　10번기 3국 · 청두. 이세돌 기준 2–1.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 41,
+      "score": [
+        20,
+        20,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 222,
+      "sequence": "pdddpqdpqkncpfjdcffccnfqdjmqpojpkdjejckemdkckblcmclbmbldlajbmeqmplqpqqrompppopooonnopnoqnprqornqlqlpmolrrrsrkqnrprkrnsmrqsrkrlqlrmqjpkriqorprgpcqdqcrdnbrbmfkaicnfngmglfofchsqsprsniehcjckdkekdlejbkcibjoielcpcqbqbpcobrdqcrlojqflfmemclfpglfkfnepdoiohpjokoknkpeneqgohohngmimgkbieofodrdndqbmblgjhjipgniqirhqgplmrnqnsnospiqhohojbhaidggiihhhhgiihighigkililhljmhkhjhkgnhikfidffgdidhcekkkjjjjiboaqkircscjiajaheiankiijhrhsfemlmknkgsisgdgcnllkmmokolnjpjll",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-03-30_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "10번기 3국"
+  },
+  {
+    "date": "2010-04-14",
+    "type": "대국",
+    "title": "후지쯔배 8강",
+    "description": "20국 · 이세돌 승 (구리 9승 · 이세돌 11승 · 0무)　후지쯔배 8강",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 20,
+      "score": [
+        9,
+        11,
+        0
+      ],
+      "black": "구리",
+      "moves": 264,
+      "sequence": "pdddqpdpfqcnkqqjqgqmpkqkpnqnqolplqnppmmqkplokolnoqoppporprknjnjminimhnhmgneqfpfldmcmdldncfcheffdfmceglfkdibfklkmgkfjgjfigifhllijgmnqriqirhoiphlrkrohnnpgpfogqhmmojpimonmonmnnompnjplolqlommkkjmjninkokminhofmgpekhjkikmhngjjqeqfrfodpcocpbqdpfoeobnbncmcndmdjiiiihkklghhnenfmemflelfmbkenaldnbkgjgkflhhgifigjhjfiejdhipqqrlighggfggfrnegidichcjcffgedgcgfcfeehdfcqbkckcjbjcldkbidqcpbqemdjciendheiegblajdgeperegkihkdgrmroegkbhbdgqfreeggbhdeeeddgdrcregmrhldgfrdsegebdbdgpsqsegdcccdgqqrqegcbecdgoqosegibgcdgrrsregnlmldgesfseghadeeljbhcfbjarj",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2010-04-14_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "후지쯔배 8강"
+  },
+  {
+    "date": "2011-04-23",
+    "type": "대국",
+    "title": "BC카드배 결승 1국",
+    "description": "23국 · 구리 승 (구리 12승 · 이세돌 11승 · 0무)　BC카드배 결승 1국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 23,
+      "score": [
+        12,
+        11,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 170,
+      "sequence": "pdddpqdpfqdnjppnqopjpoqfnccjplofnkqcqdrdrercqerfsfpcodrhobpbjdnendgcnilekcjfngoghdhqhpipioiqjqgphogqjoqlqmqkrmibnfoemenhmhmfohmdmchfgdfcfdedffdffhjidqcqepeocpdocrbqerbrbsbpfpgoqhqiphrgrjsdrisesljlldmehlicidlblcgifigkdiciccebchdhdgegehfgefggdeeecffecdgfdfgeigifklkkkmlkmldkgrjrkrgnekelflejfkfjglimdjdljjhkilikjkjmiihmlgkfijghkgbiahbhbgaidbaf",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-23_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "BC카드배 결승 1국",
+    "series": "2011BC카드배 결승"
+  },
+  {
+    "date": "2011-04-24",
+    "type": "대국",
+    "title": "BC카드배 결승 2국",
+    "description": "24국 · 이세돌 승 (구리 12승 · 이세돌 12승 · 0무)　BC카드배 결승 2국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 24,
+      "score": [
+        12,
+        12,
+        0
+      ],
+      "black": "구리",
+      "moves": 184,
+      "sequence": "pddpqpddfqcnlqqjqgqmpkqkpnqnqompmqopnpoooqpqppnonqolomnmponlnnmnplpmonmoqqlmfcdfjddioknkpiqioirgrfrhlilckckekdmelelfldngmjmdkfkgjflgjgjhkhpcocodqcpbobqdpeqbmbrdogpfoeofqephnflhnhkimgmfqhnesgshpgsfkjjjkkjkklmiljjnjlhniijihmgnmhhkhlgkfmnjniflgmgpdmgqcmdnfjgielfidqenciemdjekdlejdkcjbjckdheibkchclbicjbhbmcqepcrgrhrergsfsfrcpbpgrhsrercjoinhqfrfofngriqhpfrknkpjpkodobojqip",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-24_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "BC카드배 결승 2국",
+    "series": "2011BC카드배 결승"
+  },
+  {
+    "date": "2011-04-26",
+    "type": "대국",
+    "title": "BC카드배 결승 3국",
+    "description": "25국 · 이세돌 승 (구리 12승 · 이세돌 13승 · 0무)　BC카드배 결승 3국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 25,
+      "score": [
+        12,
+        13,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 261,
+      "sequence": "qdppdcdpcnfpcjdeceddcdecdfccdbbcebfceffebbcfbfcgbdbgacdiffdjgeckhccpocjppjqngjninqoqnpokjrkqpoqoqqnrojnjnkolmkphpmpnomqkpkplqlnlrkqmqjnmonooljllnhndodnemhoepencobpfofognfqepdngmfmglflgkflhqfqgpgjhippfrekrinjojjmirmigiegggnhpeoepjnrnioiqlnnnrggfhfhgfddmjqircidkdhdgfheheichfgiikkgimlmodnfifojejfifhejdkckdmdlcmcichbgdeehdgcrhpgqiqhidfeqgrisirjpfsmhkbobpghhiapaqlolpaobqblbkclsgrfemgliljlhmgmgohogpfnimikhlhnjmkmgkfkhjknaebedlflmbldmmlmcmbmalkijgamkgpgafedpfnbakkpjskobnancobnjqsnsofjejmnnosjijjkmjlkshsfqhoiohhhagadpgjiihkl",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-26_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "BC카드배 결승 3국",
+    "series": "2011BC카드배 결승"
+  },
+  {
+    "date": "2011-04-27",
+    "type": "대국",
+    "title": "BC카드배 결승 4국",
+    "description": "26국 · 구리 승 (구리 13승 · 이세돌 13승 · 0무)　BC카드배 결승 4국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 26,
+      "score": [
+        13,
+        13,
+        0
+      ],
+      "black": "구리",
+      "moves": 273,
+      "sequence": "pddpqpddfqcnlqqjqgqmpnropmqopoqlrpmplpppoppqqrprqqnqnpmqmolrkrnrmskqkpjrjqkskqnooopslsrrrsqssrssdospcocpbpeodnbqboeqfpfrgrerbrgqhraqcrcqepargpnnnmmnlommplnlpjnjqkrkpkrjpikknhjccffddincpcnflhikmenemknkmcmdldndlblenbkdlcohoinimgngmhmfogkijgpeqeobocpbqbqdqcphqhpfpgqfrdrfjikhkgjhihliigkfjekelgeihjdjdhehjjkmejfjekfkdkflegdmenghfifhgihigjhhijdgcjefjkjlilimhliihmomhdhcidgcgffgfecgbgbfbejfifjdicibhbjbeedeedecffceafchdcccdbfccbbcbbabgbfbadacbdcdbhcidjbibjahajaihgagggdfegbfinjmfsdrmrreriqdsdserckalanambiehejnjonsjsrglnlmsjqnkjljgdhaslrlsksmsiapaoescs",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-27_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "BC카드배 결승 4국",
+    "series": "2011BC카드배 결승"
+  },
+  {
+    "date": "2014-04-27",
+    "type": "대국",
+    "title": "10번기 4국 · 신안 증도",
+    "description": "42국 · 구리 승 (구리 21승 · 이세돌 20승 · 1무)　10번기 4국 · 신안 증도. 2–2 동점.",
+    "priority": 110,
+    "links": [],
+    "match": {
+      "number": 42,
+      "score": [
+        21,
+        20,
+        1
+      ],
+      "black": "구리",
+      "moves": 179,
+      "sequence": "pddpqpdcfqcnlqpmpjpppqoqpoopqqoopnonomrnqmplqlolqknmipceicncocndpfkcfcgddbcbddccgcidfdhdhcjdffdffhqcpcdhihejlgngldnbnemenflenkqeqdmfqfmglmlokolpkpmqlreqfpemerdrfrfldncokblbjbnapapgqgphqhpiqiebifgeefhgehdihhggghlnknmmlillkmmrfkgkfjekglgmhlenhmorprkfgnkkigjjoigjfiikfmelmjmkogkhlhkgkijifblskrdegfhfhbksjsmsjrpsqsosqnnhohoeofesfsdsepdqieodpejelalcheedeceefedaeo",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-04-27_Gu-Li__Lee-Sedol.sgf"
+    },
+    "speaker": "구리",
+    "translation": "평소 너의 바둑이 파도가 치듯 변화무쌍한데 이래서인가?",
+    "medium": "『이세돌, 인생의 수읽기』",
+    "monthLabel": "10번기 4국"
+  },
+  {
+    "date": "2016-04-27",
+    "type": "직접 쓴 글",
+    "title": "팬 영상을 보고 눈시울이 붉어진 구리",
+    "description": "구리가 팬 영상을 인용해 울컥한 마음을 전했다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/ymVjDWpSx/",
+      "https://bronze-bottom-754.notion.site/2016-3f8d33bb5f49815b81edd529bb2f0af8"
+    ],
+    "line": "눈시울이 젖을 뻔했다",
+    "original": "眼眶近乎湿润，然我仿佛已经明白了什么",
+    "translation": "눈시울이 젖을 뻔했다. 그런데 무언가 알 것 같았다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "팬 영상 답글"
+  },
+  {
+    "date": "2011-04-28",
+    "type": "대국",
+    "title": "BC카드배 결승 5국",
+    "description": "27국 · 이세돌 승 (구리 13승 · 이세돌 14승 · 0무)　BC카드배 결승 5국. 이세돌 3–2 우승.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 27,
+      "score": [
+        13,
+        14,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 207,
+      "sequence": "pdddpqdpqkjpncfccnfqbpmqnpmpnqnomooomnmrqpplpknlokqoroppqnporqoqprorqdmjosnsnmpnolqmrnommkrmljkdbebdcecdcimdndmcgdgcidjfhgdfmfmelfnekenboblbnamambrrlajdjeicpslkkjnfiekbngogofrjrksprsqiqgqfohpgphpfqhoerpcqcgdmcmdlcldkckmlnkkljlkmjmknkkllgodngqfpiodihjchbibhdhdgehbgrfrergqerdsdscserbbqdjfgeiglfnfkjokojqkpfrgphqerhmhlikgfhchbhdibahimilgmhnagaidecoghhihpgnipdojnincpbohhihlehfodocnhmgmhlhkflglikhigjheoenapaoaqgifdgg",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-04-28_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "BC카드배 결승 5국",
+    "series": "2011BC카드배 결승"
+  },
+  {
+    "date": "2005-05-03",
+    "type": "대국",
+    "title": "CSK배 3라운드",
+    "description": "5국 · 이세돌 승 (구리 2승 · 이세돌 3승 · 0무)　CSK배 3라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 5,
+      "score": [
+        2,
+        3,
+        0
+      ],
+      "black": "구리",
+      "moves": 246,
+      "sequence": "pddpppddpjncpfpbjphqcfchefcebffddinqoqnppndhcieibhejlpqqorqopoqnqprprqrrqmiokmegdecdbjffcmjdqcldhcjchghelgkkikjlhmilhlhkepeofoeqfpfqdocpijgkihjnhnhihjkngjenfnlmfgemiphpfkcngfekeldlfldmfebgfcedebahcbbigdlolqmonrdbdcgbhbqbmkjrkrjqkakbndmdnfccdabbbaecfbdbcagedfiajbibicjaieidhdhahfsqrmrcrdsbllmmkljmjknknjokmlnlmipkqkmfnelfmgkgkhpcqdsdreafbesnrnropmomprqrkpsesfscrffhiqirkfkejfaeadagbdfmhoplqlgmglghdgehmeleonnngcgafalajsojoihrsmisksiijiodoeockolngpgngogqggsoqsrspsmqmrkqcggifjjehhjolrmpopnofioo",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-05-03_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "CSK배 3R"
+  },
+  {
+    "date": "2006-05-03",
+    "type": "대국",
+    "title": "CSK배 3라운드",
+    "description": "9국 · 구리 승 (구리 5승 · 이세돌 4승 · 0무)　CSK배 3라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 9,
+      "score": [
+        5,
+        4,
+        0
+      ],
+      "black": "구리",
+      "moves": 153,
+      "sequence": "qddcppdpcecicnclgcedjdcdpjocmcohodqhpcrjdhdifhfigieifegheehhcqcpdqepbpbobqcofqgoqkndncoeobgqfrnjqniefdbekfjgkgidjfifecjeddcckekdjckhlhjhlilgmglflemfmenfoininhljogphkikjjingiihimhpfikjkjlijjjkkklilhjmkimhlgnhmhohnfogpfpfnenfmbndneonqnlmlmmnmnpomoqqmrmqlrlpnqorkdmfgicmomplplonokplqlnkqolpkllmjplpmoknnojhkqj",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2006-05-03_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "CSK배 3R"
+  },
+  {
+    "date": "2011-05-17",
+    "type": "대국",
+    "title": "보사이컵 초청전 2국 · 충칭",
+    "description": "28국 · 구리 승 (구리 14승 · 이세돌 14승 · 0무)　보사이컵 초청전 2국 · 충칭",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 28,
+      "score": [
+        14,
+        14,
+        0
+      ],
+      "black": "구리",
+      "moves": 241,
+      "sequence": "pddpppddpjnclcnqpnjpocndpfjckdjdkeifkhqcpcihccdccdcebecfbfcgdbebcbfcjgigkjqhqfqjqkpirjriqiqdoeqjjeieqikclbqjidicqildnbqjhdhcqirfrgreqjjlcncpemendneodlfmflgmpbqblqlpkpkokqjqmplomqpqjoopiohpknlnlmmnookmnpoqrpqpqoponnmmqqjrkrmjglhmjsisiphrhqksgqgrlsfqjsgpboqrrqlikilgkgnmlhmhnimimgnherfrngogofekelmrnrnsorcjbqbpapcqbrblckbkdjcmclbmdmdieiejdkdhficrbsprmsomppghbgbhoiohphbncocsahagafbilkmkllplmloknkosnrpmnlrrsrnomoqnpornrorlsnqlsqanaosofhfggikbeghhehefrsdghikalaqsspsmskqaqenfjnnjojmfjm",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2011-05-17_Gu-Li__Lee-Sedol.sgf"
+    },
+    "speaker": "이세돌",
+    "translation": "바둑에서 졌다고 삶까지 그만둘 수는 없잖아요? 그래도 삶은 계속되는 거죠.",
+    "monthLabel": "충칭 보사이컵 2국"
+  },
+  {
+    "date": "2014-05-25",
+    "type": "대국",
+    "title": "10번기 5국 · 샹그릴라",
+    "description": "43국 · 이세돌 승 (구리 21승 · 이세돌 21승 · 1무)　10번기 5국 · 샹그릴라. 3–2.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 43,
+      "score": [
+        21,
+        21,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 223,
+      "sequence": "pdddpqdpqkfqncfccjclcfmppojpejreqdqhohpjpkqjojrkrlrjqmqfhcofbdccmfdfdgefjdcecndndoeococpbpbqepbofpeqgqendqcqdrgpfogrhqfrhoiqbnapblgofngnfmgmflglfkopppcghphrinilkojmlnlmkmklknmnmollnnmmnplploiokpkqlqmqlrkrmrjnnorcrdsdqbkekdgbhbbhbianammcmdcmaondbpldmebojklcnblebpifaqodocnfjlnjoirblgpbjejfkfkbngmbqepegcfbgfmhlfjilhpcihiijohnimhhfghegejhkjegfhgdneoeogpffdhdfeksahcididhcharapciecebchlikicieddcchkhmgcihfiechjjkkcijqjrchslsmciehokbgolmkmjnklkljnlmi",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-05-25_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "10번기 5국"
+  },
+  {
+    "date": "2016-05-30",
+    "type": "대국",
+    "title": "이세돌의 연승을 멈춘 구리",
+    "description": "49국 · 구리 승 (구리 24승 · 이세돌 24승 · 1무)　청주 LG배 32강. 구리가 알파고전 이후 이세돌의 연승을 끊었다. 구리의 대진 관련 웨이보도 같은 날.",
+    "priority": 85,
+    "links": [
+      "https://gulee100.github.io/post/HVC-3tKpa/",
+      "https://leesedol-vs-guli.com/"
+    ],
+    "original": "人机大战后一直期待与李九段对局，今天终于实现。",
+    "translation": "알파고전 이후 줄곧 기다렸던 이 9단과의 대국이 오늘 드디어 이뤄졌다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "match": {
+      "number": 49,
+      "score": [
+        24,
+        24,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 158,
+      "sequence": "qdddpqdpocpoqoqnqppmmqqepeqfrdpfqloeplnpommponlqfqeqfpdnjqhqnqopoqlpjopnlnoloknlnkmlmnmkknjriqirhripjpgrkrlrjshskqrnspqjrmropjrksmrprqqrqqnsrrprqhrhmjkkljjlimjifrlsksorfnerfslhmhlgmglfnendrgphqgpdpgogqipcnfofpbniohnhqcncobnjclbocffcbdccdhoipinbodmehcjchegffbebjdicfdgcffhdgerfbmcriiilklijhjkjihhkgjrisgsfrlrbsdsbpepd",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2016-05-30_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "청주 LG배 32강"
+  },
+  {
+    "date": "2008-06-07",
+    "type": "대국",
+    "title": "후지쯔배 8강",
+    "description": "13국 · 구리 승 (구리 7승 · 이세돌 6승 · 0무)　후지쯔배 8강",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 13,
+      "score": [
+        7,
+        6,
+        0
+      ],
+      "black": "구리",
+      "moves": 165,
+      "sequence": "pddpqpddoqqopoqnppqjqlqfncojoljqcnfpbpqcqdrdrercqeobocnbmbpcmdrfsfpficgcpkkdnapajdldmfjeiekfiflgmgmhnhmipjpiqiriqhphrhsgogpgnisenjrjjflfkhjgihmjnkmeneleibjhjikiigkgkjlhljjjiimkjkkljpnmmlnlommmiqipkpclijjlhpiohohqirinhnhmgmhrimjnjrhlfnilgqdndmcoenbobndocmercfkbofdfdgcgbeefccdcdhfhfjgjgifigkbglnlmejcicbdifrfqgraolklllionpnlplomolq",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2008-06-07_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "후지쯔배 8강"
+  },
+  {
+    "date": "2010-06-07",
+    "type": "대국",
+    "title": "LG배 32강",
+    "description": "21국 · 구리 승 (구리 10승 · 이세돌 11승 · 0무)　LG배 32강",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 21,
+      "score": [
+        10,
+        11,
+        0
+      ],
+      "black": "구리",
+      "moves": 291,
+      "sequence": "pddpqpdcfqcnlqqfqimdqepcqcocpfqbcfcddjipdrfpgpeqergqfrgohphohqiqhrioefdgdfgdclgfopbgbfehbhcgegbidhdieichfhejdhcibkekdkelahdlbjcmagqqpqrprqqkbmqoqrjdqmokqgmfrcooommoonrmpoqnbnbornrorlsnqlspslsmjckchegeicgcmhkgmkpnnopmplolpkpjrknjmjnllmmnlckbldmclglfkoogngofohpgphrhrirfrgpeoenfpfsgqhperbpbpfalblperekplorapflpmppeshsfpfmqnppekdlbpfrjqjpeigpfjeifjfjghfhgihhdieidkqlhhlgmadjpjrfiehghjimgmisksjiriskjjkklkkllmlmmlnjllknmiljmojhjiknhnijonkbcedecbpaoeocpephikibrkefodqendocoacabaebbglcrfdliljflfcfbfjgjgigshsfiebgbgijqkrfihmdneqgngijsgrficqbqgilrksfiddfkcebddbccsqanamfeeeaiafdsescskhlgle",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2010-06-07_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "LG배 32강"
+  },
+  {
+    "date": "2016-06-09",
+    "type": "직접 쓴 글",
+    "title": "알파고전 뒤 다시 날아오른 샤오리",
+    "description": "알파고전 뒤 다시 날아오른 샤오리",
+    "priority": 45,
+    "links": [
+      "https://gulee100.github.io/post/UfI3BqWyq/"
+    ],
+    "original": "这次半决赛，我看好小李",
+    "translation": "이번 준결승, 나는 샤오리에게 기대를 건다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "샤오리 응원"
+  },
+  {
+    "date": "2006-06-10",
+    "type": "대국",
+    "title": "중국 갑조리그 5라운드",
+    "description": "10국 · 구리 승 (구리 6승 · 이세돌 4승 · 0무)　중국 갑조리그 5라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 10,
+      "score": [
+        6,
+        4,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 226,
+      "sequence": "qdddppdpfccfkcqjpiqiphqhqgqmplrgpgqlrfocpcpbqbldlcmdkdpdqclfkemgjglifedbfqnqlqoopqromonomnnmlkkjqorpnrmpmrlpkpkojpjoioinqnrnkkijjjjijknjikiilokmlmhnhpknmmnlhkfopmpkokmlllmjgjigifhflemepjqknnonojomkfprorhhlgmfljkiekglfiffdmhoipcndndocmbnfnfkgmfphmgqggiegfghmhnhlhmihejfhdfhngogninfoioepfnbmcncpaofdeceedgpmqdcdgolpneigiehdfeldkcicqbpcgckdlbgerfrgreqbhbfbicjbdcdchbmblbkejdinphrebefeedarhperrrisgqerekajbrqsrimgngoclaleoilhljrobmaohndbbbcaccckrjaibidirgb",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2006-06-10_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "갑조리그 5R"
+  },
+  {
+    "date": "2015-06-13",
+    "type": "대국",
+    "title": "중국 갑조리그 7라운드",
+    "description": "47국 · 구리 승 (구리 22승 · 이세돌 24승 · 1무)　중국 갑조리그 7라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 47,
+      "score": [
+        22,
+        24,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 280,
+      "sequence": "pdddqpdqcodmoqcpcfchcccddcedbdbebccefcqfqincpfqcpcqdpeqepbrhdncmbpbqdpcqfppgogphcjeneocnbfdfdgcgfndoefafdnembndobgbhdnapbododeepagkdicnfnemeofmfndmdiejcibdinbfiahbidhdjjpgebjciaieeaegglcmcmbgcgbgdjdkcohpilbjfifjgigjhhijjffgfdffhfoikqllqkqnqopkrjrmrorkojoknereqfqrkqkrjqjriimnnkplpjlllmononpmpkslslrhbfbkrjsqnpnqmonrlgjihhhglfjejhgblkkillknlolokpmjmnmmmmnomckeknmjbiaomeheinmadacomfgghnmhcoohamknkmliqlrgninmhgmhmfmhnflfkgkhleldldkioipjnhpjaidocoblmoipjqbrbkeldrasbodlomilijekfmjrokikjdrnhojpkplrqrpspqorncrqraraqbrbmngmgiijiecleqqrrmsprljlhhoingaijlnkmpsqsqhqg",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2015-06-13_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "갑조리그 7R"
+  },
+  {
+    "date": "2004-06-17",
+    "type": "대국",
+    "title": "안순에서 처음 마주 앉은 두 사람",
+    "description": "1국 · 구리 승 (구리 1승 · 이세돌 0승 · 0무)　중국 갑조리그 안순 첫 공식 대결. 구리 5집 반 승. 이세돌은 패한 뒤에도 복기를 거듭했다.",
+    "priority": 85,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "처음 마주 앉은 여름",
+    "match": {
+      "number": 1,
+      "score": [
+        1,
+        0,
+        0
+      ],
+      "black": "구리",
+      "moves": 223,
+      "sequence": "qdddpqocdppoooonoppmpeqhndmcqoqnroohrnrmncnbodobkdmdmeleldlbmfkejelgjcqbnhjfieifheofnfhflhkgoipiojpjokpkqlplfekjmijilkecdecedfcfcgdgcdbdccbccbdcbgbebbabacadffdhcifhfcdbedfbdaebbagcfdhbeafagdicafcadaeabfcalcmbdaefeecaeheidamgngcaegaadifgchfqdncqdqdrercreqbobncocndoeocpfpjqejmqgghiqmrlqkrkpnoeneqnkhjhpnqjqnqfaoapanfresgpfnorprrelfkfnndskqjraqargihhghhlgohphoipkoknjokrjlkkklijfsgseplllmmlmmhrbpbqgkiljkiojninhjlimhjjljrdapbsnrnqoqmrosjbpfogpgphom",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-06-17_Gu-Li__Lee-Sedol.sgf"
+    },
+    "speaker": "구리",
+    "translation": "눈앞의 이 가냘픈 소년은 어째서 오로지 공격에만 몰두하는 것일까?",
+    "monthLabel": "갑조리그 첫 대국"
+  },
+  {
+    "date": "2008-06-21",
+    "type": "대국",
+    "title": "중국 갑조리그 11라운드",
+    "description": "14국 · 이세돌 승 (구리 7승 · 이세돌 7승 · 0무)　중국 갑조리그 11라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 14,
+      "score": [
+        7,
+        7,
+        0
+      ],
+      "black": "구리",
+      "moves": 146,
+      "sequence": "pdddqpdqopqiqkqfqepfndjqcockipjpiojoinhrgqephqdnlqlpmqkmilkkijkicndmbqbrcqcrblbkcldlcmejerdrcplcnbecbdbfihidceefccdbeedecfbgdfegcbfechbhbbqmplonpnpmompoqnqornooropppqoqprnporrpqqrmrqslrkrjnmsklnmplmjmkokppiphoiimhmjnglgrfqgnfohneogmiqjgeidhhlfmdicgcibidgehfifljrfjgjghgijkigjfhfgghdhciejeicjd",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2008-06-21_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "갑조리그 11R"
+  },
+  {
+    "date": "2009-06-27",
+    "type": "대국",
+    "title": "중국 갑조리그 8라운드",
+    "description": "18국 · 이세돌 승 (구리 9승 · 이세돌 9승 · 0무)　중국 갑조리그 8라운드. 이세돌이 백으로 148수 만에 구리에게 불계승을 거뒀다.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/",
+      "https://sports.sina.com.cn/go/2009-06-27/15014453735.shtml"
+    ],
+    "match": {
+      "number": 18,
+      "score": [
+        9,
+        9,
+        0
+      ],
+      "black": "구리",
+      "moves": 148,
+      "sequence": "pddpqpdcfqcnkqqfpimdqepfoephqhohqiofnemenflgmflfnhoimhpjrkmjlhqlqkplrlqnpkokolonnlrmrgrfroppslojpqopmmkjloqqrqqrprqorporrroqqslrkrlqnolpkpmokompnnomoopokelekhkdjdjeiejflkljjgifhfigihhgnknjhhggnmqmjkqcrekkklsfqgjijhhjjjjljmiliiijkipeqdodndocpcobrcncmcmblclbpbghoanbkckbjbicjcibidjahcgbffgcgihigjeh",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-06-27_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "갑조리그 8R"
+  },
+  {
+    "date": "2009-06-28",
+    "type": "사건",
+    "title": "2월 3일생이 3월 2일생을 안아준 날",
+    "description": "구리가 두 사람의 생일을 비교하며 오래 가깝게 지내자고 말하고 이세돌을 안았다.",
+    "priority": 95,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2009-3f8d33bb5f4981d88000e14bb7d92587"
+    ],
+    "line": "나는 2월 3일생이고 너는 3월 2일생이다",
+    "speaker": "구리",
+    "medium": "구이저우팀 관계자 기록 · 아카이브 번역",
+    "translation": "나는 2월 3일생이고 너는 3월 2일생이다. 네가 동생이다.",
+    "monthLabel": "두 사람의 포옹"
+  },
+  {
+    "date": "2012-06-28",
+    "type": "직접 쓴 글",
+    "title": "이세돌이 있어 버틸 힘이 났다는 구리",
+    "description": "이세돌이 있어 버틸 힘이 났다는 구리",
+    "priority": 45,
+    "links": [
+      "https://gulee100.github.io/post/Yjk0AuwTz/"
+    ],
+    "line": "내가 계속할 수 있었던 이유",
+    "original": "因为有了李世石，我有了坚持下去的动力",
+    "translation": "이세돌이 있어 나도 계속할 힘을 얻었다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "버틸 힘"
+  },
+  {
+    "date": "2018-07-16",
+    "type": "대국",
+    "title": "쉰 번째 대국과 기념 케이크",
+    "description": "50국 · 이세돌 승 (구리 24승 · 이세돌 25승 · 1무)　중국 갑조리그 10라운드. 50국 기념 케이크와 구리의 웨이보 글.",
+    "priority": 85,
+    "links": [
+      "https://gulee100.github.io/post/ZgznJGXsn/",
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "어느새 쉰 번째",
+    "original": "且下且珍惜",
+    "translation": "한 판 한 판, 두면서 소중히 여기자",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "match": {
+      "number": 50,
+      "score": [
+        24,
+        25,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 278,
+      "sequence": "pdcqppccncqnnqpjqhqpqqrqqorpporofqdopnpmqromqmrnqkqlpklqiqlnnnokrlrmrjslrknmkplplomokonpmnonnooompopmqmmmopqojoinjnimjphqimiljlipgkjcmfpdqgqcrcperemcjfreqgogrhrfshqprchejehfngleoepfmfldndmcodpenelbngmbibhfifhgibrbslkpimkdcddeccbhchgahjcbgedfdfegefcgdfbjemcmdldlemendkelfkfkdjdlciejfkgjgkckhldfflbdflgihhhhiiijiijjjikjkjlkljmkknkkmknjnlmhniniljohkipgnlrjroqjpirjqorhoiohpgpjsbocnnrbqbparmraokrhsisapgsimjnhshmfohlifhfheidghkihjilgflhnbjhmfofpfigngogohnhoephbececfbdohaebfphnfeeefgchdhbohclblckdkdlbkmbmalanaekdjggfgfjeiplsksmafadicibgkfkkslsqjojmgcdmhdekqgj",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2018-07-16_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "50번째 대국"
+  },
+  {
+    "date": "2014-07-27",
+    "type": "대국",
+    "title": "10번기 6국 · 루안",
+    "description": "44국 · 이세돌 승 (구리 21승 · 이세돌 22승 · 1무)　10번기 6국 · 루안. 4–2.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 44,
+      "score": [
+        21,
+        22,
+        1
+      ],
+      "black": "구리",
+      "moves": 178,
+      "sequence": "pddpqpdcoqqfpindpfqcpcpgpephqingrenirgcejdhcnenkmhnhmefqkppkjbdjcnbpbjjpjqcjbkbidliqiriphrkqjrlqlpmpmonpmqnqmrnolnmnlolmlrelemclepeqekfldkckfkfidocpmmnnmlomkmllmkklljqnolokplqlnlrkqjqkpmpnrornjkilikhkjlgkfmknkrjmhmglgmimhlhjgifjinkkiikjijkigjlhfcicddcddbccecjckckdlcfecbbbgdgehdidhejehfggghhgigifjgkffggfdeefdfegbaabgbhbgacfdgehkglfdhedlgmgmfeelegcfdihkhjh",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-07-27_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "10번기 6국"
+  },
+  {
+    "date": "2018-07-31",
+    "type": "사건",
+    "title": "맞은편에 내가 앉아 있었다면",
+    "description": "텐센트 세계 인공지능 바둑대회에서 구리가 이세돌의 알파고전 심경을 짐작해 말했다.",
+    "priority": 65,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2016-3f8d33bb5f49815b81edd529bb2f0af8"
+    ],
+    "speaker": "구리",
+    "medium": "텐센트 세계 인공지능 바둑대회 · 아카이브 번역",
+    "translation": "처음 졌을 때 이세돌 입장에서는 맞은편에 앉아 있는 사람이 차라리 나였다면 좋겠다고 생각했을 거예요.",
+    "monthLabel": "알파고전 회고"
+  },
+  {
+    "date": "2005-08-06",
+    "type": "대국",
+    "title": "중국 갑조리그 류판수이",
+    "description": "6국 · 이세돌 승 (구리 2승 · 이세돌 4승 · 0무)　중국 갑조리그 류판수이. 청화 꽃병 일화가 나온 원정과 장소·연도가 같다. 술자리 날짜는 미상.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 6,
+      "score": [
+        2,
+        4,
+        0
+      ],
+      "black": "구리",
+      "moves": 284,
+      "sequence": "qddcppdpcecigcedjdqjbcdfcfdgcgdhocqnnqfqqlrlqhplqopnrnrmcnbpbkckcldkbocodocpbmaobibhbjchbgahcblcjcdmdlelemenfmdncmflalgmfneokqoeqfncnbobpbodoapcobkegeccbbfcgbpgqgghggbnamhgdeffgffgeefegdfdhhighigijfhjiijhlgpfpdqcrdjjmfmdqkpjojmbpkokoikbrkrorpsnolopoqqqqppqrqrrornmoonknlmlpmomplspnpsqqronmklknjlmhqjncjdjhojpjqhrgqgrirgofrerfpeqinipiqhnhpimioaebeagadfbkdlekhafdbjgkfjiljjeifiehflinendnfibjbjaicrbqbrcqafaebhbiarascgakkllkjkinhhchdhafoskhlglmnmolnmmjkikjljmloilknslkmqmidgngppoopjorjlpmpnnnokplqsjldmeriphpisishmimjqeremhmgeadaofohaiepdoajanhsfsefegisgspekglflhrssrsbma",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-08-06_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "갑조리그 류판수이"
+  },
+  {
+    "date": "2017-08-19",
+    "type": "직접 쓴 글",
+    "title": "잊지 않은 예순의 약속",
+    "description": "구리가 웨이보 문답에서 아픈 패배들과 60세까지 100국을 두자는 소망을 다시 언급했다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/662PFSXOG/",
+      "https://gulee100.github.io/post/LbkohUINe/",
+      "https://bronze-bottom-754.notion.site/2016-3f8d33bb5f49815b81edd529bb2f0af8"
+    ],
+    "line": "잊지 않을 테니 끝까지 지켜봐 주세요",
+    "original": "不会忘的，所以大家要坚持哦",
+    "translation": "잊지 않을 테니 다들 끝까지 지켜봐 줘요",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "예순의 약속"
+  },
+  {
+    "date": "2016-08-20",
+    "type": "사건",
+    "title": "알파고가 있어도 샤오리와 기울이는 술잔",
+    "description": "연세대·칭화대 바둑 교류전. 구리가 이세돌과 술잔을 기울인 즐거움을 웨이보에 기록했다. 신의 한 수 휴대폰 케이스 등장.",
+    "priority": 65,
+    "links": [
+      "https://gulee100.github.io/post/O20m35PlX/",
+      "https://bronze-bottom-754.notion.site/2016-3f8d33bb5f49815b81edd529bb2f0af8"
+    ],
+    "line": "그래도 샤오리와 한잔하는 게 제일 즐겁다",
+    "original": "然与小李把酒言欢，仍是人间最快乐的事情！",
+    "translation": "그래도 샤오리와 술잔을 기울이며 이야기하는 게 여전히 세상에서 제일 즐겁다!",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "교류전 술자리"
+  },
+  {
+    "date": "2018-08-24",
+    "type": "직접 쓴 글",
+    "title": "백 판의 약속, 아직 시간은 많으니까",
+    "description": "백 판의 약속, 아직 시간은 많으니까",
+    "priority": 45,
+    "links": [
+      "https://gulee100.github.io/post/7zKowbp9D/"
+    ],
+    "line": "시간은 많으니까, 언젠가는",
+    "original": "时间还长，总会实现的",
+    "translation": "시간은 많으니까, 언젠가 꼭 이뤄질 거야",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "백 판의 약속"
+  },
+  {
+    "date": "2009-08-29",
+    "type": "대국",
+    "title": "구리가 아니었다면 오지 않았을 대국",
+    "description": "19국 · 이세돌 승 (구리 9승 · 이세돌 10승 · 0무)　봉황고성배 세계바둑 정상대결. 이세돌은 구리가 상대라 휴직 중에도 참석했다고 밝혔다. 시상식에서는 두 사람이 상금 상자의 크기를 비교했다.",
+    "priority": 85,
+    "links": [
+      "https://leesedol-vs-guli.com/",
+      "https://bronze-bottom-754.notion.site/2009-3f8d33bb5f4981d88000e14bb7d92587",
+      "https://bronze-bottom-754.notion.site/3f8d33bb5f4981efb0a4fa1a5afcc070"
+    ],
+    "match": {
+      "number": 19,
+      "score": [
+        9,
+        10,
+        0
+      ],
+      "black": "구리",
+      "moves": 331,
+      "sequence": "pddpqpqfncddfqcnqeoqkqqlqnpfqjolojpoqonelcqronmlmjmnnpnqmplrlqkrlfqhrimglglhmhniminjnkokpjnhmkomngohrlmfmenfkhmdlendmcqcpcrerdqdpercrkqmrmpnjrmqjqgcpqprcccddcecebfbedfcbdbebbcfeedfgejcogrgdbadbcdjehfghfefhbhcibjbfflbmblachegfigifjhgiggjfkcjbhihggfhdihhldgmfmglflgncldldmcmblfreqgqgphqhpfperipepfoeodnhoiohninhmhlimiqjmfnemenkoirksgroploknppcqbqbrdqbpdrcrkldsdoescsbsfscshsjkkmijhkjljnbodeiebglnmofagakbkcmakaiajejajgjdidjfkdkefefdgdfehehdiflmllmmnmlpkpjpjomrkpqqnrlsrqnsofjirsorhekbeadabmakqbrpsqicjdoopmpssrpbbjdkamalpafagboaqaoccgdhajaiejeikorhcpaqlkljkkkjspsokgacaesgsfshjhliphkfagekckelpkaoeaosqsisfajshibigfciikjjhjqknlbkahdggkgocobnankahaiiilnonnoipiqioeod",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2009-08-29_Gu-Li__Lee-Sedol.sgf"
+    },
+    "speaker": "이세돌",
+    "medium": "봉황고성배 · 맹물국수 수록",
+    "translation": "상대가 고력이기 때문이다. 고력이 아닌 다른 사람이었다면 안 왔을지도 모른다.",
+    "monthLabel": "봉황고성배"
+  },
+  {
+    "date": "2014-08-31",
+    "type": "대국",
+    "title": "10번기 7국 · 라싸",
+    "description": "45국 · 이세돌 승 (구리 21승 · 이세돌 23승 · 1무)　10번기 7국 · 라싸. 5–2.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 45,
+      "score": [
+        21,
+        23,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 237,
+      "sequence": "pddpqpdcfqcnopjqdeceddcdeccfncqjqhdbdrmqidqoropornpppqqqrpoqprooornpnrgqgpfrgrhqeperdqeqfphrdocpcobpbocrclqfrdphpiqipgohqgogpfnjhpbnanapdnaojpkcicdmcmamemdlekdkdjckelbkegkfmfjekiiehehfgeihijkhebjmlmkniqiripkqlnjklhlgjhjikgjgkhjjlfkeiihhikilgjlknhglgkngmgmcpmndmkmjljmlkknkkljlkjkokplolpmonnmrnmrroihkhjgmfnfihlhmgighfhqmqlfdchfegcgdhdfffgdgdhefhbjbibeafaggehfbfcgadfedcggbqrrqrsqshcrmqnrlplrkmpnopnssrigfcccbbcbbbddaabbasqnqsppcqcoeofeedgnenfpbpeocqbnssrqarapabirbrcacbfsain",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-08-31_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "10번기 7국"
+  },
+  {
+    "date": "2021-09-02",
+    "type": "영상 공개",
+    "title": "아직도 우리 약속을 기억할까",
+    "description": "구리가 도우인에서 이세돌과 알파고가 함께 언급되는 데 대한 질문에 답했다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/Af6wROr5V/",
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "original": "不知道李世石还记不记得我们的约定？",
+    "translation": "이세돌은 아직도 우리 약속을 기억할까?",
+    "medium": "도우인 제목",
+    "speaker": "구리",
+    "monthLabel": "우리의 약속"
+  },
+  {
+    "date": "2012-09-05",
+    "type": "대국",
+    "title": "끝나지 않는 네 개의 패",
+    "description": "29국 · 무승부 (구리 14승 · 이세돌 14승 · 1무)　삼성화재배 32강 승자조 사패빅.",
+    "priority": 85,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "누구도 양보하지 않은 한 판",
+    "match": {
+      "number": 29,
+      "score": [
+        14,
+        14,
+        1
+      ],
+      "black": "구리",
+      "moves": 163,
+      "sequence": "pdddqpdpfqcnlqqjqgqmpnropmqoporpqlppopqqprpqoqkcfodkjencjcjdkdidlckblbldkejbmdlemclfiehdhegdjhoeocpeqdqerdreogodobqbrbrgrhrcpcsdnfnbndnememfnapgphqhqingohofsbqfmiqhcdceqglambqhdecfqgscqcqhccdcqgseqaqhdbebqgpapbqhbbdaqgraoaqhcacbqgbapfmhlhlglipgqhnhsgninjkgigojrjsfshqkpjmjnkokmkpkoirksiskrmolnlomnmonoonnmnmokhlnjgsjrfpipfrgpj",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-09-05_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "삼성화재배 사패빅"
+  },
+  {
+    "date": "2012-09-05",
+    "type": "대국",
+    "title": "사패빅 뒤 다시 마주 앉다",
+    "description": "30국 · 구리 승 (구리 15승 · 이세돌 14승 · 1무)　삼성화재배 당일 재대국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 30,
+      "score": [
+        15,
+        14,
+        1
+      ],
+      "black": "구리",
+      "moves": 291,
+      "sequence": "qdppdcdpcnfqchncpcjdhcnemdndqgdkehfckcperfhdicidlbddcddeecfdlfcebdbebbggmgpgphohnhoiogpfpilemenfngmfkereldqeobojpjokqllglhkgkhkflenbrdsdrcrhqhigjeifkjqbpbrbsbrgqfpkqkpdqcsfqjriofoeocpnrnroqnqopmomonporjkljkhkjlkmjmjnknsnsmsoolnmplnlrminhlkolnlonknimhmkmnnngkkkgigmefffmolqcpfiejfjfkijhjhiikgjiihkmjnjhjrlskhkminkhjslrkhklkllhjebhhdbdqepdofhekcqcrbqerfrbrenljnogbbmcmcldmbkcjdjeididhbpcodlembobnanaoapareqdrciccfbaccbcadabaaeeeedadamakajaqaobjeliegchafehebhaiblbgbiagegcgdfhmghfmesgpfneodsahhnfocsflhqhpiqgehigqhkjjhjgrbsihgnglimiljhjihgipjpirjqhrjrjskrjgjfgdksisgsnafajhsgmbsescasgo",
+      "source": "https://github.com/wangjinzhuo/pgd/blob/b1e006b49dc286f8c513953e5caad0901cd2e895/All/2012-09-05_None_Gu%20Li_9p_Lee%20Sedol_9p_B+R.sgf"
+    },
+    "monthLabel": "삼성화재배 재대국"
+  },
+  {
+    "date": "2012-09-06",
+    "type": "사건",
+    "title": "비를 뚫고 건넨 《용연》, 서로의 사인",
+    "description": "저녁에 구리와 장다융이 비를 뚫고 이세돌을 방문했다. 구리가 《용연》을 선물하고 두 사람이 서로 사인을 부탁했다.",
+    "priority": 95,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "line": "비를 뚫고 찾아간 밤, 서로에게 받은 사인",
+    "monthLabel": "《용연》 선물"
+  },
+  {
+    "date": "2021-09-06",
+    "type": "영상 공개",
+    "title": "다시 태어나도 만났을까",
+    "description": "구리가 도우인에서 높이 평가하는 기사와 이세돌을 만난 시절을 이야기했다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/oVkhnL864/",
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "original": "与他，亦敌也亦友。",
+    "translation": "그와 나는 적이자 친구다",
+    "medium": "도우인 제목",
+    "speaker": "구리",
+    "monthLabel": "적이자 친구"
+  },
+  {
+    "date": "2026-09-06",
+    "type": "영상 공개",
+    "title": "동반자라는 말, 여전히 보고 싶다는 답",
+    "description": "EBS 다큐에서 이세돌은 구리를 동반자로 표현했고 구리는 여전히 이세돌이 보고 싶다고 말했다.",
+    "priority": 95,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "line": "사실 아직도 너무 보고 싶습니다",
+    "speaker": "구리",
+    "medium": "EBS 시대목격 · 아카이브 번역",
+    "translation": "사실 아직도 너무 보고 싶습니다.",
+    "monthLabel": "EBS 동반자"
+  },
+  {
+    "date": "2012-09-16",
+    "type": "대국",
+    "title": "계림배 세계챔피언 쟁패전 결승",
+    "description": "31국 · 구리 승 (구리 16승 · 이세돌 14승 · 1무)　계림배 세계챔피언 쟁패전 결승",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 31,
+      "score": [
+        16,
+        14,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 214,
+      "sequence": "qddcdqdoppcqdecgccgcgdhdfcfdgefbhcecgbfcidcdheocpeqkqiqnqopnnpojoininjpiohpjphqhqgrhrirgrfooopmjmcnkcrcpgqmdncqfshpgsgodndoenenfqgognhmhmgngqhmflglfldqcrcpbrbkglhmidlbrcebddgdhbeegfedddfciglfhadbcdrdmemcmggghjqfoilhghololqkpkqeeefffedgphqeepfofedgneiehiikdkckenbflfkekfjdjgfgmkhjhjgigjfjdjekfkijckbjbibjaobicihhahbgamahhhkklkkjkjjlkbgbhcfchagacelfmaernrofqfrsospsnrpgjhjejfigigkbjjlkjikfgeeeqerkmbsarrkrlqjnompqlqbiahdpcpajohmdp",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-09-16_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "계림배 결승"
+  },
+  {
+    "date": "2014-09-28",
+    "type": "대국",
+    "title": "충칭에서 여덟 판으로 끝난 10번기",
+    "description": "46국 · 이세돌 승 (구리 21승 · 이세돌 24승 · 1무)　10번기 8국 · 구리의 고향 충칭. 가족들이 지켜보는 가운데 이세돌 6–2로 시리즈 종료.",
+    "priority": 85,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "열 판의 약속은 여덟 판으로",
+    "match": {
+      "number": 46,
+      "score": [
+        21,
+        24,
+        1
+      ],
+      "black": "구리",
+      "moves": 350,
+      "sequence": "pddppqddpkfqfcdfjcqfqepfndqirjnhchcjehcgbgbffeponqopoqqpriqqkqqmpmbhnfqcreocncnbmbrbobpbnanjpifgbiaghirlohogqnpnqlrmngphoiqjqhqkpgrdegeceddcebdbbpcpbobqcmiqcibjejdjbrcqemefeiffairfaqkrjrlqjqmqhqlocrhpipioirdndmjokoknkplnhogphndrfocobngogneofpgqfnepjnfrplrknlllfbhfrgpelrmrksjmingdhchdidiefdjdickdgfhhjfjeggghgekfjgkgjhkhjikijjnioffhsfqdseodmsnrhenmoepclekedacaeacbmmmlnnpjojomornsonokolnkppqoooosnpmoqrrrrspsrqprsrsprproqsilikhlljkjmhmkkkklmiifjljknonmommnjlimhkjksqsojlihgljksksljllshmjksnrnjllmkmkrqgjspdcsarlklcjkiijmilldmdbsgssjsifsishrkskckbjshsgrksfifjjscnenksgigjjssdsckslalbjseqdqksapaojsdsesksshrhjsahbgkslfmgjssbsakslrmepekkdhdijkeekkdecelpmpdgpapfoanbpdjpskiqjsimkmksdsjsigaphgmfaslglhmjli",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2014-09-28_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "10번기 8국"
+  },
+  {
+    "date": "2007-10-13",
+    "type": "대국",
+    "title": "중국 갑조리그 13라운드",
+    "description": "12국 · 이세돌 승 (구리 6승 · 이세돌 6승 · 0무)　중국 갑조리그 13라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 12,
+      "score": [
+        6,
+        6,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 215,
+      "sequence": "qdddpqdpfccfkcpnqlppopqqorqoqroonprqpfhcfeecfbhefgkedhlclbmcmbockdlejejfifiejdjgiggfihffefeedeeddfceggjbkbfdkfofpgqcpdpcmeodlfogohphqhpinhqioenepemfldndmgrdrercrhnfrichcibhfqcndjolnoqkrknnmnmmnmonlnrjsjqjrmojrnhqmlroplompknlllqnoknknjdqfohojqjriqirhrgpgrkqkplrlqkriplpkofpepgqeqeodrcrerfscqcpbqbrbpenarfrbsmjniicgohphnioinjpfmelemdmdldkclflgmckcmejhfgebiegbkblbmbjalaididgcjmkpaqaoanbnarbekjjjohskijnjmmqrrkjhjhkgkhlgliijhhigjjlkl",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2007-10-13_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "갑조리그 13R"
+  },
+  {
+    "date": "2010-10-14",
+    "type": "대국",
+    "title": "삼성화재배 8강",
+    "description": "22국 · 구리 승 (구리 11승 · 이세돌 11승 · 0무)　삼성화재배 8강",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 22,
+      "score": [
+        11,
+        11,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 246,
+      "sequence": "pdddqpdqdonpoqcodpcpeqcndrcqjqgqfogogpfqepiqhoipgnnqkpjpkokrlrlqkqjrmrpqopppoopoorpnqljnkninrnroqoplpkrmrpqmolrlqkrkqirrprqqrjfrerjlgldlkmonnohrocgjcffmgmdielemfldkdmdnencefcdfjdhefjhcccdcdbbbfhgiejdhehfejbicjcjfdjcjdgcgegchefeecbbdieifcmbmclblhdgdkfkglflgmgjeidgckemfldmhngnhohhffnckikqcpbreqdrdrbognfrhqhqgrircqbsgpmqnsiodnepcoeibjalioihkilijjjjkiihjkjhljhjgimjmhmhhlknndemompdfgghgdeeifidfcrmndeqepfpepdpgofqfscndmenknlmkmlllcddfmjljdencobdfkknjdenboadfnimidelbsbdfkllmdelpmqdfghbfhiphpimb",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2010-10-14_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "삼성화재배 8강"
+  },
+  {
+    "date": "2005-10-19",
+    "type": "대국",
+    "title": "LG배 준결승",
+    "description": "7국 · 구리 승 (구리 3승 · 이세돌 4승 · 0무)　LG배 준결승.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 7,
+      "score": [
+        3,
+        4,
+        0
+      ],
+      "black": "구리",
+      "moves": 231,
+      "sequence": "qddcppdpcecicnclgcedjdfqbcdfcfdgbhbbcccbebdbbicjbjbkcpcqbqcobpdocrbodqlcocjcickdjbkbkcacbdjcdkckkcdecgjckejeidjfleldnencmdmcodibkcobjcpblbmbkaqcrcrbrdpgsbpepdndoememflfmdadmeaemaqkqmnqokplonolpqpnqnnnnpmpnomonmmnommknlnkojnillmlmmlmpmklhqkqjqjpipjririqagafjqnanbiqchbfjqiooiohnjmjnhmiphogqirirhpipjqjqhshrgrfrjsjsierdrriqlrkpkiqgggejqhfepiqeoendnbnfnemjqfofpgogphomhlhlgkhrliqecddjqkgkfiqbmdmjqmgngiqlklijqnfofiqlnkmjqhpgqiqmrmqnrlroqishrfseqhsfdfeieiffresdsgsao",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-10-19_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "LG배 준결승"
+  },
+  {
+    "date": "2013-10-19",
+    "type": "직접 쓴 글",
+    "title": "서른여섯 번째 대국을 기다리며",
+    "description": "서른여섯 번째 대국을 기다리며",
+    "priority": 45,
+    "links": [
+      "https://gulee100.github.io/post/egw9Hjry9/"
+    ],
+    "original": "与小李的第 36 战期待完美发挥！",
+    "translation": "샤오리와의 서른여섯 번째 대국, 기량을 한껏 발휘할 수 있기를!",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "36국을 앞두고"
+  },
+  {
+    "date": "2013-10-20",
+    "type": "대국",
+    "title": "중국 갑조리그 17라운드",
+    "description": "36국 · 이세돌 승 (구리 17승 · 이세돌 18승 · 1무)　중국 갑조리그 17라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 36,
+      "score": [
+        17,
+        18,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 163,
+      "sequence": "pddppqddfqcnippnqopjqnqfnckqmqjodrcqcihqiqirhpgphrgqgrjrepgoinfncriodocodqcpenckfmcfpiqiqhphoiohqjrinhrhniqkdbfcfbecebgcccdjehdhdgdicgegeffgdfcdffbcbbgfggfhgehfheifdcfeeeedfdbeghfiiebgchabgiicfjeijfcahbgbibigjciiijjjjijekfkijhihjkkjjghjikgjhifkofhahcqcqdrdrercqeobnbrfseocodpcgkejhkfjokopdmcmoqlljnkoknmmmnnnlolpplpmmpqmhnholr",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2013-10-20_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "갑조리그 17R"
+  },
+  {
+    "date": "2015-10-28",
+    "type": "대국",
+    "title": "중국 갑조리그 18라운드",
+    "description": "48국 · 구리 승 (구리 23승 · 이세돌 24승 · 1무)　중국 갑조리그 18라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/",
+      "https://sports.sina.cn/others/qipai/2015-10-28/detail-ifxizwsm2466580.d.html"
+    ],
+    "match": {
+      "number": 48,
+      "score": [
+        23,
+        24,
+        1
+      ],
+      "black": "구리",
+      "moves": 197,
+      "sequence": "pddppqddfccfqknclcqcqdpcodnbmemppojpcnfqbpojoknknjpkolpjplnimjqjmiqlqmrkrlnhmhngqgrmqkmgqlkgphpikelhmkigipiohpjqhodninjocmdmdleldkekdoeocoenfmdjcjcibkbjckejhmhrgrgqirfriqjnjmjrjsksislrkmgnhnilijhkimkjnqmnknkolnlononpopidnrlqmomqrcrbrdjcdbcccbgbbcbddccdgchbacofoefblfriedlbsklgpfebecdadfbabbcacgdeefbgbfbecellmlcfeafacergcfqhrfqesgrhrescieldjdkdjendrjsiicibhdmdnelekfmfhhjkjhjiiiihsdsfqbpbsbqajj",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2015-10-28_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "갑조리그 18R"
+  },
+  {
+    "date": "2018-11-09",
+    "type": "대국",
+    "title": "마지막 대국, 25승씩",
+    "description": "51국 · 구리 승 (구리 25승 · 이세돌 25승 · 1무)　중국 갑조리그 23라운드. 마지막 맞대결.",
+    "priority": 85,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "line": "스물다섯 번씩 이기고, 한 번은 비기고",
+    "match": {
+      "number": 51,
+      "score": [
+        25,
+        25,
+        1
+      ],
+      "black": "구리",
+      "moves": 187,
+      "sequence": "qcdpqpdcopfqcefdgpmqdikdcncodnfpgnfnfmgohofogmpdqdpeobhnioemelhmlpdlekdkejenhljnilmpmololnkokppqqqnomnoqoojpjoknjqnpnnkqiplqjponqoqnmlpnqrjrirkspkrorpqkqjpjqlrkplqirlrjrfhqiqklnklkmjmknlnjmikiinninhohkejejfkflelfmfjgifmeldielckgnfogndmgcccbddbcbdcdcqboccedorprpsnroslrhscddernqsspsrompplmmsnsjsisnqoqjscikrchlsdhccbbhehfighdgegdihfgggffngneofpfmhoekhjhjilhlgslkhrmrhnmmmriqh",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2018-11-09_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "갑조리그 23R"
+  },
+  {
+    "date": "2006-11-11",
+    "type": "대국",
+    "title": "중국 갑조리그 16라운드",
+    "description": "11국 · 이세돌 승 (구리 6승 · 이세돌 5승 · 0무)　중국 갑조리그 16라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 11,
+      "score": [
+        6,
+        5,
+        0
+      ],
+      "black": "구리",
+      "moves": 218,
+      "sequence": "qddcppdpdeceddcdeccfdbcckcqjfdqnnqodqfqcrclemcofjehfjghdegggichcibeedfebfbedeafecgbgchbhcigjdmhbcbbbcadkckcldlcjdjbkekckeifjejflfmglelbidoepcpcocnbobpbnbmcmdnbldqeqdrbrergqfrcqfqfpgpgohpfogmhoioiphqhmgihigkfkfihhhninjognfnlokohneolnhlhkiljmijhjkmjlkniklppcrbmdldkemendkdlgobkgrppbidqhqgphcrmbnbrerdlblcnakbpalasfognfqkrirkpkplokolnlpnmljhmpnnlmkqlqkpnomqlibqpoonqpqqooqorjgegdfffcefebrgsgecrmrnebnjnkecqmqlslsksnromnrlnmpmheljkiklkkkjjk",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2006-11-11_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "갑조리그 16R"
+  },
+  {
+    "date": "2004-11-16",
+    "type": "대국",
+    "title": "삼성화재배 준결승 1국",
+    "description": "2국 · 이세돌 승 (구리 1승 · 이세돌 1승 · 0무)　삼성화재배 준결승 1국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 2,
+      "score": [
+        1,
+        1,
+        0
+      ],
+      "black": "구리",
+      "moves": 228,
+      "sequence": "qdddpqocdppopemdqmqqqpppqoqnpnrnrqqrrormoqnprrqlpmplnmopolpjqhoknknjmksorpmmnnmnmjnimimhlhmglgonommfjpkmjjimlpnqprorqsnonllogpjhjiihhjfmkfifkdidfjdmckkkleofcfdhhghhghggfhhiikgifigjgkfkglflgmgnhnhmfngofohoilejjnjminhpgqjoioipkoknjojqkphrkrgrjrfpfqfreqirerlrmrlqkqmqiqhqfsksismpfggfffeneodoepcogsjqgehfiqhlhkjqjgjsigcqcpbpbrfdcdccdebddlekcmbnbqcjbjcibmbiedcedceecdjfkgddeidjcdcrapdddfecdgbfbgagahaffebhgdqgrgqfrfqcrkrlqirjqjqkohogoiojriskrdrcodpcmenhsiaobosd",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-11-16_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "삼성화재배 준결승 1국",
+    "series": "2004삼성화재배 준결승"
+  },
+  {
+    "date": "2004-11-18",
+    "type": "대국",
+    "title": "삼성화재배 준결승 2국",
+    "description": "3국 · 구리 승 (구리 2승 · 이세돌 1승 · 0무)　삼성화재배 준결승 2국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 3,
+      "score": [
+        2,
+        1,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 172,
+      "sequence": "pdddpqdpqkgqfccfjdqfrerfqhqdqcqercodpcphpioepepfofognfoipjocobnbpbmdlfngmgmhlhliminhkhkcjcjbiblbjakbljrdqgpgkioarbscsbqaparancmcnambccdcdbicidhchbebcbhdhegdfdgefegfgcffefegdgeedfdececdecehcgbedibgbhahgheidjfgcqcpdqepbijebcbdiqnicmeqbpbobqcnbmdmaiagbnpoqpopmpoqqopmqnnmolmqlqlpmokqlrkrlokpnqmrnrlsorjndncoaolmhniokmknlnlljmimjlnlokomnpnkhohpinip",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-11-18_Lee-Sedol__Gu-Li.sgf"
+    },
+    "speaker": "이세돌",
+    "translation": "나는 결코 빨리 두려 하지 않았는데 구리가 나를 빨리 두게 만들었다.",
+    "monthLabel": "삼성화재배 준결승 2국",
+    "series": "2004삼성화재배 준결승"
+  },
+  {
+    "date": "2004-11-19",
+    "type": "대국",
+    "title": "삼성화재배 준결승 3국",
+    "description": "4국 · 이세돌 승 (구리 2승 · 이세돌 2승 · 0무)　삼성화재배 준결승 3국. 이세돌 2–1 결승 진출. 구리는 훗날 이 패배가 큰 자극이었다고 회고했다.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 4,
+      "score": [
+        2,
+        2,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 157,
+      "sequence": "qdppdccpepeqdpdqcofqbpcqcicnbndobodncmdmclkcnchcfcheqjkpdlfmfnemgmglhmhlilfkimfoiplmgpfplkknijlinkkkklllkjjkjjmkljmjqnqpnmmljgpkpjnlqlchidhddhcdccbicgbhdfcjdidjbkbjjbjfkgkflflemeldmfqcrdocmdkbifielckdlbnbkaicpdpcobphpfofoeoiojnjpipgohndmcrjrircpbqkrkrlplskokqbnaognirhsinhoireodqgqisdshmimhbengeebcpnpmbqamhhdeddbf",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2004-11-19_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "삼성화재배 준결승 3국",
+    "series": "2004삼성화재배 준결승"
+  },
+  {
+    "date": "2019-11-19",
+    "type": "사건",
+    "title": "이세돌 은퇴일",
+    "description": "이세돌이 한국기원에 사직서를 내고 은퇴했다. 구리는 웨이보에 두 차례 글을 남겨 고마움과 안아주고 싶은 마음을 전했다.",
+    "priority": 95,
+    "links": [
+      "https://gulee100.github.io/post/sZGeF_OgW/",
+      "https://gulee100.github.io/post/dpPtURmAK/",
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77",
+      "https://www.yna.co.kr/view/AKR20191119164551007"
+    ],
+    "original": "此刻只想给他一个大大的拥抱",
+    "translation": "지금은 그저 그를 꼭 안아주고 싶다",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "이세돌 은퇴일",
+    "milestone": "이세돌 은퇴일"
+  },
+  {
+    "date": "2020-11-20",
+    "type": "영상 공개",
+    "title": "하늘이 내게 준 또 한 사람",
+    "description": "충칭 캠페인 영상에서 구리가 두 사람이 25승씩 나눈 시대를 회고했다.",
+    "priority": 35,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2020-3f8d33bb5f498110b659c78381133569"
+    ],
+    "line": "하늘은 내게 이세돌을 하나 더 주었다",
+    "monthLabel": "충칭 캠페인"
+  },
+  {
+    "date": "2013-11-24",
+    "type": "사건",
+    "speaker": "이세돌",
+    "medium": "10번기 개막식 · 사이버오로 수록",
+    "translation": "구리는 내 바둑인생에 있어 최고의 선물이다.",
+    "title": "10번기 개막식에서 주고받은 말",
+    "description": "베이징에서 열린 10번기 개막 기자회견에서 두 사람이 서로에 대해 이야기했다.",
+    "priority": 91,
+    "links": [
+      "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
+    ],
+    "monthLabel": "10번기 개막식"
+  },
+  {
+    "date": "2013-11-24",
+    "type": "사건",
+    "speaker": "구리",
+    "medium": "10번기 개막식 · 사이버오로 수록",
+    "translation": "이세돌은 내가 바둑에서 끊임없이 추구하던 목표다.",
+    "title": "10번기 개막식에서 주고받은 말",
+    "description": "베이징에서 열린 10번기 개막 기자회견에서 두 사람이 서로에 대해 이야기했다.",
+    "priority": 90,
+    "links": [
+      "https://www.cyberoro.com/news/N_news_view.oro?num=518655"
+    ],
+    "monthLabel": "10번기 개막식"
+  },
+  {
+    "date": "2005-12-10",
+    "type": "대국",
+    "title": "중국 갑조리그 20라운드",
+    "description": "8국 · 구리 승 (구리 4승 · 이세돌 4승 · 0무)　중국 갑조리그 20라운드",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 8,
+      "score": [
+        4,
+        4,
+        0
+      ],
+      "black": "이세돌",
+      "moves": 156,
+      "sequence": "qdppdccpepcedgeqfqdqdekcochccfchfcfpqnnqpjrdqegpdkdhfkegfifheiehbfihgeeeedikidelcjgigjhicnicenrercqfqhphpiofmckejfkfjglbkgmfohefdffnfmgdjihjgnglflnhmhniminjmjnkmknlhfklggghlmjnkkkjkmlkmljmngogpgmgpfkhjhkilglhlfnmmenfjdgbnpmphphogqhqipfrjokomqnoopoqoopoonnnpqpnomprlpmoloknlnpmkpiojpgomrnrinimhkgriqjrjjjkijhnqlpl",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2005-12-10_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "갑조리그 20R"
+  },
+  {
+    "date": "2012-12-10",
+    "type": "사건",
+    "title": "내 바둑의 길잡이",
+    "description": "삼성화재배 결승 전 기자회견에서 구리가 이세돌을 자신의 바둑 길잡이로 꼽았다.",
+    "priority": 65,
+    "links": [
+      "https://www.chinanews.com/ty/2012/12-11/4399444.shtml",
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "speaker": "구리",
+    "medium": "삼성화재배 결승 전 기자회견 · 충칭상보",
+    "translation": "사실 이세돌은 내 바둑의 길잡이입니다.",
+    "original": "其实，李世石是我围棋的领路人。",
+    "monthLabel": "결승 기자회견"
+  },
+  {
+    "date": "2012-12-11",
+    "type": "대국",
+    "title": "삼성화재배 결승 1국",
+    "description": "32국 · 이세돌 승 (구리 16승 · 이세돌 15승 · 1무)　삼성화재배 결승 1국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 32,
+      "score": [
+        16,
+        15,
+        1
+      ],
+      "black": "구리",
+      "moves": 306,
+      "sequence": "pdddqpdqlqqfncpjdocodpcpeqcndrcqfppmopemcfcheffddidheheiejfifhgicjbjbkbickbfbebgceffegahflgnhlbchgiighidjgkijjijjijkjhilhmhoimkkfmfndndmcmbmclenfrjojmhqbrcrcsbsasbqgqhrgrlolmmqmrnqlpmompnpnonrkrmslrpqkoknkpjnlnkmmnjlhihjgjhhfjhiciigifggihfecgepeofoepajdgbhafakalblbnamboapaqaranbsalesqqkjlgmdndqdqcpcqerdperepbpfkckdjdjejciemeldlbmflflenenfmhmjnionirhspiqiojpkiphphegfphrcqbqhkfppgchfhdfcqnicibhchbkeofogoepgngoogbqmrngdioiqjpighkikhgokprrmsmslsnrlcccbnjigpooqhgcdlligfbjfebkldcdbecbdrblhkgohjqisoipnqosbhnjrdabblsqrrrospsorqsernnminhrflkdeljlinmgpaecaeamcmbbpagdldknlomoladraqaacgmelekfqmlmkmgnkaiscsaopransinjs",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-12-11_Gu-Li__Lee-Sedol.sgf"
+    },
+    "monthLabel": "삼성화재배 결승 1국",
+    "series": "2012삼성화재배 결승"
+  },
+  {
+    "date": "2012-12-12",
+    "type": "대국",
+    "title": "삼성화재배 결승 2국",
+    "description": "33국 · 구리 승 (구리 17승 · 이세돌 15승 · 1무)　삼성화재배 결승 2국",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 33,
+      "score": [
+        17,
+        15,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 174,
+      "sequence": "pdddqpdpoqcjfcdfdbqfndccicrdqgqcrfocfqdnjpodoeneqeofpenbnfmemfplqnpilemdognlfonqnpmqorlommnomplpopjqipiqhpknmlqmpnjmnkokqkqjrknjmkmjljlikkmhkikhjilfemdmhqilelijckdkdlclbkbllgkflhmgmingdjekfkejeifjgjfigifhglhrgrjrkpghiiengmnirifbebgchcfdechkgkkqlrlqgshjjkhihhisksihhgjhhehdidgegdnrnshdgfiegdmsoshdjehfifhefegdedgbggjfehdifgdjefdgegdeeemrigjdhskecbbb",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-12-12_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "삼성화재배 결승 2국",
+    "series": "2012삼성화재배 결승"
+  },
+  {
+    "date": "2012-12-13",
+    "type": "대국",
+    "title": "삼성화재배 결승 3국",
+    "description": "34국 · 이세돌 승 (구리 17승 · 이세돌 16승 · 1무)　삼성화재배 결승 3국. 이세돌 2–1 우승.",
+    "priority": 50,
+    "links": [
+      "https://leesedol-vs-guli.com/"
+    ],
+    "match": {
+      "number": 34,
+      "score": [
+        17,
+        16,
+        1
+      ],
+      "black": "이세돌",
+      "moves": 270,
+      "sequence": "pdddpqcpeqpopllpnqnpopoompnomqmoloqqlnlqqrppoqrrlrkrmrjprqqpsrnlpigqllqlqkrkpkrmrjpmdocodncmgocqioipjofpepfodmclfmgnhphqfnkpkofrfcjdlcecfddfhdkejfodoendpcldnbiejbifskrlmfjgccebcedebfcfbechbbmcgggembkbkcjclbibkamhlhlikikjljmijjkkjkofpejikhlkjhiiigjlhfikhmmghenfpfhhhgickflfiheodperejhifeekjmslcjfhdkglgmdlfighbgriqisjrhqjohshrgbhcgdhbiogpgflahimklijinilmlsgsfsirfrsqslsmsksssrpbkblfkelalamakcnegehfbdgdqdrmnspsqckdjnhomonnmcabaoinkphpjcdbdrjmjgkfjojokgphoocobiadceddadbcbjakbhcgbeafggcgdefciffgfnjmkqhqgohnemekdjekglggjhlhjcajriqdafqhncaajda",
+      "source": "https://github.com/Samtroulcode/Seki-Sabaki/blob/63da4b06d7fea8f8647979b98cef8edfccb84a64/resources/library/games/Lee%20Sedol%20SGF%20Pack/2012-12-13_Lee-Sedol__Gu-Li.sgf"
+    },
+    "monthLabel": "삼성화재배 결승 3국",
+    "series": "2012삼성화재배 결승"
+  },
+  {
+    "date": "2012-12-13",
+    "type": "사건",
+    "title": "예순까지, 우리 둘이 백 판",
+    "description": "삼성화재배 결승 직후, 구리는 예순까지 이세돌과 함께 바둑을 두고 싶다고 말했다.",
+    "priority": 95,
+    "links": [
+      "https://www.chinanews.com/ty/2012/12-14/4407589.shtml",
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "line": "예순까지, 우리 둘이 백 판",
+    "speaker": "구리",
+    "medium": "삼성화재배 결승 후 기자회견 · 중국신문망",
+    "translation": "우리 둘이 평생 백 판을 둘 수 있으면 좋겠습니다.",
+    "original": "希望我俩这一生能完成100盘对局。",
+    "monthLabel": "백 판의 약속"
+  },
+  {
+    "date": "2012-12-13",
+    "type": "사건",
+    "speaker": "이세돌",
+    "medium": "삼성화재배 결승 후 기자회견 · 타이젬",
+    "translation": "구리와 마흔살, 아니 환갑의 나이에도 승부를 겨루고 싶다.",
+    "title": "환갑에도 마주 앉고 싶은 상대",
+    "description": "삼성화재배 우승 직후, 이세돌이 구리와의 다음 승부를 이야기했다.",
+    "priority": 94,
+    "links": [
+      "https://news.tygem.com/news/tnews/viewpage.asp?find=&findword=&gubun=2&igubun=&pagec=360&seq=15925"
+    ],
+    "monthLabel": "환갑의 약속"
+  },
+  {
+    "date": "2012-12-15",
+    "type": "직접 쓴 글",
+    "title": "페이스북에서 웨이보로 건너간 응원",
+    "description": "구리가 이세돌의 페이스북 응원에 웨이보로 감사하며 그를 존경하는 친구로 꼽았다.",
+    "priority": 35,
+    "links": [
+      "https://gulee100.github.io/post/2sFb02of2/",
+      "https://bronze-bottom-754.notion.site/2012-3f8d33bb5f4981abbed8f523e753f5b4"
+    ],
+    "line": "샤오리, 앞으로도 함께 싸우자",
+    "original": "小李同学，我会陪你一直战斗下去",
+    "translation": "샤오리, 앞으로도 너와 함께 계속 싸울게",
+    "medium": "웨이보 보존본 제목",
+    "speaker": "구리",
+    "monthLabel": "응원에 보낸 답"
+  },
+  {
+    "date": "2019-12-18",
+    "type": "사건",
+    "title": "마지막까지 함께, 은퇴기 첫 해설",
+    "description": "구리가 한돌과의 은퇴기 첫 판을 해설했다.",
+    "priority": 65,
+    "links": [
+      "https://gulee100.github.io/post/t2A3kfvYT/",
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77"
+    ],
+    "line": "마지막 순간까지 함께해야죠",
+    "original": "期待着他再次弈出神之一手",
+    "translation": "그가 다시 한번 신의 한 수를 두기를",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "은퇴기 1국 해설"
+  },
+  {
+    "date": "2019-12-19",
+    "type": "사건",
+    "title": "짧은 원망, 오랜 사랑",
+    "line": "짧은 원망, 오랜 사랑",
+    "original": "短暂的恨，长久的爱。",
+    "translation": "짧은 원망, 오랜 사랑",
+    "speaker": "구리",
+    "medium": "은퇴기 2국 해설 · 팬 기록",
+    "priority": 110,
+    "description": "10번기에서 자신을 이긴 이세돌이 원망스럽냐는 팬의 질문에 구리가 은퇴기 2국 해설 중 남긴 답.",
+    "links": [
+      "https://weibo.com/ttarticle/p/show?id=2309404599692796494152",
+      "https://m.bjnews.com.cn/detail/157675099915439.html",
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77",
+      "https://gulee100.github.io/post/ekQ7koczp/"
+    ],
+    "monthLabel": "짧은 원망, 오랜 사랑"
+  },
+  {
+    "date": "2014-12-20",
+    "type": "사건",
+    "title": "구리가 천원에 놓고 이세돌이 붙인 날",
+    "description": "베이징 이세돌 바둑학교 1주년 행사에 구리가 참석했다. 어린이들과 연기바둑을 두며 구리가 천원에 놓자 이세돌이 바로 붙였다.",
+    "priority": 95,
+    "links": [
+      "https://bronze-bottom-754.notion.site/2014-10-3f8d33bb5f498198bdbeddf1ae52b748"
+    ],
+    "line": "첫 수는 천원에, 다음 수는 그 곁에",
+    "opening": [
+      "jj",
+      "jk"
+    ],
+    "monthLabel": "천원과 붙임"
+  },
+  {
+    "date": "2019-12-21",
+    "type": "사건",
+    "title": "천 리를 배웅해도 결국에는 헤어져야 하네",
+    "description": "이세돌이 한돌과 은퇴 마지막 판을 두던 아침, 구리는 웨이보에 이 말을 남기고 다 같이 한 번 더 응원하자고 했다.",
+    "priority": 95,
+    "links": [
+      "https://m.bjnews.com.cn/detail/157691890615827.html",
+      "https://gulee100.github.io/post/rCOIUb7Cq/",
+      "https://bronze-bottom-754.notion.site/2019-3f8d33bb5f498177afcaf862e61ade77",
+      "https://www.yna.co.kr/view/AKR20191221030951007"
+    ],
+    "line": "천 리를 배웅해도\n결국에는 헤어져야 하네",
+    "original": "送君千里，终须一别",
+    "translation": "천 리를 배웅해도\n결국에는 헤어져야 하네",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "천 리를 배웅해도",
+    "milestone": "이세돌 은퇴 대국 최종국"
+  },
+  {
+    "date": "2019-12-22",
+    "type": "직접 쓴 글",
+    "title": "은퇴기 3국 다음 날, 해설 사진과 함께 남긴 글",
+    "description": "은퇴기 3국 다음 날, 해설 사진과 함께 남긴 글",
+    "priority": 45,
+    "links": [
+      "https://gulee100.github.io/post/4OqGoRBr0/"
+    ],
+    "original": "多情自古伤离别",
+    "translation": "정이 깊으면 예부터 이별에 가슴 아픈 법",
+    "medium": "웨이보",
+    "speaker": "구리",
+    "monthLabel": "은퇴기 3국 다음 날"
+  }
+]
