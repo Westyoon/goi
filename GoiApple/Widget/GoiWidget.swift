@@ -75,12 +75,19 @@ struct LeafWidgetView: View {
     var body: some View {
         let items = entry.events
         let day = entry.date
+        let dateSize: CGFloat = family == .systemSmall ? 42 : (family == .systemMedium ? 52 : 64)
+        let dateHeader = DateLeaf(day:day,records:items,size:dateSize)
+            .frame(width:family == .systemMedium ? 88 : nil)
         Group {
             if items.isEmpty {
-                DateLeaf(day:day,records:items,size:family == .systemLarge ? 98 : 62)
+                VStack(spacing:family == .systemLarge ? 12 : 6) {
+                    dateHeader
+                    Rectangle().fill(Color.ink.opacity(0.2)).frame(width:dateSize * 0.85,height:1)
+                    Text("古 李").font(.diary(dateSize * 0.28,bold:true))
+                }
             } else if family == .systemSmall {
                 VStack(spacing:4) {
-                    DateLeaf(day:day,records:items,size:42)
+                    dateHeader
                     Text(items[entry.page].shortTitle ?? items[entry.page].monthLabel)
                         .font(.diary(14,bold:true)).lineLimit(1).minimumScaleFactor(0.55)
                     switcher
@@ -88,7 +95,7 @@ struct LeafWidgetView: View {
             } else if family == .systemMedium {
                 HStack(spacing:10) {
                     VStack(spacing:4) {
-                        DateLeaf(day:day,records:items,size:52)
+                        dateHeader
                         switcher
                     }.frame(width:88)
                     Rectangle().fill(Color.ink.opacity(0.2)).frame(width:1).padding(.vertical,6)
@@ -96,7 +103,7 @@ struct LeafWidgetView: View {
                 }
             } else {
                 VStack(spacing:9) {
-                    DateLeaf(day:day,records:items,size:64)
+                    dateHeader
                     Rectangle().fill(Color.ink.opacity(0.2)).frame(width:56,height:1)
                     Quote(record:items[entry.page],day:day,size:18,compact:true)
                     switcher
